@@ -1,0 +1,32 @@
+[
+  {
+    "id": "first",
+    "label": "First Amrit Snan",
+    "display": "2",
+    "month": "August 2027",
+    "start": "2027-08-02",
+    "end": "2027-08-02",
+    "note": "Akharas lead the royal procession to the ghats. Plan early entry and stay close to the river.",
+    "confirm": true
+  },
+  {
+    "id": "second",
+    "label": "Second Amrit Snan",
+    "display": "31",
+    "month": "August 2027",
+    "start": "2027-08-31",
+    "end": "2027-08-31",
+    "note": "One of the biggest days of the Mela. Book stays and transport well in advance.",
+    "confirm": true
+  },
+  {
+    "id": "third",
+    "label": "Third Amrit Snan",
+    "display": "11–12",
+    "month": "September 2027",
+    "start": "2027-09-11",
+    "end": "2027-09-12",
+    "note": "The closing snan days, with quieter timings for families and senior pilgrims.",
+    "confirm": true
+  }
+]

@@ -1,0 +1,63 @@
+[
+  {
+    "slug": "nashik-kumbh-2027-first-timer-guide",
+    "title": "Nashik Kumbh 2027: The Complete First-Timer's Guide",
+    "excerpt": "Everything a first-time pilgrim needs to know: when to go, where to stay, how to reach the ghats and how to stay safe.",
+    "category": "Planning",
+    "date": "2026-11-10",
+    "readMins": 7,
+    "image": "/images/pages/kumbh-crowd.jpg",
+    "sections": [
+      { "heading": "Pick your dates first", "body": ["The three Amrit Snan days (2 August, 31 August and 11–12 September 2027) are the most powerful and the most crowded. If you are travelling with children or elders, consider a parvakal bathing day or a weekday in between, when the ghats are calmer.", "Decide early whether you want to be at Ramkund in Nashik, at Kushavarta in Trimbakeshwar, or both. The two are about 30 km apart."] },
+      { "heading": "Book stays and travel early", "body": ["Rooms near Panchavati and Trimbakeshwar sell out months ahead. Book 3–6 months in advance and confirm whether vehicles can reach your stay on snan days.", "Trains to Nashik Road open 120 days before travel. Set alerts and book as soon as booking opens."] },
+      { "heading": "Know how snan days work", "body": ["On Amrit Snan days the akhadas bathe first, in a fixed order, from the early morning. Householder pilgrims bathe after them. Roads close from the night before, so expect to walk several kilometres from parking or shuttle points."] },
+      { "heading": "Pack light and smart", "body": ["Carry a photo ID, a little cash, UPI on your phone, a power bank, a waterproof pouch, a change of clothes, a towel, ORS, basic medicines and a refillable water bottle. Leave jewellery at home."] },
+      { "heading": "Stay connected and safe", "body": ["Fix a meeting point, save 112 and 108, and get a free QR safety band for every family member. Follow police and volunteers, and never push in a crowd."] }
+    ]
+  },
+  {
+    "slug": "what-to-pack-for-kumbh-mela",
+    "title": "What to Pack for the Kumbh Mela: A Practical Checklist",
+    "excerpt": "Monsoon season, long walks and huge crowds. Here is a tested packing list for the Nashik Simhastha.",
+    "category": "Tips",
+    "date": "2026-11-05",
+    "readMins": 5,
+    "image": "/images/ghats/goda-park-ghat.jpg",
+    "sections": [
+      { "heading": "Documents and money", "body": ["Original photo ID plus a photocopy, booking confirmations (offline copies), a small amount of cash in small notes, and UPI apps set up on your phone."] },
+      { "heading": "For the holy dip", "body": ["Modest clothes that are comfortable to bathe in, a quick-dry towel, a dry change of clothes in a plastic bag, and slip-resistant sandals. A small bag for wet clothes is very useful."] },
+      { "heading": "Monsoon essentials", "body": ["The 2027 Amrit Snans fall in the monsoon. Carry a compact umbrella or poncho, a waterproof phone pouch and a spare pair of socks."] },
+      { "heading": "Health kit", "body": ["Your regular medicines with prescriptions, ORS sachets, a basic first-aid kit, hand sanitiser, masks for crowded areas and mosquito repellent."] },
+      { "heading": "Safety", "body": ["A fully charged phone, a power bank, an emergency contact card in each pocket, and QR safety bands for children and elders."] }
+    ]
+  },
+  {
+    "slug": "trimbakeshwar-darshan-guide",
+    "title": "Trimbakeshwar Darshan Guide: Jyotirlinga, Kushavarta and Pujas",
+    "excerpt": "How to plan darshan at Trimbakeshwar Jyotirlinga during the Simhastha, and which pujas pilgrims perform there.",
+    "category": "Temples",
+    "date": "2026-10-28",
+    "readMins": 6,
+    "image": "/images/attractions/trimbakeshwar-temple.jpg",
+    "sections": [
+      { "heading": "Why Trimbakeshwar matters", "body": ["Trimbakeshwar is one of the twelve Jyotirlingas of Lord Shiva, and the Godavari rises in the Brahmagiri hills above the town. During the Simhastha, the Shaiva akhadas take their Amrit Snan at Kushavarta Tirtha here."] },
+      { "heading": "Planning darshan", "body": ["Queues can be very long during the Kumbh. Go early in the morning, follow the dress code and keep your belongings minimal. Check the temple trust's notices for paid darshan and timing changes."] },
+      { "heading": "Kushavarta Tirtha", "body": ["Kushavarta is the sacred tank where the Godavari is believed to re-emerge. Pilgrims take a dip here before darshan. On the Shaiva Amrit Snan day (12 September 2027) access is reserved for the akhadas first."] },
+      { "heading": "Pujas at Trimbakeshwar", "body": ["Narayan Nagbali, Kaal Sarp Dosh puja and Tripindi Shraddha are traditionally performed here by local pandits. Book in advance and agree on the dakshina beforehand."] }
+    ]
+  },
+  {
+    "slug": "best-time-to-visit-nashik-during-simhastha",
+    "title": "Best Time to Visit Nashik During the Simhastha",
+    "excerpt": "Amrit Snan days, quieter parvakal days, or the weeks in between? How to choose the right time for your family.",
+    "category": "Planning",
+    "date": "2026-10-20",
+    "readMins": 4,
+    "image": "/images/ghats/ganga-ghat.jpg",
+    "sections": [
+      { "heading": "For the full experience", "body": ["Come for an Amrit Snan to see the akhada processions and Naga sadhus. Arrive a day early, stay close to the ghats and be ready for long walks and huge crowds."] },
+      { "heading": "For families and elders", "body": ["Choose a parvakal bathing day or a weekday between the main dates. The spiritual merit is still great, and the ghats are far calmer and safer."] },
+      { "heading": "For sightseeing", "body": ["Plan 2–3 extra days to see Trimbakeshwar, Panchavati, Pandavleni caves, Anjaneri and the vineyards, ideally away from snan days."] }
+    ]
+  }
+]

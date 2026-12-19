@@ -1,0 +1,146 @@
+[
+  {
+    "slug": "ramkund-ghat",
+    "name": "Ramkund",
+    "summary": "The holiest bathing ghat on the Godavari in Panchavati, where Lord Rama is believed to have bathed. The main Vaishnav Amrit Snan takes place here.",
+    "body": [
+      "The holiest bathing ghat on the Godavari in Panchavati, where Lord Rama is believed to have bathed. The main Vaishnav Amrit Snan takes place here.",
+      "Ramkund is surrounded by temples and is the site of asthi visarjan and pind daan rituals throughout the year.",
+      "Ghat access, timings and crowd control change during Amrit Snan days. Follow the directions of local authorities and volunteers."
+    ],
+    "image": "/images/ghats/ramkund.jpg",
+    "mapsQuery": "Ramkund, Nashik"
+  },
+  {
+    "slug": "ganga-ghat",
+    "name": "Ganga Ghat",
+    "summary": "A peaceful stretch of the Godavari riverfront near Panchavati, known for the evening Goda Aarti.",
+    "body": [
+      "A peaceful stretch of the Godavari riverfront near Panchavati, known for the evening Goda Aarti.",
+      "Rows of small temples line the steps, and diyas float on the river at dusk.",
+      "Ghat access, timings and crowd control change during Amrit Snan days. Follow the directions of local authorities and volunteers."
+    ],
+    "image": "/images/ghats/ganga-ghat.jpg",
+    "mapsQuery": "Ganga Ghat, Nashik"
+  },
+  {
+    "slug": "goda-park-ghat",
+    "name": "Goda Park Ghat",
+    "summary": "Modern riverfront access with wide steps and gardens near Goda Park.",
+    "body": [
+      "Modern riverfront access with wide steps and gardens near Goda Park.",
+      "A calmer option for families on busy days, with easier access than the inner Panchavati ghats.",
+      "Ghat access, timings and crowd control change during Amrit Snan days. Follow the directions of local authorities and volunteers."
+    ],
+    "image": "/images/ghats/goda-park-ghat.jpg",
+    "mapsQuery": "Goda Park Ghat, Nashik"
+  },
+  {
+    "slug": "kapila-ghat",
+    "name": "Kapila Ghat",
+    "summary": "A sacred ghat near the confluence of the Kapila and Godavari rivers, close to Tapovan.",
+    "body": [
+      "A sacred ghat near the confluence of the Kapila and Godavari rivers, close to Tapovan.",
+      "Used for Simhastha rituals and associated with the sage Kapila.",
+      "Ghat access, timings and crowd control change during Amrit Snan days. Follow the directions of local authorities and volunteers."
+    ],
+    "image": "/images/ghats/kapila-ghat.jpg",
+    "mapsQuery": "Kapila Ghat, Nashik"
+  },
+  {
+    "slug": "ram-ghat",
+    "name": "Ram Ghat",
+    "summary": "A popular bathing ghat beside Ramkund, busy throughout the Kumbh.",
+    "body": [
+      "A popular bathing ghat beside Ramkund, busy throughout the Kumbh.",
+      "Close to Kalaram Mandir and the markets of Panchavati.",
+      "Ghat access, timings and crowd control change during Amrit Snan days. Follow the directions of local authorities and volunteers."
+    ],
+    "image": "/images/ghats/ram-ghat.jpg",
+    "mapsQuery": "Ram Ghat, Nashik"
+  },
+  {
+    "slug": "tapovan-ghat",
+    "name": "Tapovan Ghat",
+    "summary": "Ghat at Tapovan, the forest of penance associated with Lakshman, where Vaishnav sadhus camp during the Simhastha.",
+    "body": [
+      "Ghat at Tapovan, the forest of penance associated with Lakshman, where Vaishnav sadhus camp during the Simhastha.",
+      "A serene spot beside the Godavari with temples and ashrams nearby.",
+      "Ghat access, timings and crowd control change during Amrit Snan days. Follow the directions of local authorities and volunteers."
+    ],
+    "image": "/images/ghats/tapovan-ghat.jpg",
+    "mapsQuery": "Tapovan Ghat, Nashik"
+  },
+  {
+    "slug": "sita-ghat",
+    "name": "Sita Ghat",
+    "summary": "Ghat associated with Goddess Sita, near Sita Gufa in Panchavati.",
+    "body": [
+      "Ghat associated with Goddess Sita, near Sita Gufa in Panchavati.",
+      "Visited by pilgrims after darshan at Sita Gufa and Kalaram Mandir.",
+      "Ghat access, timings and crowd control change during Amrit Snan days. Follow the directions of local authorities and volunteers."
+    ],
+    "image": "/images/ghats/sita-ghat.jpg",
+    "mapsQuery": "Sita Ghat, Nashik"
+  },
+  {
+    "slug": "ahilyabai-holkar-ghat",
+    "name": "Ahilyabai Holkar Ghat",
+    "summary": "A historic ghat named after Rani Ahilyabai Holkar, near the Holkar bridge.",
+    "body": [
+      "A historic ghat named after Rani Ahilyabai Holkar, near the Holkar bridge.",
+      "One of the classic stone ghats of Nashik, used for holy baths and rituals.",
+      "Ghat access, timings and crowd control change during Amrit Snan days. Follow the directions of local authorities and volunteers."
+    ],
+    "image": "/images/ghats/ahilyabai-holkar-ghat.jpg",
+    "mapsQuery": "Ahilyabai Holkar Ghat, Nashik"
+  },
+  {
+    "slug": "naroshankar-ghat",
+    "name": "Naroshankar Ghat",
+    "summary": "Riverside ghat beside the 18th-century Naroshankar Temple, famous for its great bell.",
+    "body": [
+      "Riverside ghat beside the 18th-century Naroshankar Temple, famous for its great bell.",
+      "Known for fine Maratha-era stone carving.",
+      "Ghat access, timings and crowd control change during Amrit Snan days. Follow the directions of local authorities and volunteers."
+    ],
+    "image": "/images/ghats/naroshankar-ghat.jpg",
+    "mapsQuery": "Naroshankar Ghat, Nashik"
+  },
+  {
+    "slug": "laxman-kund-ghat",
+    "name": "Laxman Kund Ghat",
+    "summary": "A kund associated with Lord Lakshman, close to Ramkund.",
+    "body": [
+      "A kund associated with Lord Lakshman, close to Ramkund.",
+      "Part of the cluster of sacred kunds in the Panchavati riverbed.",
+      "Ghat access, timings and crowd control change during Amrit Snan days. Follow the directions of local authorities and volunteers."
+    ],
+    "image": "/images/ghats/laxman-kund-ghat.jpg",
+    "mapsQuery": "Laxman Kund Ghat, Nashik"
+  },
+  {
+    "slug": "dasak-ghat",
+    "name": "Dasak Ghat",
+    "summary": "A traditional bathing ghat on the Godavari at Dasak, used during festivals.",
+    "body": [
+      "A traditional bathing ghat on the Godavari at Dasak, used during festivals.",
+      "Often less crowded than Panchavati and convenient from Nashik Road.",
+      "Ghat access, timings and crowd control change during Amrit Snan days. Follow the directions of local authorities and volunteers."
+    ],
+    "image": "/images/ghats/dasak-ghat.jpg",
+    "mapsQuery": "Dasak Ghat, Nashik"
+  },
+  {
+    "slug": "sangam-ghat",
+    "name": "Sangam Ghat",
+    "summary": "A confluence area used for ritual bathing.",
+    "body": [
+      "A confluence area used for ritual bathing.",
+      "Confluences are considered especially sacred for snan and offerings.",
+      "Ghat access, timings and crowd control change during Amrit Snan days. Follow the directions of local authorities and volunteers."
+    ],
+    "image": "/images/ghats/sangam-ghat.jpg",
+    "mapsQuery": "Sangam Ghat, Nashik"
+  }
+]

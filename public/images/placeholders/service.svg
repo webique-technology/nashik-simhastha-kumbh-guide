@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF0DA"/><stop offset="1" stop-color="#FFDDAE"/></linearGradient></defs>
+<rect width="1200" height="800" fill="url(#g)"/>
+<circle cx="600" cy="360" r="300" fill="#F29A38" fill-opacity="0.25"/><circle cx="600" cy="360" r="200" fill="#F29A38" fill-opacity="0.4"/><circle cx="600" cy="360" r="110" fill="#F29A38"/>
+<rect x="330" y="360" width="540" height="260" rx="8" fill="#C98552" fill-opacity="0.85"/><path d="M300 360 L600 250 L900 360 Z" fill="#B8703F"/><rect x="540" y="470" width="120" height="150" fill="#7A1F2B" fill-opacity="0.8"/><rect x="390" y="420" width="90" height="80" fill="#FFF3DE" fill-opacity="0.8"/><rect x="720" y="420" width="90" height="80" fill="#FFF3DE" fill-opacity="0.8"/>
+<rect y="620" width="1200" height="180" fill="#E3B27E" fill-opacity="0.7"/>
+<path d="M0 660 Q150 645 300 660 T600 660 T900 660 T1200 660" fill="none" stroke="#FFF3DE" stroke-width="3"/>
+<path d="M0 710 Q150 695 300 710 T600 710 T900 710 T1200 710" fill="none" stroke="#FFF3DE" stroke-width="3" stroke-opacity="0.7"/>
+</svg>

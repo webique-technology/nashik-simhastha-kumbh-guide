@@ -1,0 +1,245 @@
+[
+  {
+    "slug": "trimbakeshwar-temple",
+    "name": "Trimbakeshwar Temple",
+    "category": "temple",
+    "distanceKm": 30,
+    "summary": "One of the twelve Jyotirlingas and the source region of the Godavari river.",
+    "body": [
+      "Trimbakeshwar is one of the twelve Jyotirlinga shrines and a central site of the Nashik Simhastha Kumbh. Pilgrims come here for darshan and for pujas performed by local pandits.",
+      "Timings, entry rules and crowd levels change during the Kumbh. Check local notices before you travel."
+    ],
+    "image": "/images/attractions/trimbakeshwar-temple.jpg",
+    "mapsQuery": "Trimbakeshwar Temple, Nashik"
+  },
+  {
+    "slug": "ramkund",
+    "name": "Ramkund",
+    "category": "ghat",
+    "distanceKm": 2,
+    "summary": "The heart of Nashik pilgrimage, where devotees take the holy dip in the Godavari.",
+    "body": [
+      "Ramkund in Panchavati is the best-known bathing spot on the Godavari in Nashik and the focus of many rituals during the Kumbh.",
+      "Timings, entry rules and crowd levels change during the Kumbh. Check local notices before you travel."
+    ],
+    "image": "/images/attractions/ramkund.jpg",
+    "mapsQuery": "Ramkund, Nashik"
+  },
+  {
+    "slug": "kalaram-mandir",
+    "name": "Kalaram Mandir",
+    "category": "temple",
+    "distanceKm": 2,
+    "summary": "A grand black-stone temple dedicated to Lord Rama, in Panchavati.",
+    "body": [
+      "Kalaram Mandir is one of the most visited temples in Nashik, set in the Panchavati area near the Godavari.",
+      "Timings, entry rules and crowd levels change during the Kumbh. Check local notices before you travel."
+    ],
+    "image": "/images/attractions/kalaram-mandir.jpg",
+    "mapsQuery": "Kalaram Mandir, Nashik"
+  },
+  {
+    "slug": "kalsubai-trek",
+    "name": "Kalsubai Trek",
+    "category": "trek",
+    "distanceKm": 60,
+    "summary": "Conquer the highest peak of Maharashtra, with sweeping views over the Sahyadri range.",
+    "body": [
+      "Kalsubai is the highest peak in Maharashtra and a popular day trek. Start early, carry water and check the weather before you go.",
+      "Timings, entry rules and crowd levels change during the Kumbh. Check local notices before you travel."
+    ],
+    "image": "/images/attractions/kalsubai-trek.jpg",
+    "mapsQuery": "Kalsubai Trek, Nashik"
+  },
+  {
+    "slug": "bhandardara-hill-station",
+    "name": "Bhandardara Hill Station",
+    "category": "nature",
+    "distanceKm": 70,
+    "summary": "A serene hill retreat in the Sahyadris, known for its lake and waterfalls.",
+    "body": [
+      "Bhandardara is a quiet hill retreat in the Sahyadri mountains, a good break after the crowds of the Mela.",
+      "Timings, entry rules and crowd levels change during the Kumbh. Check local notices before you travel."
+    ],
+    "image": "/images/attractions/bhandardara-hill-station.jpg",
+    "mapsQuery": "Bhandardara Hill Station, Nashik"
+  },
+  {
+    "slug": "kevdiban-mhasoba-maharaj-temple",
+    "name": "Kevdiban Mhasoba Maharaj Temple",
+    "category": "temple",
+    "distanceKm": 5,
+    "summary": "A peaceful spiritual destination close to the city.",
+    "body": [
+      "A calm temple destination near Nashik, a short drive from the city centre.",
+      "Timings, entry rules and crowd levels change during the Kumbh. Check local notices before you travel."
+    ],
+    "image": "/images/attractions/kevdiban-mhasoba-maharaj-temple.jpg",
+    "mapsQuery": "Kevdiban Mhasoba Maharaj Temple, Nashik"
+  },
+  {
+    "slug": "tapovan",
+    "name": "Tapovan",
+    "category": "nature",
+    "distanceKm": 7,
+    "summary": "The sacred forest of meditation and spiritual heritage near the Godavari.",
+    "body": [
+      "Tapovan is a sacred wooded area on the Godavari, long associated with sages and meditation.",
+      "Timings, entry rules and crowd levels change during the Kumbh. Check local notices before you travel."
+    ],
+    "image": "/images/attractions/tapovan.jpg",
+    "mapsQuery": "Tapovan, Nashik"
+  },
+  {
+    "slug": "brahmagiri-hill",
+    "name": "Brahmagiri Hill, Trimbakeshwar",
+    "category": "nature",
+    "distanceKm": 31,
+    "summary": "The sacred source of the Godavari river, near Trimbakeshwar.",
+    "body": [
+      "Brahmagiri is the hill near Trimbakeshwar from which the Godavari is believed to originate.",
+      "Timings, entry rules and crowd levels change during the Kumbh. Check local notices before you travel."
+    ],
+    "image": "/images/attractions/brahmagiri-hill.jpg",
+    "mapsQuery": "Brahmagiri Hill, Trimbakeshwar, Nashik"
+  },
+  {
+    "slug": "tringalwadi-fort",
+    "name": "Tringalwadi Fort, Igatpuri",
+    "category": "fort",
+    "distanceKm": 55,
+    "summary": "A historic fort in the Sahyadri mountains with a calm lake below.",
+    "body": [
+      "Tringalwadi Fort near Igatpuri is a historic hill fort with views over a calm lake.",
+      "Timings, entry rules and crowd levels change during the Kumbh. Check local notices before you travel."
+    ],
+    "image": "/images/attractions/tringalwadi-fort.jpg",
+    "mapsQuery": "Tringalwadi Fort, Igatpuri, Nashik"
+  },
+  {
+    "slug": "pandavleni-caves",
+    "name": "Pandavleni Caves",
+    "category": "heritage",
+    "distanceKm": 8,
+    "summary": "A group of ancient Buddhist rock-cut caves on Trirashmi hill, carved between the 2nd century BCE and 2nd century CE.",
+    "body": [
+      "A group of ancient Buddhist rock-cut caves on Trirashmi hill, carved between the 2nd century BCE and 2nd century CE.",
+      "The 24 caves hold viharas, a chaitya hall and inscriptions. The climb is short and the views over Nashik are wide. Go early morning or late afternoon.",
+      "Timings and access can change during the Kumbh. Check local notices before you travel."
+    ],
+    "image": "/images/attractions/pandavleni-caves.jpg",
+    "mapsQuery": "Pandavleni Caves, Nashik"
+  },
+  {
+    "slug": "sita-gufa",
+    "name": "Sita Gufa",
+    "category": "temple",
+    "distanceKm": 2,
+    "summary": "A narrow cave in Panchavati where, by tradition, Sita stayed during the exile and worshipped Lord Shiva.",
+    "body": [
+      "A narrow cave in Panchavati where, by tradition, Sita stayed during the exile and worshipped Lord Shiva.",
+      "Pilgrims enter through a very low passage to reach the shrine. Not advised for people with breathing or mobility issues on crowded days.",
+      "Timings and access can change during the Kumbh. Check local notices before you travel."
+    ],
+    "image": "/images/attractions/sita-gufa.jpg",
+    "mapsQuery": "Sita Gufa, Panchavati, Nashik"
+  },
+  {
+    "slug": "anjaneri",
+    "name": "Anjaneri Hill",
+    "category": "trek",
+    "distanceKm": 22,
+    "summary": "The birthplace of Lord Hanuman according to tradition, a scenic hill on the Trimbak road.",
+    "body": [
+      "The birthplace of Lord Hanuman according to tradition, a scenic hill on the Trimbak road.",
+      "A popular trek with an Anjani Mata temple, a lake and grand views of the Sahyadri. Allow 3–4 hours return.",
+      "Timings and access can change during the Kumbh. Check local notices before you travel."
+    ],
+    "image": "/images/attractions/anjaneri.jpg",
+    "mapsQuery": "Anjaneri, Nashik"
+  },
+  {
+    "slug": "sula-vineyards",
+    "name": "Sula Vineyards",
+    "category": "leisure",
+    "distanceKm": 15,
+    "summary": "Nashik’s best-known winery and vineyard estate on Gangapur–Savargaon road.",
+    "body": [
+      "Nashik’s best-known winery and vineyard estate on Gangapur–Savargaon road.",
+      "Tours and tastings explain why Nashik is called India’s wine capital. Best visited on non-snan days.",
+      "Timings and access can change during the Kumbh. Check local notices before you travel."
+    ],
+    "image": "/images/attractions/sula-vineyards.jpg",
+    "mapsQuery": "Sula Vineyards, Nashik"
+  },
+  {
+    "slug": "harihar-fort",
+    "name": "Harihar Fort",
+    "category": "trek",
+    "distanceKm": 40,
+    "summary": "A dramatic hill fort near Trimbakeshwar, famous for its steep rock-cut steps.",
+    "body": [
+      "A dramatic hill fort near Trimbakeshwar, famous for its steep rock-cut steps.",
+      "One of the most photographed treks in Maharashtra. Avoid in heavy rain and go with an experienced guide.",
+      "Timings and access can change during the Kumbh. Check local notices before you travel."
+    ],
+    "image": "/images/attractions/harihar-fort.jpg",
+    "mapsQuery": "Harihar Fort, Nashik"
+  },
+  {
+    "slug": "someshwar-temple",
+    "name": "Someshwar Temple & Waterfall",
+    "category": "temple",
+    "distanceKm": 8,
+    "summary": "A Shiva temple on the Godavari on Gangapur Road, with the seasonal Dudhsagar waterfall nearby.",
+    "body": [
+      "A Shiva temple on the Godavari on Gangapur Road, with the seasonal Dudhsagar waterfall nearby.",
+      "A pleasant riverside spot with boating and gardens, popular with families in the monsoon.",
+      "Timings and access can change during the Kumbh. Check local notices before you travel."
+    ],
+    "image": "/images/attractions/someshwar-temple.jpg",
+    "mapsQuery": "Someshwar Temple, Nashik"
+  },
+  {
+    "slug": "muktidham",
+    "name": "Muktidham Temple",
+    "category": "temple",
+    "distanceKm": 9,
+    "summary": "A white-marble temple at Nashik Road with replicas of the twelve Jyotirlingas.",
+    "body": [
+      "A white-marble temple at Nashik Road with replicas of the twelve Jyotirlingas.",
+      "The walls carry verses of the Bhagavad Gita. Convenient to visit on arrival at Nashik Road station.",
+      "Timings and access can change during the Kumbh. Check local notices before you travel."
+    ],
+    "image": "/images/attractions/muktidham.jpg",
+    "mapsQuery": "Muktidham Temple, Nashik Road"
+  },
+  {
+    "slug": "saptashrungi",
+    "name": "Saptashrungi Devi, Vani",
+    "category": "temple",
+    "distanceKm": 60,
+    "summary": "One of the Shakti Peethas of Maharashtra, a hilltop shrine of the eighteen-armed Goddess Saptashrungi.",
+    "body": [
+      "One of the Shakti Peethas of Maharashtra, a hilltop shrine of the eighteen-armed Goddess Saptashrungi.",
+      "Reach by road to the foot of the hill, then by steps or the funicular trolley. A half-day trip from Nashik.",
+      "Timings and access can change during the Kumbh. Check local notices before you travel."
+    ],
+    "image": "/images/attractions/saptashrungi.jpg",
+    "mapsQuery": "Saptashrungi Devi Temple, Vani"
+  },
+  {
+    "slug": "kushavarta-kund",
+    "name": "Kushavarta Kund, Trimbakeshwar",
+    "category": "temple",
+    "distanceKm": 30,
+    "summary": "The sacred tank in Trimbakeshwar where the Godavari is believed to re-emerge, and the Shaiva Amrit Snan site.",
+    "body": [
+      "The sacred tank in Trimbakeshwar where the Godavari is believed to re-emerge, and the Shaiva Amrit Snan site.",
+      "Pilgrims bathe here before darshan at the Jyotirlinga. On 12 September 2027 the akhadas bathe first.",
+      "Timings and access can change during the Kumbh. Check local notices before you travel."
+    ],
+    "image": "/images/attractions/kushavarta-kund.jpg",
+    "mapsQuery": "Kushavarta Kund, Trimbakeshwar"
+  }
+]
