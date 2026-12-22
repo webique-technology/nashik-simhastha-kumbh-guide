@@ -44,7 +44,7 @@ export default async function AmritSnanPage() {
         ]}
       />
 
-      <section className="section section--white section--tight">
+      {/* <section className="section section--white section--tight">
         <div className="container">
           <div className="countdown-wrap">
             <p className="countdown-label">Countdown to the first Amrit Snan</p>
@@ -69,7 +69,7 @@ export default async function AmritSnanPage() {
           </div>
           <p className="center muted-p">Dates are subject to official confirmation. Verify with the Kumbh authority before travelling.</p>
         </div>
-      </section>
+      </section> */}
 
       <ArticleLayout toc={TOC}>
         <Block id="meaning" eyebrow="Nectar bath" title="The Meaning of Amrit Snan" image="/images/pages/sadhus.jpg" imageAlt="Naga sadhus at a Kumbh">

@@ -1,0 +1,647 @@
+@use './Variabels.scss' as *;
+
+.ad-page {
+    background-color: $cream;
+    color: $ink;
+    font-family: $font-body;
+    padding: 2rem 1rem 4rem;
+}
+
+.ad-container {
+    max-width: 1240px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1.75rem;
+}
+
+/* =========================================================
+   Top Metrics Strip
+   ========================================================= */
+.ad-metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+}
+
+.ad-metric-card {
+    background-color: $white;
+    border: 1px solid $line;
+    border-radius: 16px;
+    padding: 1.15rem 1.25rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 0.75rem;
+    box-shadow: 0 4px 16px rgba(122, 31, 43, 0.04);
+}
+
+.ad-metric-content {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.ad-metric-label {
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: $muted;
+}
+
+.ad-metric-value {
+    font-family: $font-display;
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: $maroon-d;
+    line-height: 1.15;
+}
+
+.ad-metric-sub {
+    font-size: 0.76rem;
+    color: $ink-muted;
+}
+
+.ad-metric-icon-wrap {
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    background-color: $saffron-soft;
+    color: $maroon;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+/* =========================================================
+   Main 2-Column Layout
+   ========================================================= */
+.ad-layout-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 310px;
+    gap: 1.75rem;
+    align-items: start;
+}
+
+.ad-main-column {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.ad-card {
+    background-color: $white;
+    border: 1px solid $line;
+    border-radius: 20px;
+    padding: 1.75rem;
+    box-shadow: 0 6px 24px rgba(122, 31, 43, 0.05);
+}
+
+.ad-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-bottom: 1.1rem;
+}
+
+.ad-card-header-stack {
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.ad-card-title {
+    font-family: $font-display;
+    font-size: 1.55rem;
+    font-weight: 700;
+    color: $maroon-d;
+    margin: 0;
+    line-height: 1.2;
+}
+
+.ad-card-desc {
+    margin: 0;
+    font-size: 0.88rem;
+    color: $muted;
+    line-height: 1.5;
+}
+
+.ad-pill-badge {
+    font-size: 0.66rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    padding: 0.28rem 0.7rem;
+    border-radius: 999px;
+    background-color: $saffron-soft;
+    color: $maroon;
+}
+
+.ad-prose {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+    margin-bottom: 1.35rem;
+
+    p {
+        margin: 0;
+        font-size: 0.92rem;
+        line-height: 1.65;
+        color: $ink-muted;
+    }
+}
+
+.ad-action-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.ad-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    font-family: $font-body;
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 0.6rem 1.25rem;
+    border-radius: 999px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.ad-btn-primary {
+    background-color: $maroon-d;
+    color: $white;
+
+    &:hover {
+        background-color: $maroon;
+    }
+}
+
+.ad-btn-outline {
+    background-color: $white;
+    color: $maroon-d;
+    border-color: $maroon-d;
+
+    &:hover {
+        background-color: $peach;
+    }
+}
+
+/* =========================================================
+   Timings Table
+   ========================================================= */
+.ad-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid $line;
+    border-radius: 12px;
+}
+
+.ad-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 500px;
+    font-size: 0.86rem;
+
+    thead th {
+        background-color: $sand;
+        color: $maroon-d;
+        font-size: 0.68rem;
+        font-weight: 700;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+        text-align: left;
+        padding: 0.75rem 1rem;
+        border-bottom: 1px solid $line;
+    }
+
+    tbody td {
+        padding: 0.9rem 1rem;
+        border-bottom: 1px solid $line;
+        vertical-align: middle;
+    }
+
+    tbody tr:last-child td {
+        border-bottom: none;
+    }
+}
+
+.ad-td-strong {
+    font-weight: 700;
+    color: $ink;
+}
+
+.ad-td-mono {
+    font-variant-numeric: tabular-nums;
+    font-weight: 600;
+    color: $maroon;
+    white-space: nowrap;
+}
+
+.ad-td-muted {
+    color: $ink-muted;
+}
+
+/* =========================================================
+   Two-Column Info Cards (Pujas & Etiquette)
+   ========================================================= */
+.ad-two-col-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+}
+
+.ad-info-card {
+    border-radius: 18px;
+    padding: 1.4rem;
+    border: 1px solid $line;
+
+    &.ad-info-light {
+        background-color: $white;
+    }
+
+    &.ad-info-peach {
+        background-color: $peach;
+    }
+}
+
+.ad-info-title {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-family: $font-display;
+    font-size: 1.25rem;
+    color: $maroon-d;
+    margin: 0 0 0.85rem;
+}
+
+.ad-info-icon {
+    color: $saffron-d;
+    flex-shrink: 0;
+}
+
+.ad-info-list {
+    margin: 0;
+    padding-left: 1.1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: $ink-muted;
+
+    strong {
+        color: $ink;
+    }
+}
+
+/* =========================================================
+   Sidebar Widgets
+   ========================================================= */
+.ad-sidebar {
+    height: 100%;
+}
+
+.ad-sidebar-sticky {
+    position: sticky;
+    top: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+
+    @media(max-width:1024px) {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media(max-width:576px) {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+
+.ad-widget {
+    border-radius: 18px;
+    padding: 1.35rem;
+}
+
+.ad-logistics-widget {
+    background-color: $white;
+    border: 1px solid $line;
+    box-shadow: 0 4px 16px rgba(122, 31, 43, 0.04);
+}
+
+.ad-nearby-widget {
+    background-color: $peach;
+    border: 1px solid $line;
+}
+
+.ad-widget-title {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-family: $font-display;
+    font-size: 1.25rem;
+    color: $maroon-d;
+    margin: 0 0 0.9rem;
+    padding-bottom: 0.65rem;
+    border-bottom: 1px solid $line;
+}
+
+.ad-widget-icon {
+    color: $saffron-d;
+}
+
+.ad-kv-list {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.ad-kv-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 0.82rem;
+
+    dt {
+        color: $muted;
+    }
+
+    dd {
+        margin: 0;
+        font-weight: 700;
+        color: $ink;
+        text-align: right;
+    }
+}
+
+.ad-promo-card {
+    background-color: $dark-surface;
+    color: $white;
+}
+
+.ad-promo-eyebrow {
+    display: block;
+    font-size: 0.66rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: $gold;
+    margin-bottom: 0.45rem;
+}
+
+.ad-promo-title {
+    font-family: $font-display;
+    font-size: 1.3rem;
+    margin: 0 0 0.5rem;
+    color: $white;
+    line-height: 1.25;
+}
+
+.ad-promo-text {
+    font-size: 0.82rem;
+    line-height: 1.55;
+    color: $sand;
+    margin: 0 0 1.1rem;
+}
+
+.ad-promo-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    background-color: $gold;
+    color: $maroon-d;
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 0.6rem 1rem;
+    border-radius: 999px;
+    transition: opacity 0.2s ease;
+
+    &:hover {
+        opacity: 0.9;
+    }
+}
+
+/* =========================================================
+   Tabbed Planner Section
+   ========================================================= */
+.ad-planner-section {
+    background-color: $white;
+    border: 1px solid $line;
+    border-radius: 22px;
+    padding: 1.75rem;
+    box-shadow: 0 6px 24px rgba(122, 31, 43, 0.05);
+}
+
+.ad-planner-title {
+    font-family: $font-display;
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: $maroon-d;
+    margin: 0 0 1rem;
+}
+
+.ad-tab-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    padding-bottom: 1.1rem;
+    border-bottom: 1px solid $line;
+    margin-bottom: 1.25rem;
+}
+
+.ad-tab-pill {
+    border: 1px solid $border-light;
+    background-color: $cream;
+    color: $ink-muted;
+    font-family: $font-body;
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 0.45rem 1.05rem;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+
+    &:hover {
+        border-color: $maroon;
+        color: $maroon;
+    }
+
+    &.is-active {
+        background-color: $maroon-d;
+        border-color: $maroon-d;
+        color: $white;
+    }
+}
+
+.ad-planner-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+}
+
+.ad-planner-panel {
+    background-color: $cream;
+    border: 1px solid $line;
+    border-radius: 14px;
+    padding: 1.25rem;
+}
+
+.ad-panel-title {
+    font-family: $font-display;
+    font-size: 1.2rem;
+    color: $maroon-d;
+    margin: 0 0 0.85rem;
+    padding-bottom: 0.55rem;
+    border-bottom: 1px solid $line;
+}
+
+.ad-panel-list {
+    margin: 0;
+    padding-left: 1.1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+    font-size: 0.84rem;
+    line-height: 1.5;
+    color: $ink-muted;
+}
+
+/* =========================================================
+   Bottom 3-Column Feature Cards
+   ========================================================= */
+.ad-feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+}
+
+.ad-feature-card {
+    border-radius: 18px;
+    padding: 1.45rem;
+    border: 1px solid $line;
+
+    &.ad-feature-light {
+        background-color: $white;
+
+        .ad-feature-icon {
+            color: $maroon;
+        }
+
+        .ad-feature-title {
+            color: $maroon-d;
+        }
+
+        .ad-feature-desc {
+            color: $ink-muted;
+        }
+    }
+
+    &.ad-feature-peach {
+        background-color: $peach;
+
+        .ad-feature-icon {
+            color: $saffron-d;
+        }
+
+        .ad-feature-title {
+            color: $maroon-d;
+        }
+
+        .ad-feature-desc {
+            color: $ink-muted;
+        }
+    }
+
+    &.ad-feature-dark {
+        background-color: $dark-surface;
+        border-color: $dark-surface;
+
+        .ad-feature-icon {
+            color: $gold;
+        }
+
+        .ad-feature-title {
+            color: $white;
+        }
+
+        .ad-feature-desc {
+            color: $sand;
+        }
+    }
+}
+
+.ad-feature-icon-wrap {
+    margin-bottom: 0.75rem;
+}
+
+.ad-feature-title {
+    font-family: $font-display;
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin: 0 0 0.45rem;
+    line-height: 1.25;
+}
+
+.ad-feature-desc {
+    margin: 0;
+    font-size: 0.84rem;
+    line-height: 1.55;
+}
+
+/* =========================================================
+   Responsive Breakpoints
+   ========================================================= */
+@media (max-width: 1024px) {
+    .ad-metrics-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .ad-layout-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ad-sidebar-sticky {
+        position: static;
+    }
+
+    .ad-feature-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+
+    .ad-card,
+    .ad-planner-section {
+        padding: 1.25rem;
+    }
+
+    .ad-two-col-grid,
+    .ad-planner-grid,
+    .ad-feature-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .ad-metrics-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ad-page {
+        padding: 1rem 0.75rem 3rem;
+    }
+}

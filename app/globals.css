@@ -328,6 +328,10 @@ ol {
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--line);
   transition: box-shadow 0.25s ease;
+
+  @media(max-width:900px) {
+    overflow: hidden;
+  }
 }
 
 .site-header__inner {
@@ -915,6 +919,14 @@ ol {
   grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
 }
 
+.grid-transport {
+  grid-template-columns: repeat(auto-fill, minmax(385px, 1fr));
+}
+
+.grid-transport-2 {
+  grid-template-columns: repeat(auto-fill, minmax(345px, 1fr));
+}
+
 .tilt {
   height: 100%;
   transform-style: preserve-3d;
@@ -1040,9 +1052,9 @@ ol {
 }
 
 .svc__icon {
-  position: absolute;
+  /* position: absolute;
   top: 12px;
-  left: 12px;
+  left: 12px; */
   width: 42px;
   height: 42px;
   border-radius: 14px;
@@ -1053,7 +1065,15 @@ ol {
   align-items: center;
   justify-content: center;
   transition: transform 0.3s ease;
+
+  .absolute {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+  }
 }
+
+
 
 .svc:hover .svc__icon {
   transform: scale(1.08) rotate(-4deg);
@@ -2401,16 +2421,15 @@ ol {
 
 /* ----- Detail page small related card css ----- */
 
-header,
+/* header,
 .site-header {
   position: sticky;
-  /* or fixed, keep whatever you currently use */
   top: 0;
   z-index: 9999 !important;
   transform: none !important;
   filter: none !important;
   backdrop-filter: none !important;
-}
+} */
 
 /* ============================================
    Contact Page Section
@@ -2821,6 +2840,12 @@ header,
     justify-content: center;
     margin-top: 8px;
   }
+
+  .grid-transport {
+    /* grid-template-columns: repeat(auto-fill, minmax(365px, 1fr)); */
+    grid-template-columns: 1fr 1fr;
+  }
+
 }
 
 @media (max-width: 768px) {
@@ -2883,6 +2908,11 @@ header,
   .grid--2 {
     grid-template-columns: 1fr;
   }
+
+  /* .grid-transport {
+    grid-template-columns: repeat(auto-fill, minmax(365px, 1fr));
+    grid-template-columns: 1fr 1fr;
+  } */
 
   .grid--3 {
     grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));

@@ -1,0 +1,998 @@
+@use './Variabels.scss' as *;
+
+.bd-page {
+    background-color: $cream;
+    color: $ink;
+    font-family: $font-body;
+    padding: 2rem 1rem 4rem;
+    min-height: 100vh;
+}
+
+.bd-container {
+    max-width: 1240px;
+    margin: 0 auto;
+}
+
+/* =========================================================
+   Top Metrics Grid
+   ========================================================= */
+.bd-metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin-bottom: 1.75rem;
+}
+
+.bd-metric-card {
+    background-color: $white;
+    border: 1px solid $line;
+    border-radius: 16px;
+    padding: 1.15rem 1.25rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 0.75rem;
+    box-shadow: 0 4px 16px rgba(122, 31, 43, 0.04);
+}
+
+.bd-metric-content {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.bd-metric-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: $muted;
+}
+
+.bd-metric-value {
+    font-family: $font-display;
+    font-size: 1.55rem;
+    font-weight: 700;
+    color: $maroon-d;
+    line-height: 1.15;
+}
+
+.bd-metric-sub {
+    font-size: 0.78rem;
+    color: $ink-muted;
+}
+
+.bd-metric-icon-wrap {
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    background-color: $saffron-soft;
+    color: $maroon;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+/* =========================================================
+   Main 2-Column Layout
+   ========================================================= */
+.bd-layout-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 310px;
+    gap: 1.75rem;
+    align-items: start;
+}
+
+.bd-main-content {
+    background-color: $white;
+    border: 1px solid $line;
+    border-radius: $radius;
+    padding: 2rem;
+    box-shadow: $shadow;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+/* Hero Media */
+.bd-hero-media {
+    margin: 0;
+}
+
+.bd-hero-img {
+    width: 100%;
+    height: auto;
+    max-height: 440px;
+    object-fit: cover;
+    border-radius: 16px;
+    display: block;
+}
+
+.bd-hero-caption {
+    font-size: 0.8rem;
+    color: $muted;
+    margin-top: 0.6rem;
+}
+
+/* Callout Box */
+.bd-callout {
+    background-color: $peach;
+    border: 1px solid $line;
+    border-radius: 14px;
+    padding: 1rem 1.25rem;
+    display: flex;
+    gap: 0.85rem;
+    align-items: flex-start;
+}
+
+.bd-callout-icon {
+    color: $saffron-d;
+    margin-top: 2px;
+    flex-shrink: 0;
+}
+
+.bd-callout-title {
+    margin: 0 0 0.2rem;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: $maroon-d;
+}
+
+.bd-callout-text {
+    margin: 0;
+    font-size: 0.88rem;
+    line-height: 1.55;
+    color: $ink-muted;
+}
+
+/* Shared Section Headers */
+.bd-section-heading {
+    font-family: $font-display;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: $maroon-d;
+    margin: 0;
+    line-height: 1.2;
+}
+
+.bd-section-desc {
+    font-size: 0.9rem;
+    line-height: 1.55;
+    color: $muted;
+    margin: 0.35rem 0 0;
+}
+
+.bd-section-icon-box {
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    background-color: $saffron-soft;
+    color: $saffron-d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.bd-step-badge {
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    background-color: $saffron-soft;
+    color: $maroon;
+    font-size: 0.78rem;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+/* =========================================================
+   1. Checklist Section
+   ========================================================= */
+.bd-checklist-section {
+    border-bottom: 1px solid $line;
+    padding-bottom: 1.75rem;
+
+    &:last-of-type {
+        border-bottom: none;
+        padding-bottom: 0;
+    }
+}
+
+.bd-checklist-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.5rem;
+}
+
+.bd-checklist-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+    margin-top: 1rem;
+}
+
+.bd-check-item {
+    width: 100%;
+    text-align: left;
+    background-color: $cream;
+    border: 1px solid $border-light;
+    border-radius: 12px;
+    padding: 0.85rem 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    cursor: pointer;
+    font-family: $font-body;
+    font-size: 0.86rem;
+    color: $ink;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+
+    &:hover {
+        border-color: $saffron;
+        background-color: $peach;
+    }
+
+    &.is-checked {
+        background-color: $saffron-soft;
+        border-color: $saffron-d;
+
+        .bd-checkbox {
+            background-color: $maroon;
+            border-color: $maroon;
+            color: $white;
+        }
+
+        .bd-check-label {
+            text-decoration: line-through;
+            color: $muted;
+        }
+    }
+}
+
+.bd-checkbox {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    border: 1.5px solid $border-light;
+    background-color: $white;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+/* =========================================================
+   Card-Wrapped Sections (Table, List Cards, Grid, Routes)
+   ========================================================= */
+.bd-card-section {
+    background-color: $white;
+    border: 1px solid $line;
+    border-radius: 18px;
+    padding: 1.5rem;
+}
+
+.bd-card-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.85rem;
+    margin-bottom: 1.25rem;
+}
+
+/* Filters */
+.bd-filter-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.bd-filter-pill {
+    border: 1px solid $border-light;
+    background-color: $white;
+    color: $ink-muted;
+    padding: 0.4rem 0.9rem;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    font-family: $font-body;
+    cursor: pointer;
+    transition: all 0.2s ease;
+
+    &:hover {
+        border-color: $maroon;
+        color: $maroon;
+    }
+
+    &.is-active {
+        background-color: $maroon-d;
+        border-color: $maroon-d;
+        color: $white;
+    }
+}
+
+/* Table */
+.bd-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid $line;
+    border-radius: 12px;
+}
+
+.bd-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 620px;
+    font-size: 0.86rem;
+
+    thead th {
+        background-color: $sand;
+        color: $maroon-d;
+        font-size: 0.7rem;
+        font-weight: 700;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+        text-align: left;
+        padding: 0.75rem 0.9rem;
+        border-bottom: 1px solid $line;
+    }
+
+    tbody td {
+        padding: 0.85rem 0.9rem;
+        border-bottom: 1px solid $line;
+        vertical-align: middle;
+    }
+
+    tbody tr:last-child td {
+        border-bottom: none;
+    }
+}
+
+.bd-td-title {
+    display: block;
+    color: $ink;
+    font-weight: 700;
+}
+
+.bd-td-sub {
+    display: block;
+    font-size: 0.72rem;
+    color: $muted;
+    text-transform: uppercase;
+    margin-top: 2px;
+}
+
+.bd-td-muted {
+    color: $ink-muted;
+}
+
+.bd-td-mono {
+    font-variant-numeric: tabular-nums;
+    font-weight: 600;
+    color: $ink;
+}
+
+.bd-status-badge {
+    display: inline-block;
+    padding: 0.25rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+
+    &.bd-status-peak,
+    &.bd-status-default {
+        background-color: $saffron-soft;
+        color: $maroon;
+    }
+
+    &.bd-status-moderate {
+        background-color: $peach;
+        color: $saffron-d;
+    }
+}
+
+.bd-inline-note {
+    margin-top: 1rem;
+    background-color: $cream;
+    border: 1px solid $line;
+    border-radius: 10px;
+    padding: 0.75rem 1rem;
+    display: flex;
+    gap: 0.65rem;
+    align-items: flex-start;
+    font-size: 0.82rem;
+    color: $ink-muted;
+
+    p {
+        margin: 0;
+    }
+}
+
+.bd-inline-note-icon {
+    color: $saffron-d;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+/* List Cards */
+.bd-list-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+}
+
+.bd-list-card {
+    background-color: $cream;
+    border: 1px solid $line;
+    border-radius: 14px;
+    padding: 1.15rem 1.25rem;
+}
+
+.bd-list-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.bd-list-card-title-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.bd-list-card-title {
+    font-family: $font-display;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: $maroon-d;
+    margin: 0;
+}
+
+.bd-mini-tag {
+    font-size: 0.66rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 0.2rem 0.55rem;
+    border-radius: 999px;
+    background-color: $saffron-soft;
+    color: $maroon;
+}
+
+.bd-list-card-desc {
+    margin: 0.35rem 0 0;
+    font-size: 0.84rem;
+    color: $ink-muted;
+    line-height: 1.5;
+}
+
+.bd-list-card-stats {
+    text-align: right;
+    flex-shrink: 0;
+}
+
+.bd-stat-main {
+    display: block;
+    font-size: 0.95rem;
+    color: $maroon-d;
+}
+
+.bd-stat-sub {
+    display: block;
+    font-size: 0.76rem;
+    color: $muted;
+    margin-top: 2px;
+}
+
+.bd-tag-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-top: 0.85rem;
+}
+
+.bd-outline-tag {
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: $maroon;
+    background-color: $white;
+    border: 1px solid $border-light;
+    border-radius: 999px;
+    padding: 0.22rem 0.65rem;
+}
+
+/* Comparison Grid (Do's & Don'ts) */
+.bd-comparison-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+}
+
+.bd-compare-card {
+    border-radius: 16px;
+    padding: 1.35rem;
+    border: 1px solid $line;
+
+    &.bd-compare-positive {
+        background-color: $cream;
+    }
+
+    &.bd-compare-negative {
+        background-color: $peach;
+    }
+}
+
+.bd-compare-header {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-bottom: 1rem;
+}
+
+.bd-compare-icon {
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: $saffron-soft;
+    color: $maroon;
+}
+
+.bd-compare-title {
+    font-family: $font-display;
+    font-size: 1.25rem;
+    color: $maroon-d;
+    margin: 0;
+}
+
+.bd-compare-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.bd-compare-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.65rem;
+    font-size: 0.86rem;
+    line-height: 1.5;
+    color: $ink-muted;
+}
+
+.bd-compare-bullet {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: $white;
+    border: 1px solid $border-light;
+    color: $maroon;
+    font-size: 0.72rem;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+/* Category Grid */
+.bd-category-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+.bd-category-box {
+    background-color: $cream;
+    border: 1px solid $line;
+    border-radius: 14px;
+    padding: 1.1rem;
+}
+
+.bd-category-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid $line;
+    padding-bottom: 0.65rem;
+    margin-bottom: 0.75rem;
+}
+
+.bd-category-title-wrap {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-size: 0.9rem;
+    color: $maroon-d;
+}
+
+.bd-cat-icon {
+    color: $saffron-d;
+}
+
+.bd-category-count {
+    font-size: 0.72rem;
+    color: $muted;
+    font-weight: 600;
+}
+
+.bd-category-list {
+    margin: 0;
+    padding-left: 1.1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+    font-size: 0.82rem;
+    color: $ink-muted;
+    line-height: 1.45;
+}
+
+/* Route Grid */
+.bd-route-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.85rem;
+}
+
+.bd-route-card {
+    background-color: $cream;
+    border: 1px solid $line;
+    border-radius: 12px;
+    padding: 0.95rem 1.1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.bd-route-title {
+    display: block;
+    font-size: 0.92rem;
+    color: $maroon-d;
+}
+
+.bd-route-sub {
+    display: block;
+    font-size: 0.76rem;
+    color: $muted;
+    margin-top: 2px;
+}
+
+.bd-route-meta {
+    text-align: right;
+    flex-shrink: 0;
+}
+
+.bd-route-distance {
+    display: block;
+    font-size: 0.9rem;
+    color: $ink;
+}
+
+.bd-route-duration {
+    display: block;
+    font-size: 0.74rem;
+    color: $muted;
+}
+
+/* Footer Topics & Share */
+.bd-footer-bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid $line;
+}
+
+.bd-topics {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.bd-topics-label {
+    font-size: 0.82rem;
+    color: $muted;
+    font-weight: 600;
+}
+
+.bd-topic-pill {
+    background-color: $peach;
+    color: $maroon;
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.28rem 0.75rem;
+    border-radius: 999px;
+}
+
+.bd-share-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    background-color: $cream;
+    border: 1px solid $border-light;
+    border-radius: 999px;
+    padding: 0.45rem 1rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    font-family: $font-body;
+    color: $maroon-d;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+
+    &:hover {
+        background-color: $saffron-soft;
+    }
+}
+
+/* =========================================================
+   Sidebar Widgets
+   ========================================================= */
+.bd-sidebar {
+    height: 100%;
+}
+
+.bd-sidebar-sticky {
+    position: sticky;
+    top: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+
+    @media(max-width:1024px) {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media(max-width:576px) {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+
+.bd-widget {
+    border-radius: 18px;
+    padding: 1.35rem;
+}
+
+.bd-toc-widget {
+    background-color: $white;
+    border: 1px solid $line;
+}
+
+.bd-toc-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: $muted;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid $line;
+    margin-bottom: 0.75rem;
+}
+
+.bd-toc-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.bd-toc-link {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    text-decoration: none;
+    font-size: 0.85rem;
+    color: $ink;
+    padding: 0.3rem 0.4rem;
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+
+    &:hover {
+        background-color: $peach;
+        color: $maroon-d;
+    }
+}
+
+.bd-toc-num {
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: $saffron-d;
+}
+
+.bd-quickref-widget {
+    background-color: $peach;
+    border: 1px solid $line;
+}
+
+.bd-quickref-title {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-family: $font-display;
+    font-size: 1.15rem;
+    color: $maroon-d;
+    margin: 0 0 0.85rem;
+}
+
+.bd-quickref-list {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+}
+
+.bd-quickref-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.75rem;
+    font-size: 0.8rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid $line;
+
+    &:last-child {
+        border-bottom: none;
+        padding-bottom: 0;
+    }
+
+    dt {
+        color: $muted;
+    }
+
+    dd {
+        margin: 0;
+        font-weight: 700;
+        color: $ink;
+        text-align: right;
+    }
+}
+
+.bd-promo-card {
+    background-color: $dark-surface;
+    color: $white;
+}
+
+.bd-promo-eyebrow {
+    display: block;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: $gold;
+    margin-bottom: 0.45rem;
+}
+
+.bd-promo-title {
+    font-family: $font-display;
+    font-size: 1.35rem;
+    line-height: 1.25;
+    margin: 0 0 0.55rem;
+    color: $white;
+}
+
+.bd-promo-text {
+    font-size: 0.82rem;
+    line-height: 1.5;
+    color: $sand;
+    margin: 0 0 1rem;
+}
+
+.bd-promo-btn {
+    display: inline-block;
+    background-color: $gold;
+    color: $maroon-d;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 0.55rem 1.15rem;
+    border-radius: 999px;
+    transition: opacity 0.2s ease;
+
+    &:hover {
+        opacity: 0.9;
+    }
+}
+
+.bd-support-card {
+    background-color: $peach;
+    border: 1px solid $line;
+}
+
+.bd-support-title {
+    font-family: $font-display;
+    font-size: 1.2rem;
+    color: $maroon-d;
+    margin: 0 0 0.35rem;
+}
+
+.bd-support-text {
+    font-size: 0.82rem;
+    color: $ink-muted;
+    line-height: 1.5;
+    margin: 0 0 0.9rem;
+}
+
+.bd-support-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    background-color: $maroon-d;
+    color: $white;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 0.55rem 1.1rem;
+    border-radius: 999px;
+    transition: opacity 0.2s ease;
+
+    &:hover {
+        opacity: 0.92;
+    }
+}
+
+/* =========================================================
+   Responsive Breakpoints
+   ========================================================= */
+@media (max-width: 1024px) {
+    .bd-metrics-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .bd-layout-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .bd-sidebar-sticky {
+        position: static;
+    }
+}
+
+@media (max-width: 768px) {
+    .bd-main-content {
+        padding: 1.25rem;
+    }
+
+    .bd-checklist-grid,
+    .bd-comparison-grid,
+    .bd-category-grid,
+    .bd-route-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .bd-list-card-top {
+        flex-direction: column;
+    }
+
+    .bd-list-card-stats {
+        text-align: left;
+    }
+}
+
+@media (max-width: 480px) {
+    .bd-metrics-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .bd-page {
+        padding: 1rem 0.75rem 3rem;
+    }
+}

@@ -101,7 +101,7 @@ export default function HowToReachPage() {
       </section>
 
       <SectionShell tone="white" eyebrow="Choose your mode" title="Ways to Reach Nashik">
-        <div className="grid grid--2">
+        <div className="grid grid-transport">
           {MODES.map((m, i) => (
             <Reveal key={m.title} delay={(i % 2) * 0.08}>
               <article className="mode">
@@ -122,7 +122,7 @@ export default function HowToReachPage() {
       </SectionShell>
 
       <SectionShell tone="cream" eyebrow="Key routes" title="Distances and Travel Times" text="Approximate figures in normal traffic. On Amrit Snan days expect 5–8 hour delays near Nashik; travel a day early.">
-        <div className="grid grid--3">
+        <div className="grid grid-transport-2">
           {ROUTES.map((r, i) => (
             <Reveal key={r.city} delay={(i % 3) * 0.06}>
               <article className="route">

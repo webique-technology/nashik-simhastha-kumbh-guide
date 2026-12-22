@@ -1,0 +1,689 @@
+@use './Variabels.scss' as *;
+
+.gd-page {
+    background-color: $cream;
+    color: $ink;
+    font-family: $font-body;
+    padding: 2rem 1rem 4rem;
+}
+
+.gd-container {
+    max-width: 1240px;
+    margin: 0 auto;
+}
+
+/* =========================================================
+   Top Metrics Strip
+   ========================================================= */
+.gd-metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin-bottom: 1.75rem;
+}
+
+.gd-metric-card {
+    background-color: $white;
+    border: 1px solid $line;
+    border-radius: 16px;
+    padding: 1.15rem 1.25rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 0.75rem;
+    box-shadow: 0 4px 16px rgba(122, 31, 43, 0.04);
+}
+
+.gd-metric-content {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.gd-metric-label {
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: $muted;
+}
+
+.gd-metric-value {
+    font-family: $font-display;
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: $maroon-d;
+    line-height: 1.15;
+}
+
+.gd-metric-sub {
+    font-size: 0.76rem;
+    color: $ink-muted;
+}
+
+.gd-metric-icon-wrap {
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    background-color: $saffron-soft;
+    color: $maroon;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+/* =========================================================
+   Main 2-Column Layout
+   ========================================================= */
+.gd-layout-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 310px;
+    gap: 1.75rem;
+    align-items: start;
+}
+
+.gd-main-column {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+/* Shared Card Styles */
+.gd-card {
+    background-color: $white;
+    border: 1px solid $line;
+    border-radius: 20px;
+    padding: 1.75rem;
+    box-shadow: 0 6px 24px rgba(122, 31, 43, 0.05);
+}
+
+.gd-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-bottom: 1.1rem;
+}
+
+.gd-card-header-stack {
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.gd-card-title {
+    font-family: $font-display;
+    font-size: 1.55rem;
+    font-weight: 700;
+    color: $maroon-d;
+    margin: 0;
+    line-height: 1.2;
+}
+
+.gd-card-desc {
+    margin: 0;
+    font-size: 0.88rem;
+    color: $muted;
+    line-height: 1.5;
+}
+
+.gd-pill-badge {
+    font-size: 0.66rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    padding: 0.28rem 0.7rem;
+    border-radius: 999px;
+    background-color: $saffron-soft;
+    color: $maroon;
+}
+
+/* Prose & Actions */
+.gd-prose {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+    margin-bottom: 1.35rem;
+
+    p {
+        margin: 0;
+        font-size: 0.92rem;
+        line-height: 1.65;
+        color: $ink-muted;
+    }
+}
+
+.gd-action-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.gd-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    font-family: $font-body;
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 0.6rem 1.25rem;
+    border-radius: 999px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.gd-btn-primary {
+    background-color: $maroon-d;
+    color: $white;
+
+    &:hover {
+        background-color: $maroon;
+        color: $white;
+    }
+}
+
+.gd-btn-outline {
+    background-color: $white;
+    color: $maroon-d;
+    border-color: $maroon-d;
+
+    &:hover {
+        background-color: $peach;
+    }
+}
+
+.gd-btn-full {
+    width: 100%;
+}
+
+.gd-btn-sm {
+    padding: 0.45rem 1rem;
+    font-size: 0.78rem;
+}
+
+/* =========================================================
+   1. Schedule List Section
+   ========================================================= */
+.gd-schedule-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+}
+
+.gd-schedule-item {
+    background-color: $cream;
+    border: 1px solid $line;
+    border-radius: 12px;
+    padding: 1rem 1.15rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.gd-schedule-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
+.gd-schedule-title {
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: $maroon-d;
+}
+
+.gd-schedule-sub {
+    font-size: 0.8rem;
+    color: $muted;
+}
+
+.gd-schedule-time {
+    font-size: 0.82rem;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    color: $ink;
+    white-space: nowrap;
+}
+
+/* =========================================================
+   2. Nearby Circuit Grid
+   ========================================================= */
+.gd-nearby-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.85rem;
+}
+
+.gd-nearby-card {
+    background-color: $cream;
+    border: 1px solid $line;
+    border-radius: 12px;
+    padding: 1rem 1.1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.gd-nearby-content {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
+.gd-nearby-title {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: $maroon-d;
+}
+
+.gd-nearby-sub {
+    font-size: 0.78rem;
+    color: $muted;
+}
+
+.gd-nearby-distance {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: $saffron-d;
+    white-space: nowrap;
+}
+
+/* =========================================================
+   3. Amenities Grid
+   ========================================================= */
+.gd-amenity-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.85rem;
+}
+
+.gd-amenity-card {
+    background-color: $cream;
+    border: 1px solid $line;
+    border-radius: 12px;
+    padding: 1rem;
+}
+
+.gd-amenity-head {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.35rem;
+}
+
+.gd-amenity-icon {
+    color: $saffron-d;
+    flex-shrink: 0;
+}
+
+.gd-amenity-title {
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: $maroon-d;
+}
+
+.gd-amenity-desc {
+    margin: 0;
+    font-size: 0.78rem;
+    line-height: 1.45;
+    color: $muted;
+}
+
+/* =========================================================
+   4. Visiting Windows & Crowd Table
+   ========================================================= */
+.gd-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid $line;
+    border-radius: 12px;
+}
+
+.gd-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 480px;
+    font-size: 0.86rem;
+
+    thead th {
+        background-color: $sand;
+        color: $maroon-d;
+        font-size: 0.68rem;
+        font-weight: 700;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+        text-align: left;
+        padding: 0.75rem 1rem;
+        border-bottom: 1px solid $line;
+    }
+
+    tbody td {
+        padding: 0.9rem 1rem;
+        border-bottom: 1px solid $line;
+        vertical-align: middle;
+    }
+
+    tbody tr:last-child td {
+        border-bottom: none;
+    }
+}
+
+.gd-td-strong {
+    font-weight: 700;
+    color: $ink;
+}
+
+.gd-td-mono {
+    font-variant-numeric: tabular-nums;
+    font-weight: 600;
+    color: $ink-muted;
+}
+
+.gd-crowd-badge {
+    display: inline-block;
+    padding: 0.25rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+
+    &.gd-crowd-calm {
+        background-color: $cream;
+        border: 1px solid $border-light;
+        color: $muted;
+    }
+
+    &.gd-crowd-moderate {
+        background-color: $peach;
+        color: $saffron-d;
+    }
+
+    &.gd-crowd-high {
+        background-color: $saffron-soft;
+        color: $maroon;
+    }
+}
+
+/* =========================================================
+   Sidebar Widgets
+   ========================================================= */
+.gd-sidebar {
+    height: 100%;
+}
+
+.gd-sidebar-sticky {
+    position: sticky;
+    top: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+
+    @media(max-width:1024px) {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media(max-width:576px) {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+
+.gd-widget {
+    border-radius: 18px;
+    padding: 1.35rem;
+}
+
+.gd-reach-widget {
+    background-color: $white;
+    border: 1px solid $line;
+    box-shadow: 0 4px 16px rgba(122, 31, 43, 0.04);
+}
+
+.gd-reach-title {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-family: $font-display;
+    font-size: 1.25rem;
+    color: $maroon-d;
+    margin: 0 0 1rem;
+    padding-bottom: 0.7rem;
+    border-bottom: 1px solid $line;
+}
+
+.gd-reach-icon {
+    color: $saffron-d;
+}
+
+.gd-reach-list {
+    margin: 0 0 1.15rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+}
+
+.gd-reach-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 0.82rem;
+
+    dt {
+        color: $muted;
+    }
+
+    dd {
+        margin: 0;
+        font-weight: 700;
+        color: $ink;
+        text-align: right;
+    }
+}
+
+.gd-tip-card {
+    background-color: $dark-surface;
+    color: $white;
+}
+
+.gd-tip-eyebrow {
+    display: block;
+    font-size: 0.66rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: $gold;
+    margin-bottom: 0.45rem;
+}
+
+.gd-tip-title {
+    font-family: $font-display;
+    font-size: 1.3rem;
+    margin: 0 0 0.5rem;
+    color: $white;
+    line-height: 1.25;
+}
+
+.gd-tip-text {
+    font-size: 0.82rem;
+    line-height: 1.55;
+    color: $sand;
+    margin: 0;
+}
+
+/* =========================================================
+   Bottom Related Ghats Section
+   ========================================================= */
+.gd-related-section {
+    margin-top: 2.5rem;
+    padding-top: 2rem;
+    border-top: 1px solid $line;
+}
+
+.gd-related-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-bottom: 1.25rem;
+}
+
+.gd-related-title {
+    font-family: $font-display;
+    font-size: 1.55rem;
+    font-weight: 700;
+    color: $maroon-d;
+    margin: 0;
+}
+
+.gd-related-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.84rem;
+    font-weight: 700;
+    color: $saffron-d;
+    text-decoration: none;
+
+    &:hover {
+        color: $maroon;
+    }
+}
+
+.gd-related-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+}
+
+.gd-related-card {
+    background-color: $white;
+    border: 1px solid $line;
+    border-radius: 16px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: row;
+    box-shadow: 0 4px 16px rgba(122, 31, 43, 0.04);
+}
+
+.gd-related-media {
+    position: relative;
+    width: 135px;
+    flex-shrink: 0;
+}
+
+.gd-related-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.gd-related-badge {
+    position: absolute;
+    top: 0.55rem;
+    left: 0.55rem;
+    background-color: $white;
+    color: $maroon-d;
+    font-size: 0.62rem;
+    font-weight: 700;
+    padding: 0.2rem 0.5rem;
+    border-radius: 999px;
+}
+
+.gd-related-body {
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 0.5rem;
+}
+
+.gd-related-name {
+    font-family: $font-display;
+    font-size: 1.15rem;
+    margin: 0;
+
+    a {
+        color: $maroon-d;
+        text-decoration: none;
+
+        &:hover {
+            color: $saffron-d;
+        }
+    }
+}
+
+.gd-related-desc {
+    margin: 0;
+    font-size: 0.78rem;
+    line-height: 1.45;
+    color: $muted;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* =========================================================
+   Responsive Breakpoints
+   ========================================================= */
+@media (max-width: 1024px) {
+    .gd-metrics-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gd-layout-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gd-sidebar-sticky {
+        position: static;
+    }
+
+    .gd-related-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .gd-card {
+        padding: 1.25rem;
+    }
+
+    .gd-nearby-grid,
+    .gd-amenity-grid,
+    .gd-related-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gd-schedule-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.35rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .gd-metrics-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gd-related-card {
+        flex-direction: column;
+    }
+
+    .gd-related-media {
+        width: 100%;
+        height: 150px;
+    }
+}
