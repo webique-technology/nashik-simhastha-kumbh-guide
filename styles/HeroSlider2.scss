@@ -10,6 +10,7 @@ $border-light: #e2ceb8;
 $white: #ffffff;
 $font-display: "Libre Baskerville", Georgia, serif;
 $font-body: "Lato", -apple-system, BlinkMacSystemFont, sans-serif;
+$font-deva: "Noto Sans Devanagari", sans-serif;
 
 .hero-slider-2 {
     position: relative;
@@ -300,8 +301,9 @@ $font-body: "Lato", -apple-system, BlinkMacSystemFont, sans-serif;
 
 .hero-devanagari {
     margin: 4px 0 0;
+    font-family: $font-deva;
     font-size: 18px;
-    line-height: 26px;
+    line-height: 28px;
     font-weight: 700;
     color: $saffron-soft;
 }

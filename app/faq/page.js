@@ -6,44 +6,55 @@ import { SectionShell } from '@/components/Content';
 import { getFaqs } from '@/lib/api';
 import { buildMetadata } from '@/lib/seo';
 import { faqSchema } from '@/lib/schema';
+import { getServerLocale } from '@/lib/i18n-server';
+import { createTranslator, getDictionary } from '@/lib/dictionary';
 
 export const revalidate = 600;
 
-export const metadata = buildMetadata({
-  title: 'Nashik Kumbh Mela 2027 FAQ: Dates, Travel, Stay, Rituals & Safety',
-  description:
-    'Answers to the most common questions about Nashik Kumbh Mela 2027: Amrit Snan dates, how to reach, parking, hotels, tent cities, pujas, safety and QR bands.',
-  path: '/faq',
-});
+export async function generateMetadata() {
+  const locale = getServerLocale();
+  const t = createTranslator(getDictionary(locale));
+  return buildMetadata({
+    title: t('pages.faq.metaTitle'),
+    description: t('pages.faq.metaDescription'),
+    path: '/faq',
+    locale,
+  });
+}
 
 export default async function FaqPage() {
-  const faqs = await getFaqs();
-  const topics = [...new Set(faqs.map((f) => f.topic || 'General'))];
+  const locale = getServerLocale();
+  const dict = getDictionary(locale);
+  const p = dict.pages.faq;
+  const faqs = await getFaqs(locale);
+  const topics = [...new Set(faqs.map((f) => f.topic || p.generalTopic))];
+  const makeAnchor = (str, idx) => `topic-${idx}`;
+
   return (
     <>
       <JsonLd data={faqSchema(faqs)} />
       <PageHero
-        eyebrow="Help · FAQ"
-        title="Frequently Asked Questions"
-        intro="Quick answers about dates, travel, stays, rituals and safety at the Nashik Simhastha Kumbh Mela 2027."
-        crumbs={[{ name: 'FAQ', path: '/faq' }]}
+        eyebrow={p.eyebrow}
+        title={p.title}
+        intro={p.intro}
+        crumbs={[{ name: p.crumb, path: '/faq' }]}
       >
         <div className="chips">
-          {topics.map((t) => (
-            <a key={t} href={`#${t.toLowerCase().replace(/\W+/g, '-')}`} className="chip">
-              {t}
+          {topics.map((tName, idx) => (
+            <a key={tName} href={`#${makeAnchor(tName, idx)}`} className="chip">
+              {tName}
             </a>
           ))}
         </div>
       </PageHero>
       <SectionShell tone="cream" narrow>
-        {topics.map((t) => (
-          <Reveal key={t} className="faq-group">
-            <div id={t.toLowerCase().replace(/\W+/g, '-')} className="anchor" />
-            <h2 className="h3" style={{ marginTop: 32 }}>{t}</h2>
+        {topics.map((tName, idx) => (
+          <Reveal key={tName} className="faq-group">
+            <div id={makeAnchor(tName, idx)} className="anchor" />
+            <h2 className="h3" style={{ marginTop: 32 }}>{tName}</h2>
             <div className="faq">
               {faqs
-                .filter((f) => (f.topic || 'General') === t)
+                .filter((f) => (f.topic || p.generalTopic) === tName)
                 .map((f) => (
                   <details key={f.question}>
                     <summary>{f.question}</summary>
@@ -54,7 +65,7 @@ export default async function FaqPage() {
           </Reveal>
         ))}
         <p className="muted-p">
-          Still have a question? <Link href="/contact">Contact our help desk</Link>.
+          {p.stillQuestion} <Link href="/contact">{p.contactHelpDesk}</Link>.
         </p>
       </SectionShell>
     </>

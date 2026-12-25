@@ -5,28 +5,41 @@ import { GhatCard } from '@/components/Cards';
 import { getGhats } from '@/lib/api';
 import { buildMetadata } from '@/lib/seo';
 import { itemListSchema } from '@/lib/schema';
+import { getServerLocale } from '@/lib/i18n-server';
+import { createTranslator, getDictionary } from '@/lib/dictionary';
 
 export const revalidate = 600;
 
-export const metadata = buildMetadata({
-  title: 'Pooja Ghats in Nashik: Ramkund, Kapila, Tapovan & More',
-  description:
-    'Guide to the sacred pooja ghats of the Godavari at Nashik Kumbh Mela 2027: Ramkund, Ganga Ghat, Goda Park, Kapila, Ram, Tapovan, Sita and more, with directions.',
-  path: '/ghats',
-});
+export async function generateMetadata() {
+  const locale = getServerLocale();
+  const t = createTranslator(getDictionary(locale));
+  return buildMetadata({
+    title: t('pages.ghats.metaTitle'),
+    description: t('pages.ghats.metaDescription'),
+    path: '/ghats',
+    locale,
+  });
+}
 
 export default async function GhatsPage() {
-  const items = await getGhats();
+  const locale = getServerLocale();
+  const t = createTranslator(getDictionary(locale));
+  const items = await getGhats(locale);
   return (
     <>
-      <JsonLd data={itemListSchema('Pooja ghats in Nashik', items.map((g) => ({ name: g.name, path: `/ghats/${g.slug}` })))} />
+      <JsonLd
+        data={itemListSchema(
+          t('pages.ghats.schemaName'),
+          items.map((g) => ({ name: g.name, path: `/ghats/${g.slug}` }))
+        )}
+      />
       <PageHero
-        eyebrow="Sacred Bathing Destinations"
-        title="Pooja Ghats at Nashik Kumbh Mela"
-        intro="The holiest ghats of the Godavari where pilgrims gather for sacred snan, rituals and ceremonies during the Simhastha Kumbh Mela."
+        eyebrow={t('pages.ghats.eyebrow')}
+        title={t('pages.ghats.title')}
+        intro={t('pages.ghats.intro')}
         image="/images/ghats/ramkund.jpg"
-        imageAlt="Pilgrim ghat by the river during Kumbh Mela"
-        crumbs={[{ name: 'Pooja Ghats', path: '/ghats' }]}
+        imageAlt={t('pages.ghats.imageAlt')}
+        crumbs={[{ name: t('pages.ghats.crumb'), path: '/ghats' }]}
       />
       <section className="section section--cream">
         <div className="container grid grid--2">

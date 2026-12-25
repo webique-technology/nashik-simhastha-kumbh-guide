@@ -1,0 +1,1159 @@
+[
+  {
+    "slug": "ramkund-ghat",
+    "name": "Ramkund",
+    "badge": "Amrit Snan Center",
+    "overviewTitle": "Heritage & Sacred Significance",
+    "summary": "The holiest bathing ghat on the Godavari in Panchavati, where Lord Rama is believed to have bathed. The main Vaishnav Amrit Snan takes place here.",
+    "body": [
+      "The holiest bathing ghat on the Godavari in Panchavati, where Lord Rama is believed to have bathed. The main Vaishnav Amrit Snan takes place here.",
+      "Ramkund is surrounded by temples and is the site of asthi visarjan and pind daan rituals throughout the year.",
+      "Ghat access, timings and crowd control change during Amrit Snan days. Follow the directions of local authorities and volunteers."
+    ],
+    "image": "/images/ghats/ramkund.jpg",
+    "mapsQuery": "Ramkund, Nashik",
+    "metrics": [
+      {
+        "label": "Significance",
+        "value": "Main Kund",
+        "subtext": "Vaishnav Amrit Snan",
+        "icon": "landmark"
+      },
+      {
+        "label": "Daily Aarti",
+        "value": "~05:30 & 19:15",
+        "subtext": "Morning & Evening",
+        "icon": "flame"
+      },
+      {
+        "label": "Hourly Capacity",
+        "value": "~1.2 Lakh / hr",
+        "subtext": "Peak pilgrim flow",
+        "icon": "users"
+      },
+      {
+        "label": "Shuttle Walk",
+        "value": "~2.8 km",
+        "subtext": "From Tapovan Hub",
+        "icon": "footprints"
+      }
+    ],
+    "reachTitle": "How to Reach Ramkund",
+    "reachInfo": [
+      {
+        "label": "Shuttle Hub",
+        "value": "Tapovan Hub"
+      },
+      {
+        "label": "Pedestrian Walk",
+        "value": "~2.8 km (~35 min)"
+      },
+      {
+        "label": "Nashik Road Stn",
+        "value": "~10.2 km"
+      }
+    ],
+    "tipCard": {
+      "eyebrow": "Asthi Visarjan Desk",
+      "title": "Registered Pandit Counter",
+      "description": "Use the official municipal pandit desk beside Ramkund for transparent ritual fees and clean river immersion guidelines."
+    },
+    "sections": [
+      {
+        "id": "snan-order",
+        "type": "schedule-list",
+        "title": "Amrit Snan Order & Sacred Rituals",
+        "description": "Indicative procession sequence on main Amrit Snan days and year-round ritual desks at Ramkund.",
+        "items": [
+          {
+            "title": "1. Nirmohi Akhada Procession",
+            "subtitle": "Leads the Vaishnav royal bath from Tapovan Sadhugram",
+            "time": "~05:30 - 07:00"
+          },
+          {
+            "title": "2. Digambar & Nirvani Akhadas",
+            "subtitle": "Ceremonial flags, palanquins, and sacred dip at main kund",
+            "time": "~07:15 - 10:15"
+          },
+          {
+            "title": "3. General Public Snan & Asthi Visarjan",
+            "subtitle": "Open to all devotees after Akhada barriers clear",
+            "time": "~10:30 - 21:00"
+          }
+        ]
+      },
+      {
+        "id": "temple-circuit",
+        "type": "nearby-grid",
+        "title": "Panchavati Temple Circuit Around Ramkund",
+        "description": "Historic shrines within a short walk of the Ramkund complex.",
+        "items": [
+          {
+            "title": "Kapaleshwar Mandir",
+            "subtitle": "Ancient Shiva shrine overlooking kund",
+            "distance": "~150 m"
+          },
+          {
+            "title": "Sundarnarayan Temple",
+            "subtitle": "18th-century Vishnu temple at west bank",
+            "distance": "~200 m"
+          },
+          {
+            "title": "Kalaram Mandir",
+            "subtitle": "Black basalt Rama temple in Panchavati",
+            "distance": "~250 m"
+          },
+          {
+            "title": "Sita Gufa",
+            "subtitle": "Sacred cave near Panchavati banyan trees",
+            "distance": "~300 m"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ganga-ghat",
+    "name": "Ganga Ghat",
+    "badge": "Evening Aarti",
+    "overviewTitle": "Calm Riverfront & Goda Aarti",
+    "summary": "A peaceful stretch of the Godavari riverfront near Panchavati, known for the evening Goda Aarti.",
+    "body": [
+      "A peaceful stretch of the Godavari riverfront near Panchavati, known for the evening Goda Aarti.",
+      "Rows of small temples line the steps, and diyas float on the river at dusk.",
+      "Ghat access, timings and crowd control change during Amrit Snan days. Follow the directions of local authorities and volunteers."
+    ],
+    "image": "/images/ghats/ganga-ghat.jpg",
+    "mapsQuery": "Ganga Ghat, Nashik",
+    "metrics": [
+      {
+        "label": "Highlight",
+        "value": "Goda Aarti",
+        "subtext": "Floating river diyas",
+        "icon": "flame"
+      },
+      {
+        "label": "Aarti Time",
+        "value": "~19:00",
+        "subtext": "Daily at dusk",
+        "icon": "flame"
+      },
+      {
+        "label": "From Ramkund",
+        "value": "~600 m",
+        "subtext": "8 min walk",
+        "icon": "compass"
+      },
+      {
+        "label": "Shuttle Walk",
+        "value": "~2.2 km",
+        "subtext": "From Panchavati Hub",
+        "icon": "footprints"
+      }
+    ],
+    "reachTitle": "How to Reach Ganga Ghat",
+    "reachInfo": [
+      {
+        "label": "Shuttle Hub",
+        "value": "Panchavati Depot"
+      },
+      {
+        "label": "From Ramkund",
+        "value": "~600 m (~8 min)"
+      },
+      {
+        "label": "Nashik Road Stn",
+        "value": "~9.8 km"
+      }
+    ],
+    "tipCard": {
+      "eyebrow": "Evening Aarti Tip",
+      "title": "Arrive Before Sunset",
+      "description": "Reach the upper steps 20–30 minutes before the evening Goda Aarti for calmer seating and clear views of the river lamps."
+    },
+    "sections": [
+      {
+        "id": "ganga-crowd",
+        "type": "crowd-table",
+        "title": "Visiting Windows & Crowd Levels",
+        "description": "Typical footfall across the day at Ganga Ghat.",
+        "columns": [
+          "Time / Day",
+          "Window",
+          "Crowd Level"
+        ],
+        "rows": [
+          {
+            "label": "Dawn Bath",
+            "window": "~05:00 - 07:30",
+            "level": "Calm",
+            "variant": "calm"
+          },
+          {
+            "label": "Evening Goda Aarti",
+            "window": "~18:30 - 20:00",
+            "level": "Moderate",
+            "variant": "moderate"
+          },
+          {
+            "label": "Amrit Snan Days",
+            "window": "~08:00 - 19:00",
+            "level": "High",
+            "variant": "high"
+          }
+        ]
+      },
+      {
+        "id": "ganga-nearby",
+        "type": "nearby-grid",
+        "title": "Nearby Landmarks",
+        "description": "Walking connections from Ganga Ghat.",
+        "items": [
+          {
+            "title": "Ramkund",
+            "subtitle": "Main bathing kund",
+            "distance": "~600 m"
+          },
+          {
+            "title": "Ahilyabai Holkar Bridge",
+            "subtitle": "Riverfront crossing",
+            "distance": "~350 m"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "goda-park-ghat",
+    "name": "Goda Park Ghat",
+    "badge": "Elder Friendly",
+    "overviewTitle": "Modern Riverfront & Family Access",
+    "summary": "Modern riverfront access with wide steps and gardens near Goda Park.",
+    "body": [
+      "Modern riverfront access with wide steps and gardens near Goda Park.",
+      "A calmer option for families on busy days, with easier access than the inner Panchavati ghats.",
+      "Ghat access, timings and crowd control change during Amrit Snan days. Follow the directions of local authorities and volunteers."
+    ],
+    "image": "/images/ghats/goda-park-ghat.jpg",
+    "mapsQuery": "Goda Park Ghat, Nashik",
+    "metrics": [
+      {
+        "label": "Best For",
+        "value": "Elders & Kids",
+        "subtext": "Wheelchair ramps",
+        "icon": "accessibility"
+      },
+      {
+        "label": "Daily Aarti",
+        "value": "~06:15 & 18:45",
+        "subtext": "Garden promenade",
+        "icon": "flame"
+      },
+      {
+        "label": "Hourly Capacity",
+        "value": "~95,000 / hr",
+        "subtext": "Wide terraced steps",
+        "icon": "users"
+      },
+      {
+        "label": "Shuttle Walk",
+        "value": "~1.9 km",
+        "subtext": "Flat paved approach",
+        "icon": "footprints"
+      }
+    ],
+    "reachTitle": "How to Reach Goda Park",
+    "reachInfo": [
+      {
+        "label": "Shuttle Hub",
+        "value": "Panchavati Depot"
+      },
+      {
+        "label": "Pedestrian Walk",
+        "value": "~1.9 km (~24 min)"
+      },
+      {
+        "label": "Mahamarg Bus Stand",
+        "value": "~3.8 km"
+      }
+    ],
+    "tipCard": {
+      "eyebrow": "Senior Citizen Tip",
+      "title": "Request Gate 2 E-Cart",
+      "description": "Battery-operated shuttle carts generally operate between outer drop-off points and Goda Park Gate 2 for elders and differently abled pilgrims."
+    },
+    "sections": [
+      {
+        "id": "amenities",
+        "type": "amenity-grid",
+        "title": "Accessibility & Family Amenities",
+        "description": "Designed to make holy bathing comfortable for seniors, children, and wheelchair users.",
+        "items": [
+          {
+            "icon": "accessibility",
+            "title": "Step-Free Ramps",
+            "description": "Gentle slopes to water's edge"
+          },
+          {
+            "icon": "tree",
+            "title": "Shaded Seating",
+            "description": "Tree-lined garden benches"
+          },
+          {
+            "icon": "family",
+            "title": "Family Rooms",
+            "description": "Enclosed changing & nursing"
+          },
+          {
+            "icon": "droplets",
+            "title": "RO Water Points",
+            "description": "Along the promenade"
+          },
+          {
+            "icon": "medical",
+            "title": "First-Aid & Wheelchairs",
+            "description": "Assistance desk at Gate 2"
+          },
+          {
+            "icon": "lock",
+            "title": "Cloakroom Counters",
+            "description": "Token storage near main gate"
+          }
+        ]
+      },
+      {
+        "id": "crowd-windows",
+        "type": "crowd-table",
+        "title": "Best Visiting Windows & Crowd Levels",
+        "description": "How Goda Park Ghat compares across regular and major bathing dates.",
+        "columns": [
+          "Time / Day",
+          "Window",
+          "Crowd Level"
+        ],
+        "rows": [
+          {
+            "label": "Early Morning (Regular Days)",
+            "window": "~05:30 - 08:30",
+            "level": "Calm",
+            "variant": "calm"
+          },
+          {
+            "label": "Parvakal Bathing Days",
+            "window": "~06:00 - 17:00",
+            "level": "Moderate",
+            "variant": "moderate"
+          },
+          {
+            "label": "Amrit Snan Days",
+            "window": "~10:30 - 21:00",
+            "level": "High",
+            "variant": "high"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "kapila-ghat",
+    "name": "Kapila Ghat",
+    "badge": "Sangam Ghat",
+    "overviewTitle": "Confluence of Kapila & Godavari",
+    "summary": "A sacred ghat near the confluence of the Kapila and Godavari rivers, close to Tapovan.",
+    "body": [
+      "A sacred ghat near the confluence of the Kapila and Godavari rivers, close to Tapovan.",
+      "Used for Simhastha rituals and associated with the sage Kapila.",
+      "Ghat access, timings and crowd control change during Amrit Snan days. Follow the directions of local authorities and volunteers."
+    ],
+    "image": "/images/ghats/kapila-ghat.jpg",
+    "mapsQuery": "Kapila Ghat, Nashik",
+    "metrics": [
+      {
+        "label": "Significance",
+        "value": "Sangam",
+        "subtext": "Kapila–Godavari meet",
+        "icon": "landmark"
+      },
+      {
+        "label": "Hourly Capacity",
+        "value": "~70,000 / hr",
+        "subtext": "Open east bank",
+        "icon": "users"
+      },
+      {
+        "label": "Shuttle Walk",
+        "value": "~1.2 km",
+        "subtext": "From Tapovan Camp",
+        "icon": "footprints"
+      },
+      {
+        "label": "Best Window",
+        "value": "Morning",
+        "subtext": "~06:00 - 09:00",
+        "icon": "flame"
+      }
+    ],
+    "reachTitle": "How to Reach Kapila Ghat",
+    "reachInfo": [
+      {
+        "label": "Shuttle Hub",
+        "value": "Tapovan Camp"
+      },
+      {
+        "label": "Pedestrian Walk",
+        "value": "~1.2 km (~15 min)"
+      },
+      {
+        "label": "Dwarka Circle",
+        "value": "~3.2 km"
+      }
+    ],
+    "tipCard": {
+      "eyebrow": "East Bank Access",
+      "title": "Shorter Walk from Tapovan",
+      "description": "Pilgrims staying near Tapovan or Dwarka will usually find Kapila Ghat easier to reach on foot during inner-city vehicle closures."
+    },
+    "sections": [
+      {
+        "id": "kapila-amenities",
+        "type": "amenity-grid",
+        "title": "East-Bank Pilgrim Facilities",
+        "description": "Facilities available around the Tapovan–Kapila sector during peak days.",
+        "items": [
+          {
+            "icon": "tree",
+            "title": "Shaded Shelters",
+            "description": "Waiting tents near camps"
+          },
+          {
+            "icon": "droplets",
+            "title": "Drinking Water",
+            "description": "Refill booths along approach"
+          },
+          {
+            "icon": "medical",
+            "title": "Medical Aid Post",
+            "description": "Emergency desk on bank"
+          }
+        ]
+      },
+      {
+        "id": "kapila-nearby",
+        "type": "nearby-grid",
+        "title": "Nearby Tapovan Sites",
+        "description": "Close to east-bank camps and historic temples.",
+        "items": [
+          {
+            "title": "Tapovan Ghat",
+            "subtitle": "Vaishnav sadhu camps",
+            "distance": "~500 m"
+          },
+          {
+            "title": "Kapila Sangam",
+            "subtitle": "Sacred confluence point",
+            "distance": "~200 m"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ram-ghat",
+    "name": "Ram Ghat",
+    "badge": "High Footfall",
+    "overviewTitle": "Bathing Ghat Beside Ramkund",
+    "summary": "A popular bathing ghat beside Ramkund, busy throughout the Kumbh.",
+    "body": [
+      "A popular bathing ghat beside Ramkund, busy throughout the Kumbh.",
+      "Close to Kalaram Mandir and the markets of Panchavati.",
+      "Ghat access, timings and crowd control change during Amrit Snan days. Follow the directions of local authorities and volunteers."
+    ],
+    "image": "/images/ghats/ram-ghat.jpg",
+    "mapsQuery": "Ram Ghat, Nashik",
+    "metrics": [
+      {
+        "label": "Location",
+        "value": "Panchavati",
+        "subtext": "Beside Ramkund",
+        "icon": "landmark"
+      },
+      {
+        "label": "Nearest Shrine",
+        "value": "Kalaram",
+        "subtext": "~250 m walk",
+        "icon": "compass"
+      },
+      {
+        "label": "Crowd Flow",
+        "value": "Very Busy",
+        "subtext": "Peak Kumbh zone",
+        "icon": "users"
+      },
+      {
+        "label": "Shuttle Walk",
+        "value": "~2.6 km",
+        "subtext": "From Tapovan Hub",
+        "icon": "footprints"
+      }
+    ],
+    "reachTitle": "How to Reach Ram Ghat",
+    "reachInfo": [
+      {
+        "label": "Shuttle Hub",
+        "value": "Tapovan Hub"
+      },
+      {
+        "label": "From Ramkund",
+        "value": "~100 m"
+      },
+      {
+        "label": "Panchavati Market",
+        "value": "~300 m"
+      }
+    ],
+    "tipCard": {
+      "eyebrow": "Market Tip",
+      "title": "Keep Valuables Secure",
+      "description": "Because Ram Ghat connects directly to the busy Panchavati market lanes, keep phones and cash in a front zippered pouch."
+    },
+    "sections": [
+      {
+        "id": "ram-ghat-crowd",
+        "type": "crowd-table",
+        "title": "Crowd Levels by Window",
+        "description": "Ram Ghat stays active throughout the day during Simhastha.",
+        "columns": [
+          "Time / Day",
+          "Window",
+          "Crowd Level"
+        ],
+        "rows": [
+          {
+            "label": "Early Morning",
+            "window": "~05:00 - 07:30",
+            "level": "Moderate",
+            "variant": "moderate"
+          },
+          {
+            "label": "Midday & Evening",
+            "window": "~09:00 - 20:00",
+            "level": "High",
+            "variant": "high"
+          },
+          {
+            "label": "Amrit Snan Days",
+            "window": "All Day",
+            "level": "High",
+            "variant": "high"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "tapovan-ghat",
+    "name": "Tapovan Ghat",
+    "badge": "Sadhugram Zone",
+    "overviewTitle": "Forest of Penance & Sadhu Camps",
+    "summary": "Ghat at Tapovan, the forest of penance associated with Lakshman, where Vaishnav sadhus camp during the Simhastha.",
+    "body": [
+      "Ghat at Tapovan, the forest of penance associated with Lakshman, where Vaishnav sadhus camp during the Simhastha.",
+      "A serene spot beside the Godavari with temples and ashrams nearby.",
+      "Ghat access, timings and crowd control change during Amrit Snan days. Follow the directions of local authorities and volunteers."
+    ],
+    "image": "/images/ghats/tapovan-ghat.jpg",
+    "mapsQuery": "Tapovan Ghat, Nashik",
+    "metrics": [
+      {
+        "label": "Significance",
+        "value": "Vaishnav Camp",
+        "subtext": "Simhastha Sadhugram",
+        "icon": "landmark"
+      },
+      {
+        "label": "Atmosphere",
+        "value": "Serene",
+        "subtext": "Temples & ashrams",
+        "icon": "tree"
+      },
+      {
+        "label": "Shuttle Walk",
+        "value": "~1.0 km",
+        "subtext": "From Tapovan Hub",
+        "icon": "footprints"
+      },
+      {
+        "label": "From Ramkund",
+        "value": "~2.8 km",
+        "subtext": "East along river",
+        "icon": "compass"
+      }
+    ],
+    "reachTitle": "How to Reach Tapovan Ghat",
+    "reachInfo": [
+      {
+        "label": "Shuttle Hub",
+        "value": "Tapovan Hub"
+      },
+      {
+        "label": "Pedestrian Walk",
+        "value": "~1.0 km (~12 min)"
+      },
+      {
+        "label": "Nashik Road Stn",
+        "value": "~8.5 km"
+      }
+    ],
+    "tipCard": {
+      "eyebrow": "Akhada Etiquette",
+      "title": "Respect Camp Timings",
+      "description": "When visiting sadhu camps around Tapovan during the Simhastha, stay on public walkways and ask before taking photographs."
+    },
+    "sections": [
+      {
+        "id": "tapovan-schedule",
+        "type": "schedule-list",
+        "title": "Daily Ashram & Riverfront Rhythm",
+        "description": "Typical spiritual schedule around the Tapovan ghat area.",
+        "items": [
+          {
+            "title": "1. Dawn Snan & Gayatri Jaap",
+            "subtitle": "Quiet morning bathing for pilgrims and sadhus",
+            "time": "~05:00 - 07:30"
+          },
+          {
+            "title": "2. Ashram Discourse & Bhandara",
+            "subtitle": "Community meals and spiritual talks in camps",
+            "time": "~11:00 - 14:30"
+          },
+          {
+            "title": "3. Dusk Sandhya Aarti",
+            "subtitle": "Calm evening prayers along the Godavari",
+            "time": "~18:30 - 19:30"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "sita-ghat",
+    "name": "Sita Ghat",
+    "badge": "Panchavati Circuit",
+    "overviewTitle": "Sacred Ghat Near Sita Gufa",
+    "summary": "Ghat associated with Goddess Sita, near Sita Gufa in Panchavati.",
+    "body": [
+      "Ghat associated with Goddess Sita, near Sita Gufa in Panchavati.",
+      "Visited by pilgrims after darshan at Sita Gufa and Kalaram Mandir.",
+      "Ghat access, timings and crowd control change during Amrit Snan days. Follow the directions of local authorities and volunteers."
+    ],
+    "image": "/images/ghats/sita-ghat.jpg",
+    "mapsQuery": "Sita Ghat, Nashik",
+    "metrics": [
+      {
+        "label": "Association",
+        "value": "Goddess Sita",
+        "subtext": "Ramayana heritage",
+        "icon": "landmark"
+      },
+      {
+        "label": "Sita Gufa",
+        "value": "~350 m",
+        "subtext": "Short walk uphill",
+        "icon": "compass"
+      },
+      {
+        "label": "Kalaram Mandir",
+        "value": "~400 m",
+        "subtext": "Same circuit",
+        "icon": "landmark"
+      },
+      {
+        "label": "Best Window",
+        "value": "Morning",
+        "subtext": "~06:00 - 10:00",
+        "icon": "flame"
+      }
+    ],
+    "reachTitle": "How to Reach Sita Ghat",
+    "reachInfo": [
+      {
+        "label": "Shuttle Hub",
+        "value": "Panchavati Depot"
+      },
+      {
+        "label": "From Sita Gufa",
+        "value": "~350 m (~5 min)"
+      },
+      {
+        "label": "From Ramkund",
+        "value": "~300 m"
+      }
+    ],
+    "tipCard": {
+      "eyebrow": "Pilgrim Route",
+      "title": "Combine with Temple Darshan",
+      "description": "Most devotees pair Sita Ghat with a morning circuit covering Sita Gufa, the five sacred banyan trees, and Kalaram Mandir."
+    },
+    "sections": [
+      {
+        "id": "sita-nearby",
+        "type": "nearby-grid",
+        "title": "Connected Ramayana Shrines",
+        "description": "Easy walking stops right after bathing at Sita Ghat.",
+        "items": [
+          {
+            "title": "Sita Gufa",
+            "subtitle": "Historic cave shrine",
+            "distance": "~350 m"
+          },
+          {
+            "title": "Kalaram Mandir",
+            "subtitle": "Iconic black-stone Rama temple",
+            "distance": "~400 m"
+          },
+          {
+            "title": "Ramkund",
+            "subtitle": "Main bathing kund",
+            "distance": "~300 m"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ahilyabai-holkar-ghat",
+    "name": "Ahilyabai Holkar Ghat",
+    "badge": "Heritage Stone Ghat",
+    "overviewTitle": "Historic Maratha-Era Stone Ghat",
+    "summary": "A historic ghat named after Rani Ahilyabai Holkar, near the Holkar bridge.",
+    "body": [
+      "A historic ghat named after Rani Ahilyabai Holkar, near the Holkar bridge.",
+      "One of the classic stone ghats of Nashik, used for holy baths and rituals.",
+      "Ghat access, timings and crowd control change during Amrit Snan days. Follow the directions of local authorities and volunteers."
+    ],
+    "image": "/images/ghats/ahilyabai-holkar-ghat.jpg",
+    "mapsQuery": "Ahilyabai Holkar Ghat, Nashik",
+    "metrics": [
+      {
+        "label": "Architecture",
+        "value": "Stone Steps",
+        "subtext": "Maratha-era heritage",
+        "icon": "landmark"
+      },
+      {
+        "label": "Landmark",
+        "value": "Holkar Bridge",
+        "subtext": "Adjacent crossing",
+        "icon": "compass"
+      },
+      {
+        "label": "Shuttle Walk",
+        "value": "~2.0 km",
+        "subtext": "From Panchavati Hub",
+        "icon": "footprints"
+      },
+      {
+        "label": "Use",
+        "value": "Holy Bath",
+        "subtext": "Rituals & offerings",
+        "icon": "droplets"
+      }
+    ],
+    "reachTitle": "How to Reach Holkar Ghat",
+    "reachInfo": [
+      {
+        "label": "Nearest Bridge",
+        "value": "Holkar Bridge"
+      },
+      {
+        "label": "From Ramkund",
+        "value": "~500 m"
+      },
+      {
+        "label": "Shuttle Hub",
+        "value": "Panchavati Depot"
+      }
+    ],
+    "tipCard": {
+      "eyebrow": "Bridge Advisory",
+      "title": "Watch One-Way Rules",
+      "description": "On Amrit Snan days, pedestrian traffic over Holkar Bridge is usually routed one-way to prevent bottlenecks."
+    },
+    "sections": [
+      {
+        "id": "holkar-crowd",
+        "type": "crowd-table",
+        "title": "Access & Crowd Snapshot",
+        "description": "Expected movement around Ahilyabai Holkar Ghat.",
+        "columns": [
+          "Time / Day",
+          "Window",
+          "Crowd Level"
+        ],
+        "rows": [
+          {
+            "label": "Weekday Mornings",
+            "window": "~06:00 - 09:00",
+            "level": "Calm",
+            "variant": "calm"
+          },
+          {
+            "label": "Parvakal Days",
+            "window": "~07:00 - 18:00",
+            "level": "Moderate",
+            "variant": "moderate"
+          },
+          {
+            "label": "Amrit Snan Days",
+            "window": "~06:00 - 20:00",
+            "level": "High",
+            "variant": "high"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "naroshankar-ghat",
+    "name": "Naroshankar Ghat",
+    "badge": "Maratha Architecture",
+    "overviewTitle": "Riverside Ghat by Naroshankar Temple",
+    "summary": "Riverside ghat beside the 18th-century Naroshankar Temple, famous for its great bell.",
+    "body": [
+      "Riverside ghat beside the 18th-century Naroshankar Temple, famous for its great bell.",
+      "Known for fine Maratha-era stone carving.",
+      "Ghat access, timings and crowd control change during Amrit Snan days. Follow the directions of local authorities and volunteers."
+    ],
+    "image": "/images/ghats/naroshankar-ghat.jpg",
+    "mapsQuery": "Naroshankar Ghat, Nashik",
+    "metrics": [
+      {
+        "label": "Built",
+        "value": "18th Century",
+        "subtext": "Naroshankar Temple",
+        "icon": "landmark"
+      },
+      {
+        "label": "Famous For",
+        "value": "Great Bell",
+        "subtext": "Historic bronze bell",
+        "icon": "flame"
+      },
+      {
+        "label": "Style",
+        "value": "Maratha",
+        "subtext": "Stone carvings",
+        "icon": "compass"
+      },
+      {
+        "label": "From Ramkund",
+        "value": "~700 m",
+        "subtext": "Downstream walk",
+        "icon": "footprints"
+      }
+    ],
+    "reachTitle": "How to Reach Naroshankar Ghat",
+    "reachInfo": [
+      {
+        "label": "Landmark",
+        "value": "Naroshankar Temple"
+      },
+      {
+        "label": "From Ramkund",
+        "value": "~700 m (~10 min)"
+      },
+      {
+        "label": "Shuttle Hub",
+        "value": "Panchavati Depot"
+      }
+    ],
+    "tipCard": {
+      "eyebrow": "Heritage Tip",
+      "title": "Explore the Temple Courtyard",
+      "description": "Pause after your snan to admire the intricate Maratha stone carvings and the famous historic bell inside the temple complex."
+    },
+    "sections": [
+      {
+        "id": "naroshankar-amenities",
+        "type": "amenity-grid",
+        "title": "What to Expect",
+        "description": "Key highlights around Naroshankar Ghat.",
+        "items": [
+          {
+            "icon": "landmark",
+            "title": "18th-Century Shrine",
+            "description": "Iconic riverbank architecture"
+          },
+          {
+            "icon": "flame",
+            "title": "Quiet Morning Aarti",
+            "description": "Less crowded than Ramkund"
+          },
+          {
+            "icon": "compass",
+            "title": "Stone Steps",
+            "description": "Wide traditional river access"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "laxman-kund-ghat",
+    "name": "Laxman Kund Ghat",
+    "badge": "Sacred Kund",
+    "overviewTitle": "Cluster of Sacred Kunds",
+    "summary": "A kund associated with Lord Lakshman, close to Ramkund.",
+    "body": [
+      "A kund associated with Lord Lakshman, close to Ramkund.",
+      "Part of the cluster of sacred kunds in the Panchavati riverbed.",
+      "Ghat access, timings and crowd control change during Amrit Snan days. Follow the directions of local authorities and volunteers."
+    ],
+    "image": "/images/ghats/laxman-kund-ghat.jpg",
+    "mapsQuery": "Laxman Kund Ghat, Nashik",
+    "metrics": [
+      {
+        "label": "Association",
+        "value": "Lord Lakshman",
+        "subtext": "Ramayana heritage",
+        "icon": "landmark"
+      },
+      {
+        "label": "Location",
+        "value": "Riverbed",
+        "subtext": "Panchavati cluster",
+        "icon": "compass"
+      },
+      {
+        "label": "From Ramkund",
+        "value": "~150 m",
+        "subtext": "Immediate neighbour",
+        "icon": "footprints"
+      },
+      {
+        "label": "Best Window",
+        "value": "Morning",
+        "subtext": "Before 09:00",
+        "icon": "flame"
+      }
+    ],
+    "reachTitle": "How to Reach Laxman Kund",
+    "reachInfo": [
+      {
+        "label": "From Ramkund",
+        "value": "~150 m (~2 min)"
+      },
+      {
+        "label": "Shuttle Hub",
+        "value": "Tapovan Hub"
+      },
+      {
+        "label": "Nearest Temple",
+        "value": "Kapaleshwar Mandir"
+      }
+    ],
+    "tipCard": {
+      "eyebrow": "Footwear Tip",
+      "title": "Slip-Resistant Sandals",
+      "description": "The stone steps around the Panchavati riverbed kunds can be slick during the monsoon—wear sturdy, slip-resistant sandals."
+    },
+    "sections": [
+      {
+        "id": "laxman-nearby",
+        "type": "nearby-grid",
+        "title": "Adjacent Sacred Kunds",
+        "description": "Other key bathing points steps away from Laxman Kund.",
+        "items": [
+          {
+            "title": "Ramkund",
+            "subtitle": "Main Vaishnav kund",
+            "distance": "~150 m"
+          },
+          {
+            "title": "Sita Ghat",
+            "subtitle": "Nearby Ramayana ghat",
+            "distance": "~250 m"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "dasak-ghat",
+    "name": "Dasak Ghat",
+    "badge": "Less Crowded",
+    "overviewTitle": "Traditional Ghat Near Nashik Road",
+    "summary": "A traditional bathing ghat on the Godavari at Dasak, used during festivals.",
+    "body": [
+      "A traditional bathing ghat on the Godavari at Dasak, used during festivals.",
+      "Often less crowded than Panchavati and convenient from Nashik Road.",
+      "Ghat access, timings and crowd control change during Amrit Snan days. Follow the directions of local authorities and volunteers."
+    ],
+    "image": "/images/ghats/dasak-ghat.jpg",
+    "mapsQuery": "Dasak Ghat, Nashik",
+    "metrics": [
+      {
+        "label": "Crowd Level",
+        "value": "Calmer",
+        "subtext": "Alternative to Panchavati",
+        "icon": "users"
+      },
+      {
+        "label": "Best Access",
+        "value": "Nashik Road",
+        "subtext": "Convenient from station",
+        "icon": "train"
+      },
+      {
+        "label": "Type",
+        "value": "Festival Ghat",
+        "subtext": "Traditional steps",
+        "icon": "landmark"
+      },
+      {
+        "label": "Best For",
+        "value": "Families",
+        "subtext": "Easier parking nearby",
+        "icon": "family"
+      }
+    ],
+    "reachTitle": "How to Reach Dasak Ghat",
+    "reachInfo": [
+      {
+        "label": "Nearest Station",
+        "value": "Nashik Road Stn"
+      },
+      {
+        "label": "Distance",
+        "value": "~5.0 km"
+      },
+      {
+        "label": "Crowd Profile",
+        "value": "Lower than central"
+      }
+    ],
+    "tipCard": {
+      "eyebrow": "Rail Traveller Tip",
+      "title": "Quickest Stop from Nashik Road",
+      "description": "Arriving by train on a busy festival day? Dasak Ghat offers a shorter, calmer alternative to trekking all the way into Panchavati."
+    },
+    "sections": [
+      {
+        "id": "dasak-crowd",
+        "type": "crowd-table",
+        "title": "Visiting Windows & Crowd Levels",
+        "description": "Dasak Ghat typically sees lighter traffic than central Nashik.",
+        "columns": [
+          "Time / Day",
+          "Window",
+          "Crowd Level"
+        ],
+        "rows": [
+          {
+            "label": "Regular Days",
+            "window": "~05:30 - 19:00",
+            "level": "Calm",
+            "variant": "calm"
+          },
+          {
+            "label": "Parvakal & Festivals",
+            "window": "~06:00 - 18:00",
+            "level": "Moderate",
+            "variant": "moderate"
+          },
+          {
+            "label": "Amrit Snan Days",
+            "window": "~08:00 - 18:00",
+            "level": "Moderate",
+            "variant": "moderate"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "sangam-ghat",
+    "name": "Sangam Ghat",
+    "badge": "Sacred Confluence",
+    "overviewTitle": "Ritual Bathing at the Confluence",
+    "summary": "A confluence area used for ritual bathing.",
+    "body": [
+      "A confluence area used for ritual bathing.",
+      "Confluences are considered especially sacred for snan and offerings.",
+      "Ghat access, timings and crowd control change during Amrit Snan days. Follow the directions of local authorities and volunteers."
+    ],
+    "image": "/images/ghats/sangam-ghat.jpg",
+    "mapsQuery": "Sangam Ghat, Nashik",
+    "metrics": [
+      {
+        "label": "Significance",
+        "value": "Confluence",
+        "subtext": "Sacred for snan",
+        "icon": "droplets"
+      },
+      {
+        "label": "Rituals",
+        "value": "Offerings",
+        "subtext": "Traditional puja site",
+        "icon": "flame"
+      },
+      {
+        "label": "Best Window",
+        "value": "Sunrise",
+        "subtext": "~05:30 - 08:00",
+        "icon": "compass"
+      },
+      {
+        "label": "Shuttle Walk",
+        "value": "~2.0 km",
+        "subtext": "Follow sector signs",
+        "icon": "footprints"
+      }
+    ],
+    "reachTitle": "How to Reach Sangam Ghat",
+    "reachInfo": [
+      {
+        "label": "Approach",
+        "value": "Pedestrian corridor"
+      },
+      {
+        "label": "Best Time",
+        "value": "Early Morning"
+      },
+      {
+        "label": "Advisory",
+        "value": "Follow volunteer signs"
+      }
+    ],
+    "tipCard": {
+      "eyebrow": "Ritual Advisory",
+      "title": "Eco-Friendly Offerings",
+      "description": "Use biodegradable flowers and avoid plastic bags or soap inside the confluence zone to keep the river clean for all pilgrims."
+    },
+    "sections": [
+      {
+        "id": "sangam-schedule",
+        "type": "schedule-list",
+        "title": "Recommended Ritual Flow",
+        "description": "Simple guide for devotees visiting Sangam Ghat.",
+        "items": [
+          {
+            "title": "1. Morning Sankalp & Snan",
+            "subtitle": "Take the holy dip at the confluence area",
+            "time": "~05:30 - 08:00"
+          },
+          {
+            "title": "2. Arghya & Offerings",
+            "subtitle": "Offer flowers and prayers to the river",
+            "time": "~08:00 - 09:30"
+          },
+          {
+            "title": "3. Temple Visit",
+            "subtitle": "Continue to nearby Panchavati or Tapovan shrines",
+            "time": "~10:00 onwards"
+          }
+        ]
+      }
+    ]
+  }
+]

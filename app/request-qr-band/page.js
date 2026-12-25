@@ -2,50 +2,61 @@ import PageHero from '@/components/PageHero';
 import LeadForm from '@/components/LeadForm';
 import Icon from '@/components/Icon';
 import { buildMetadata } from '@/lib/seo';
+import { getServerLocale } from '@/lib/i18n-server';
+import { createTranslator, getDictionary } from '@/lib/dictionary';
 
-export const metadata = buildMetadata({
-  title: 'Request Free QR Safety Bands for Nashik Kumbh Mela 2027',
-  description:
-    'Request free QR wristbands for every family member before you travel to Nashik Kumbh Mela 2027. Helps families stay connected and easily traceable in large crowds.',
-  path: '/request-qr-band',
-});
+export async function generateMetadata() {
+  const locale = getServerLocale();
+  const t = createTranslator(getDictionary(locale));
+  return buildMetadata({
+    title: t('pages.qrBand.metaTitle'),
+    description: t('pages.qrBand.metaDescription'),
+    path: '/request-qr-band',
+    locale,
+  });
+}
 
 export default function QrBandPage() {
+  const locale = getServerLocale();
+  const dict = getDictionary(locale);
+  const p = dict.pages.qrBand;
+  const f = dict.forms;
+
   return (
     <>
       <PageHero
-        eyebrow="Pilgrim Safety Initiative"
-        title="Get Free QR Safety Bands Before You Travel"
-        intro="Request free QR wristbands for every member of your family, delivered to your home."
+        eyebrow={p.eyebrow}
+        title={p.title}
+        intro={p.intro}
         image="/images/pages/kumbh-crowd.jpg"
-        imageAlt="QR safety band request for pilgrims"
-        crumbs={[{ name: 'Request a QR Band', path: '/request-qr-band' }]}
+        imageAlt={p.imageAlt}
+        crumbs={[{ name: p.crumb, path: '/request-qr-band' }]}
       />
       <section className="section section--cream">
         <div className="container layout-aside">
           <div>
-            <h2 className="h3">Why use a QR band?</h2>
+            <h2 className="h3">{p.whyTitle}</h2>
             <ul className="check-list check-list--big">
-              {['Easy identification in large crowds', 'Keeps families connected and traceable', 'Emergency contact details one scan away', '100% free'].map((t) => (
-                <li key={t}>
-                  <Icon name="check" size={20} /> {t}
+              {p.reasons.map((reason) => (
+                <li key={reason}>
+                  <Icon name="check" size={20} /> {reason}
                 </li>
               ))}
             </ul>
           </div>
           <aside className="aside-card">
-            <h2 className="h3">Request your bands</h2>
+            <h2 className="h3">{p.formTitle}</h2>
             <LeadForm
               type="qr-band"
               subject="QR band request"
-              submitLabel="Request QR Band"
-              successText="Your QR band request has been received. We will contact you to confirm the delivery address."
+              submitLabel={p.submitLabel}
+              successText={p.successText}
               fields={[
-                { name: 'name', label: 'Full name', required: true },
-                { name: 'phone', label: 'Phone number', type: 'tel', required: true },
-                { name: 'members', label: 'Family members travelling', type: 'select', options: ['1', '2', '3', '4', '5', '6', '7', '8+'], required: true },
-                { name: 'city', label: 'City', required: true },
-                { name: 'address', label: 'Delivery address', type: 'textarea', required: true },
+                { name: 'name', label: f.fullName, required: true },
+                { name: 'phone', label: f.phone, type: 'tel', required: true },
+                { name: 'members', label: f.familyMembers, type: 'select', options: ['1', '2', '3', '4', '5', '6', '7', '8+'], required: true },
+                { name: 'city', label: f.city, required: true },
+                { name: 'address', label: f.deliveryAddress, type: 'textarea', required: true },
               ]}
             />
           </aside>

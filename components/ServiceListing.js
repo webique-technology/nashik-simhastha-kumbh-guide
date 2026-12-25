@@ -1,76 +1,66 @@
 import Link from "next/link";
 import SmartImage from "./SmartImage";
 import Icon from "./Icon";
+import { getServerLocale } from "@/lib/i18n-server";
+import { createTranslator, getDictionary } from "@/lib/dictionary";
+import { formatPrice } from "@/lib/format";
 
 /* ------------------------------------------------------------------
    Building blocks for the service category ("inner") pages:
    PartnerBanner, CategoryChips, ServiceCard.
    ------------------------------------------------------------------ */
 
-const GROUP_COPY = {
-  stay: {
-    noun: "Hotel",
-    label: "Accommodation",
-    all: "All Stays",
-    allHref: "/where-to-stay",
-    unit: "night",
-  },
-  food: {
-    noun: "Restaurant",
-    label: "Food & Entertainment",
-    all: "All Food & Fun",
-    allHref: "/services",
-  },
-  spiritual: {
-    noun: "Service",
-    label: "Spiritual Services",
-    all: "All Spiritual",
-    allHref: "/services",
-  },
-  travel: {
-    noun: "Business",
-    label: "Travel & Help",
-    all: "All Travel & Help",
-    allHref: "/services",
-  },
+const GROUP_HREF = {
+  stay: "/where-to-stay",
+  food: "/services",
+  spiritual: "/services",
+  travel: "/services",
 };
 
-export function groupCopy(groupId) {
-  return (
-    GROUP_COPY[groupId] || {
-      noun: "Business",
-      label: "Services",
-      all: "All Services",
-      allHref: "/services",
-    }
-  );
+export function groupCopy(groupId, locale) {
+  const activeLocale = locale || getServerLocale();
+  const t = createTranslator(getDictionary(activeLocale));
+  const key = GROUP_HREF[groupId] ? groupId : "default";
+  return {
+    noun: t(`serviceListing.groups.${key}.noun`),
+    label: t(`serviceListing.groups.${key}.label`),
+    all: t(`serviceListing.groups.${key}.all`),
+    allHref: GROUP_HREF[groupId] || "/services",
+    unit: key === "stay" ? t("serviceListing.groups.stay.unit") : undefined,
+  };
 }
 
 /** Promo strip at the top of every category page, inviting businesses to list. */
-export function PartnerBanner({ group, image }) {
-  const { noun } = groupCopy(group);
+export function PartnerBanner({ group, image, locale }) {
+  const activeLocale = locale || getServerLocale();
+  const t = createTranslator(getDictionary(activeLocale));
+  const { noun } = groupCopy(group, activeLocale);
   const perks = [
     {
       icon: "users",
-      title: "High Visibility",
-      text: "Among thousands of pilgrims",
+      title: t("serviceListing.perks.visibility.title"),
+      text: t("serviceListing.perks.visibility.text"),
     },
     {
       icon: "shield",
-      title: "Trusted Partner",
-      text: "Verified partner badge",
+      title: t("serviceListing.perks.trusted.title"),
+      text: t("serviceListing.perks.trusted.text"),
     },
     {
       icon: "star",
-      title: "More Bookings",
-      text: "Reach high-intent travellers",
+      title: t("serviceListing.perks.bookings.title"),
+      text: t("serviceListing.perks.bookings.text"),
     },
-    { icon: "flag", title: "Premium Exposure", text: "Showcase your brand" },
+    {
+      icon: "flag",
+      title: t("serviceListing.perks.exposure.title"),
+      text: t("serviceListing.perks.exposure.text"),
+    },
   ];
   return (
     <section
       className="partner-banner"
-      aria-label={`Become a ${noun.toLowerCase()} partner`}
+      aria-label={t("serviceListing.becomePartnerAria", { noun })}
     >
       <div className="partner-banner__bg" aria-hidden="true">
         <SmartImage
@@ -84,16 +74,18 @@ export function PartnerBanner({ group, image }) {
       <div className="container partner-banner__inner">
         <div className="partner-banner__badge" aria-hidden="true">
           <Icon name="hotel" size={22} />
-          <span>{noun} Partner</span>
+          <span>{t("serviceListing.partnerBadge", { noun })}</span>
         </div>
         <div className="partner-banner__copy">
           <p className="partner-banner__kicker">
-            Brand your {noun.toLowerCase()}
+            {t("serviceListing.brandYour", { noun })}
           </p>
-          <h2 className="partner-banner__title">At Kumbh 2027</h2>
+          <h2 className="partner-banner__title">
+            {t("serviceListing.atKumbh")}
+          </h2>
           <ul className="partner-banner__perks">
             {perks.map((p) => (
-              <li key={p.title}>
+              <li key={p.icon}>
                 <span className="partner-banner__icon">
                   <Icon name={p.icon} size={20} />
                 </span>
@@ -105,15 +97,16 @@ export function PartnerBanner({ group, image }) {
         </div>
         <div className="partner-banner__cta">
           <div className="partner-banner__logo" aria-hidden="true">
-            <span>Your</span>
-            <strong>{noun} Logo</strong>
-            <span>Here</span>
+            <span>{t("serviceListing.logoTop")}</span>
+            <strong>{t("serviceListing.logoMid", { noun })}</strong>
+            <span>{t("serviceListing.logoBot")}</span>
           </div>
           <Link
             href={`/contact?subject=${encodeURIComponent(`${noun} Partner Listing`)}`}
             className="partner-banner__btn"
           >
-            Become a {noun} Partner <Icon name="arrow" size={18} />
+            {t("serviceListing.becomePartnerBtn", { noun })}{" "}
+            <Icon name="arrow" size={18} />
           </Link>
         </div>
       </div>
@@ -122,10 +115,12 @@ export function PartnerBanner({ group, image }) {
 }
 
 /** Pill filters: "All" + every category in the same group. */
-export function CategoryChips({ group, categories, active }) {
-  const copy = groupCopy(group);
+export function CategoryChips({ group, categories, active, locale }) {
+  const activeLocale = locale || getServerLocale();
+  const t = createTranslator(getDictionary(activeLocale));
+  const copy = groupCopy(group, activeLocale);
   return (
-    <nav className="chip-bar" aria-label="Filter by type">
+    <nav className="chip-bar" aria-label={t("serviceListing.filterByType")}>
       <div className="container chip-bar__inner">
         <Link href={copy.allHref} className="chip">
           {copy.all}
@@ -148,13 +143,15 @@ export function CategoryChips({ group, categories, active }) {
 const MAX_TAGS = 4;
 
 /** Compact listing card: photo, badges, amenities, price, Call + WhatsApp. */
-export function ServiceCard({ item, category, unit }) {
+export function ServiceCard({ item, category, unit, locale }) {
+  const activeLocale = locale || getServerLocale();
+  const t = createTranslator(getDictionary(activeLocale));
   const href = `/services/${item.category}/${item.slug}`;
   const digits = (item.phone || "").replace(/[^0-9+]/g, "");
   const hasPhone = digits.length >= 8;
   let wa = (item.whatsapp || "").replace(/[^0-9]/g, "");
   if (!wa && hasPhone) wa = digits.replace(/[^0-9]/g, "");
-  if (wa.length === 10) wa = `91${wa}`; // Indian mobile without country code
+  if (wa.length === 10) wa = `91${wa}`;
 
   const tags = item.amenities || [];
   const shown = tags.slice(0, MAX_TAGS);
@@ -167,23 +164,27 @@ export function ServiceCard({ item, category, unit }) {
       <Link href={href} className="svc-card__media" aria-label={item.name}>
         <SmartImage
           src={Array.isArray(item.image) ? item.image[0] : item.image}
-          alt={`${item.name} in ${item.area}`}
+          alt={t("cards.listingAlt", { name: item.name, area: item.area })}
           fallback="/images/placeholders/service.svg"
           ratio="4 / 3"
           sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 25vw"
         />
         {item.verified && (
           <span className="svc-card__verified">
-            <Icon name="check" size={12} sw={3} /> Verified
+            <Icon name="check" size={12} sw={3} />{" "}
+            {t("serviceListing.verified")}
           </span>
         )}
         {item.isSample && (
           <span className="svc-card__verified svc-card__verified--muted">
-            Sample
+            {t("cards.sample")}
           </span>
         )}
         {item.featured && (
-          <span className="svc-card__fav" title="Recommended">
+          <span
+            className="svc-card__fav"
+            title={t("serviceListing.recommended")}
+          >
             <Icon name="star" size={15} />
           </span>
         )}
@@ -200,23 +201,25 @@ export function ServiceCard({ item, category, unit }) {
 
         {shown.length > 0 && (
           <ul className="svc-card__tags">
-            {shown.map((t) => (
-              <li key={t}>{t}</li>
+            {shown.map((tag) => (
+              <li key={tag}>{tag}</li>
             ))}
-            {extra > 0 && <li>+{extra} more</li>}
+            {extra > 0 && (
+              <li>{t("serviceListing.moreTags", { count: extra })}</li>
+            )}
           </ul>
         )}
 
         <div className="svc-card__foot">
           {item.priceFrom ? (
             <p className="svc-card__price">
-              From{" "}
-              <strong>₹{Number(item.priceFrom).toLocaleString("en-IN")}</strong>
+              {t("serviceListing.fromLabel")}{" "}
+              <strong>₹{formatPrice(item.priceFrom, activeLocale)}</strong>
               {unit && <span>/{unit}</span>}
             </p>
           ) : (
             <p className="svc-card__price svc-card__price--na">
-              Price on request
+              {t("serviceListing.priceOnRequest")}
             </p>
           )}
           <div className="svc-card__actions">
@@ -224,19 +227,21 @@ export function ServiceCard({ item, category, unit }) {
               className="svc-btn svc-btn--call"
               href={hasPhone ? `tel:${digits}` : `${href}#enquiry`}
             >
-              <Icon name="phone" size={15} /> Call Now
+              <Icon name="phone" size={15} /> {t("serviceListing.callNow")}
             </a>
             <a
               className="svc-btn svc-btn--wa"
               href={
                 wa
-                  ? `https://wa.me/${wa}?text=${encodeURIComponent(`Hi, I found ${item.name} on the Nashik Kumbh Mela Guide.`)}`
+                  ? `https://wa.me/${wa}?text=${encodeURIComponent(
+                      t("serviceListing.waPrefill", { name: item.name }),
+                    )}`
                   : `${href}#enquiry`
               }
               target={wa ? "_blank" : undefined}
               rel={wa ? "noopener noreferrer" : undefined}
             >
-              <WhatsAppGlyph /> WhatsApp Us
+              <WhatsAppGlyph /> {t("serviceListing.whatsappUs")}
             </a>
           </div>
         </div>

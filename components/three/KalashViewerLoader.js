@@ -1,8 +1,8 @@
-'use client';
+"use client";
 
-import dynamic from 'next/dynamic';
+import dynamic from "next/dynamic";
 
-const KalashViewer = dynamic(() => import('./KalashViewer'), {
+const KalashViewer = dynamic(() => import("./KalashViewer"), {
   ssr: false,
   loading: () => <div className="kalash-viewer" />,
 });

@@ -1,11 +1,8 @@
 import JsonLd from "@/components/JsonLd";
 import {
-  HeroSection,
   SponsorStrip,
-  QuickNav,
   Ticker,
   CategoryGroups,
-  SnanSection,
   AboutSection,
   StorySection,
   StatsBand,
@@ -21,47 +18,51 @@ import {
   getFaqs,
   getGhats,
   getGroupsWithCategories,
+  getPosts,
   getSnanDates,
   getSponsors,
 } from "@/lib/api";
-import posts from "@/data/blog.json";
 import { buildMetadata } from "@/lib/seo";
 import { faqSchema, kumbhEventSchema } from "@/lib/schema";
+import { getServerLocale } from "@/lib/i18n-server";
+import { createTranslator, getDictionary } from "@/lib/dictionary";
 import HeroSlider2 from "@/components/HeroSlider_2";
-
 
 export const revalidate = 600;
 
-export const metadata = buildMetadata({
-  title: "Nashik Kumbh Mela 2027: Dates, Ghats, Stay & Complete Pilgrim Guide",
-  description:
-    "Plan your Nashik Simhastha Kumbh Mela 2027 pilgrimage. Amrit Snan dates, verified hotels, pandits in Nashik and Trimbakeshwar, pooja ghats, routes, parking, safety tips and free QR safety bands.",
-  path: "/",
-  absoluteTitle: true,
-});
+export async function generateMetadata() {
+  const locale = getServerLocale();
+  const t = createTranslator(getDictionary(locale));
+  return buildMetadata({
+    title: t("pages.home.metaTitle"),
+    description: t("pages.home.metaDescription"),
+    path: "/",
+    absoluteTitle: true,
+    locale,
+  });
+}
 
 export default async function HomePage() {
-  const [groups, snan, attractions, ghats, faqs, sponsors] = await Promise.all([
-    getGroupsWithCategories(),
-    getSnanDates(),
-    getAttractions(),
-    getGhats(),
-    getFaqs(),
-    getSponsors(),
+  const locale = getServerLocale();
+  const [groups, snan, attractions, ghats, faqs, sponsors, posts] = await Promise.all([
+    getGroupsWithCategories(locale),
+    getSnanDates(locale),
+    getAttractions(locale),
+    getGhats(locale),
+    getFaqs(locale),
+    getSponsors(locale),
+    getPosts(locale),
   ]);
   const topFaqs = faqs.slice(0, 6);
   const latest = [...posts].sort((a, b) => b.date.localeCompare(a.date));
 
   return (
     <>
-      <JsonLd data={[faqSchema(topFaqs), kumbhEventSchema(snan)]} />
-      {/* <HeroSection /> */}
+      <JsonLd data={[faqSchema(topFaqs), kumbhEventSchema(snan, locale)]} />
       <HeroSlider2 />
       <SponsorStrip sponsors={sponsors} />
       <Ticker snan={snan} />
-      {/* <QuickNav /> */}
       <CategoryGroups groups={groups} />
-      {/* <SnanSection snan={snan} /> */}
       <AboutSection />
       <StorySection />
       <StatsBand />

@@ -2,15 +2,10 @@ import PageHero from '@/components/PageHero';
 import { CtaBand, LinkCards, SectionShell, TipList } from '@/components/Content';
 import { getCategories } from '@/lib/api';
 import { buildMetadata } from '@/lib/seo';
+import { getServerLocale } from '@/lib/i18n-server';
+import { createTranslator, getDictionary } from '@/lib/dictionary';
 
 export const revalidate = 600;
-
-export const metadata = buildMetadata({
-  title: 'Local Services in Nashik: Pandits, Tour & Travels, Car Rental, Hospitals',
-  description:
-    'Local services for Nashik Kumbh Mela 2027 pilgrims: pandits in Nashik and Trimbakeshwar, astrologers, tour and travels, car and bike rental, restaurants and hospitals.',
-  path: '/local-services',
-});
 
 const SERVICE_SLUGS = [
   'pandit-in-nashik',
@@ -23,66 +18,67 @@ const SERVICE_SLUGS = [
   'hospital',
 ];
 
+export async function generateMetadata() {
+  const locale = getServerLocale();
+  const t = createTranslator(getDictionary(locale));
+  return buildMetadata({
+    title: t('pages.localServices.metaTitle'),
+    description: t('pages.localServices.metaDescription'),
+    path: '/local-services',
+    locale,
+  });
+}
+
 export default async function LocalServicesPage() {
-  const all = await getCategories();
+  const locale = getServerLocale();
+  const dict = getDictionary(locale);
+  const p = dict.pages.localServices;
+  const all = await getCategories(locale);
   const cats = SERVICE_SLUGS.map((s) => all.find((c) => c.slug === s)).filter(Boolean);
+
   return (
     <>
       <PageHero
-        eyebrow="Explore Nashik · Services"
-        title="Local Services in Nashik"
-        intro="Trusted pandits for your puja, reliable cabs, good food and medical help: everything a pilgrim family needs in one place."
+        eyebrow={p.eyebrow}
+        title={p.title}
+        intro={p.intro}
         image="/images/categories/pandit.jpg"
-        imageAlt="Hindu puja ritual"
+        imageAlt={p.imageAlt}
         crumbs={[
-          { name: 'Explore Nashik', path: '/attractions' },
-          { name: 'Local Services', path: '/local-services' },
+          { name: p.parentCrumb, path: '/attractions' },
+          { name: p.crumb, path: '/local-services' },
         ]}
-        meta={['Pandits & pujas', 'Travel & rentals', 'Food', 'Hospitals']}
+        meta={p.meta}
       />
 
-      <SectionShell tone="cream" eyebrow="Browse services" title="What Do You Need?">
+      <SectionShell tone="cream" eyebrow={p.browseEyebrow} title={p.browseTitle}>
         <LinkCards
           cols={4}
-          items={cats.map((c) => ({ title: c.name, text: c.description, href: `/services/${c.slug}`, image: c.image, icon: c.icon, cta: 'View listings' }))}
+          items={cats.map((c) => ({
+            title: c.name,
+            text: c.description,
+            href: `/services/${c.slug}`,
+            image: c.image,
+            icon: c.icon,
+            cta: p.viewListings,
+          }))}
         />
       </SectionShell>
 
-      <SectionShell tone="white" eyebrow="Pujas at Nashik & Trimbak" title="Popular Pujas and Rituals" narrow>
-        <TipList
-          icon="om"
-          items={[
-            { title: 'Narayan Nagbali:', text: 'a three-day ritual performed mainly at Trimbakeshwar for ancestors and family peace.' },
-            { title: 'Kaal Sarp Dosh Puja:', text: 'performed at Trimbakeshwar to ease the effects of Kaal Sarp yoga.' },
-            { title: 'Tripindi Shraddha:', text: 'shraddha for the peace of ancestors, done at Trimbakeshwar or the Godavari ghats.' },
-            { title: 'Pind Daan and Asthi Visarjan:', text: 'at Ramkund and the Godavari ghats in Panchavati.' },
-            { title: 'Rudrabhishek and Mahamrityunjaya Jaap:', text: 'Shiva pujas for health and protection.' },
-            { title: 'Godavari Aarti and Deep Daan:', text: 'evening lamp offerings at the ghats.' },
-          ]}
-        />
+      <SectionShell tone="white" eyebrow={p.pujasEyebrow} title={p.pujasTitle} narrow>
+        <TipList icon="om" items={p.pujas} />
       </SectionShell>
 
-      <SectionShell tone="cream" eyebrow="Hire with confidence" title="Tips for Choosing a Service" narrow>
-        <TipList
-          items={[
-            'Fix the dakshina or fare clearly before the service starts.',
-            'For pujas at Trimbakeshwar, book in advance; dates around the Kumbh fill quickly.',
-            'Ask cab drivers for vehicle permits and a written quote for multi-day hire.',
-            'Save the number of a nearby hospital and pharmacy where you stay.',
-            'Report overcharging or misconduct to us and to the local police.',
-          ]}
-        />
+      <SectionShell tone="cream" eyebrow={p.tipsEyebrow} title={p.tipsTitle} narrow>
+        <TipList items={p.tips} />
       </SectionShell>
 
       <CtaBand
-        eyebrow="Pandit, driver, restaurant or clinic?"
-        title="Get listed for Kumbh Mela 2027"
-        text="Be found by pilgrims planning their visit to Nashik and Trimbakeshwar."
+        eyebrow={p.cta.eyebrow}
+        title={p.cta.title}
+        text={p.cta.text}
         image="/images/categories/tour.jpg"
-        actions={[
-          { label: 'List Your Business', href: '/contact?subject=Business%20Listing' },
-          { label: 'All Services', href: '/services' },
-        ]}
+        actions={p.cta.actions}
       />
     </>
   );

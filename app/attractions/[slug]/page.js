@@ -5,30 +5,37 @@ import { AttractionCard } from "@/components/Cards";
 import AttractionDetailedPage from "./AttractionDetailedPage";
 import { getAttraction, getAttractions } from "@/lib/api";
 import { buildMetadata, absoluteUrl } from "@/lib/seo";
+import { getServerLocale } from "@/lib/i18n-server";
+import { createTranslator, getDictionary } from "@/lib/dictionary";
 
 export const revalidate = 600;
 
 export async function generateStaticParams() {
-  const all = await getAttractions();
+  const all = await getAttractions("en");
   return all.map((a) => ({ slug: a.slug }));
 }
 
 export async function generateMetadata({ params }) {
   const { slug } = await params;
-  const item = await getAttraction(slug);
-  if (!item) return { title: "Not found", robots: { index: false } };
+  const locale = getServerLocale();
+  const t = createTranslator(getDictionary(locale));
+  const item = await getAttraction(slug, locale);
+  if (!item) return { title: t("common.notFound"), robots: { index: false } };
 
   return buildMetadata({
-    title: `${item.name}, Nashik: Guide, Distance & Directions`,
+    title: t("pages.attractionDetail.metaTitle", { name: item.name }),
     description: item.summary,
     path: `/attractions/${item.slug}`,
     image: item.image && item.image.endsWith(".svg") ? undefined : item.image,
+    locale,
   });
 }
 
 export default async function AttractionPage({ params }) {
   const { slug } = await params;
-  const allAttractions = await getAttractions();
+  const locale = getServerLocale();
+  const t = createTranslator(getDictionary(locale));
+  const allAttractions = await getAttractions(locale);
   const item = allAttractions.find((a) => a.slug === slug);
   if (!item) notFound();
 
@@ -47,8 +54,8 @@ export default async function AttractionPage({ params }) {
         : "Pilgrims",
     address: {
       "@type": "PostalAddress",
-      addressLocality: "Nashik",
-      addressRegion: "Maharashtra",
+      addressLocality: t("schema.nashik"),
+      addressRegion: t("schema.maharashtra"),
       addressCountry: "IN",
     },
   };
@@ -57,17 +64,13 @@ export default async function AttractionPage({ params }) {
     <>
       <JsonLd data={schema} />
       <PageHero
-        eyebrow={
-          item.category
-            ? item.category.charAt(0).toUpperCase() + item.category.slice(1)
-            : "Attraction"
-        }
+        eyebrow={item.badge || t("pages.attractionDetail.eyebrowFallback")}
         title={item.name}
         intro={item.summary}
         image={item.image}
         imageAlt={item.name}
         crumbs={[
-          { name: "Attractions", path: "/attractions" },
+          { name: t("pages.attractions.crumb"), path: "/attractions" },
           { name: item.name, path: `/attractions/${item.slug}` },
         ]}
       />
@@ -76,7 +79,7 @@ export default async function AttractionPage({ params }) {
 
       <section className="section section--white">
         <div className="container">
-          <h2 className="h3">More places to visit</h2>
+          <h2 className="h3">{t("pages.attractionDetail.morePlaces")}</h2>
           <div className="grid grid--3">
             {others.map((a) => (
               <AttractionCard key={a.slug} item={a} />

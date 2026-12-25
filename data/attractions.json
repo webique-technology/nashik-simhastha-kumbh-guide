@@ -157,38 +157,6 @@
       "title": "Plan Your Trimbakeshwar Visit",
       "tabs": [
         {
-          "label": "Darshan & Timings",
-          "left": {
-            "title": "Daily Darshan Schedule",
-            "items": [
-              {
-                "label": "Kakad Aarti",
-                "value": "~05:30 - 06:30"
-              },
-              {
-                "label": "General Darshan",
-                "value": "~06:30 - 20:30"
-              },
-              {
-                "label": "Maha Abhishek",
-                "value": "~07:00 - 12:00"
-              },
-              {
-                "label": "Shej Aarti",
-                "value": "~20:30 - 21:00"
-              }
-            ]
-          },
-          "right": {
-            "title": "Queue & Entry Guidelines",
-            "items": [
-              "Arrive before 07:30 on Mondays and Parvakal days to avoid longer waits.",
-              "Deposit mobile phones, smartwatches, and leather items at the North Gate locker.",
-              "Elders and differently abled visitors can request assistance at the Trust office."
-            ]
-          }
-        },
-        {
           "label": "How to Reach",
           "left": {
             "title": "Transit Distances",

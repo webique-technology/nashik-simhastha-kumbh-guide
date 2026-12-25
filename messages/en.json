@@ -1,0 +1,2630 @@
+{
+  "site": {
+    "name": "Nashik Kumbh Mela Guide",
+    "shortName": "Nashik Kumbh Guide",
+    "tagline": "Pilgrim Information Portal",
+    "description": "Plan your Nashik Kumbh Mela 2027 pilgrimage: Amrit Snan dates, verified hotels, pandits, pooja ghats, attractions, travel routes, parking, safety tips and free QR safety bands.",
+    "address": "Nashik, Maharashtra, India",
+    "ogLocale": "en_IN"
+  },
+  "meta": {
+    "defaultTitle": "{siteName} {year} | Amrit Snan Dates, Hotels, Pandits & Ghats",
+    "keywords": [
+      "Nashik Kumbh Mela 2027",
+      "Simhastha Kumbh Nashik",
+      "Amrit Snan dates 2027",
+      "Trimbakeshwar",
+      "Ramkund",
+      "Nashik hotels",
+      "pandit in Nashik",
+      "Godavari ghats"
+    ]
+  },
+  "schema": {
+    "kumbhEventName": "Nashik Simhastha Kumbh Mela 2027",
+    "eventLocationName": "Nashik and Trimbakeshwar, Maharashtra",
+    "nashik": "Nashik",
+    "maharashtra": "Maharashtra"
+  },
+  "common": {
+    "home": "Home",
+    "breadcrumb": "Breadcrumb",
+    "skipToContent": "Skip to content",
+    "notFound": "Not found",
+    "exploreMore": "Explore More",
+    "changeLanguage": "Change language",
+    "selectLanguage": "Select language"
+  },
+  "api": {
+    "lead": {
+      "nameRequired": "Please enter your name.",
+      "phoneInvalid": "Please enter a valid phone number.",
+      "failed": "Could not send your request. Please try again."
+    }
+  },
+  "header": {
+    "listBusiness": "+ List Business",
+    "homeAria": "{siteName} home",
+    "brandName": "Nashik Kumbh Mela",
+    "brandYear": "Guide {year}",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "mainNavAria": "Main"
+  },
+  "nav": {
+    "home": "Home",
+    "aboutKumbh": "About Kumbh",
+    "festivalOverview": "Festival Overview",
+    "whatIsKumbh": "What is Kumbh Mela?",
+    "history": "History of Kumbh",
+    "dates": "Kumbh Mela Dates",
+    "amritSnan": "What is Amrit Snan?",
+    "akhadas": "Akhadas",
+    "exploreNashik": "Explore Nashik",
+    "whereToStay": "Where to Stay",
+    "attractions": "Attractions of Nashik",
+    "localServices": "Local Services",
+    "entertainment": "Entertainment in Nashik",
+    "planVisit": "Plan Your Visit",
+    "quickGuide": "Quick Guide",
+    "howToReach": "How to Reach Nashik",
+    "ghats": "Pooja Ghats",
+    "parking": "Kumbh Parking",
+    "emergency": "Safety Tips & Emergency",
+    "services": "Find Stays",
+    "blog": "Blog",
+    "qrBand": "Request a QR Band",
+    "contact": "Contact"
+  },
+  "footer": {
+    "emergencyHelplines": "Emergency helplines",
+    "allNumbers": "All numbers →",
+    "attractionsHeading": "Attractions of Nashik",
+    "ghatsHeading": "Sacred Ghats",
+    "brandTitle": "Nashik Kumbh Mela Guide {year}",
+    "aboutText": "Your guide to a safer, smoother pilgrimage on the banks of the holy Godavari.",
+    "quickLinks": "Quick Links",
+    "pilgrimage": "Pilgrimage",
+    "stayConnected": "Stay Connected",
+    "stayConnectedText": "Follow pilgrimage updates, important notices and devotional information.",
+    "needHelp": "Need help planning?",
+    "needHelpText": "Call or message us on WhatsApp and we will help you choose stays, pandits and transport.",
+    "chatWhatsapp": "Chat on WhatsApp",
+    "disclaimerTitle": "Important Disclaimer.",
+    "disclaimerBody": "{siteName} is an independent, privately run information portal for pilgrims. It is not affiliated with, endorsed by, or an official website of any government authority or the Kumbh Mela administration. Dates, routes and rules can change; always confirm with official government sources before you travel.",
+    "copyright": "© {year} {siteName}. All rights reserved.",
+    "legalAria": "Legal",
+    "links": {
+      "aboutUs": "About Us",
+      "blog": "Blog",
+      "faq": "FAQ",
+      "quickGuide": "Quick Guide",
+      "whereToStay": "Where to Stay",
+      "attractions": "Attractions of Nashik",
+      "localServices": "Local Services",
+      "entertainment": "Entertainment in Nashik",
+      "contactHelp": "Contact & Help",
+      "history": "History of Kumbh",
+      "dates": "Kumbh Mela Dates",
+      "amritSnan": "What is Amrit Snan?",
+      "ghats": "Pooja Ghats",
+      "parking": "Kumbh Parking",
+      "akhadas": "Akhadas",
+      "howToReach": "How to Reach Nashik",
+      "emergency": "Emergency Contacts",
+      "qrBand": "Request a QR Band",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Use",
+      "credits": "Photo Credits",
+      "sitemap": "Sitemap"
+    }
+  },
+  "helplines": {
+    "national": {
+      "label": "National Emergency",
+      "note": "Police, fire and medical, 24×7"
+    },
+    "ambulance": {
+      "label": "Ambulance",
+      "note": "Free emergency ambulance"
+    },
+    "police": {
+      "label": "Police",
+      "note": "Nashik city police control room"
+    },
+    "fire": {
+      "label": "Fire Brigade",
+      "note": "Fire and rescue"
+    },
+    "tourist": {
+      "label": "Tourist Helpline",
+      "note": "Ministry of Tourism, multilingual"
+    },
+    "women": {
+      "label": "Women Helpline",
+      "note": "Women in distress"
+    },
+    "child": {
+      "label": "Child Helpline",
+      "note": "Lost or distressed children"
+    },
+    "disaster": {
+      "label": "Disaster Management",
+      "note": "District control room"
+    },
+    "railway": {
+      "label": "Railway Enquiry",
+      "note": "Train status and help"
+    },
+    "senior": {
+      "label": "Senior Citizen Helpline",
+      "note": "Elder line, 8 AM to 8 PM"
+    }
+  },
+  "searchBar": {
+    "label": "Search hotels, ghats, routes, FAQs",
+    "placeholder": "Search hotels, ghats, routes, FAQs…",
+    "button": "Search"
+  },
+  "countdown": {
+    "days": "Days",
+    "hours": "Hours",
+    "minutes": "Minutes",
+    "seconds": "Seconds",
+    "aria": "Countdown to the first Amrit Snan"
+  },
+  "hero": {
+    "sectionAria": "Nashik Kumbh Mela 2027 Hero",
+    "badge": "Simhastha Kumbh · Amrit Snan: August – September 2027",
+    "deva": "नाशिक कुंभमेळा २०२७",
+    "title": "Nashik Kumbh Mela 2027",
+    "titlePart1": "Nashik Kumbh",
+    "titlePart2": "Mela 2027",
+    "lead": "A once-in-twelve-years confluence of faith, fire and the sacred Godavari. Plan your pilgrimage with verified stays, trusted guides and the city's most complete spiritual directory.",
+    "calloutTitle": "Sacred Amrit Snan",
+    "calloutSub": "Ramkund & Trimbakeshwar",
+    "calloutDate": "Aug – Sep 2027",
+    "paginationAria": "Background slide indicators",
+    "scrollDown": "Scroll Down",
+    "slideAlts": [
+      "Nashik Kumbh Mela sacred ghats overview",
+      "Devotees gathering at the Godavari river",
+      "Evening aarti and illumination at Ramkund"
+    ]
+  },
+  "heroSlider": {
+    "aria": "Nashik pilgrimage highlights",
+    "prev": "Previous banner",
+    "next": "Next banner",
+    "choose": "Choose a banner",
+    "showBanner": "Show banner {index}: {label}",
+    "slides": [
+      {
+        "alt": "Evening Goda Aarti at Ramkund on the Godavari, Nashik",
+        "label": "Ramkund, Nashik"
+      },
+      {
+        "alt": "Trimbakeshwar Jyotirlinga temple",
+        "label": "Trimbakeshwar"
+      },
+      {
+        "alt": "Akhada procession crossing a pontoon bridge at the Kumbh Mela",
+        "label": "Kumbh procession"
+      },
+      {
+        "alt": "Pilgrims beside a sacred river ghat",
+        "label": "Sacred ghats"
+      },
+      {
+        "alt": "A historic temple near Nashik",
+        "label": "Divine darshan"
+      },
+      {
+        "alt": "Godavari river and pilgrimage destination",
+        "label": "Holy Godavari"
+      },
+      {
+        "alt": "Scenic Sahyadri hills near Nashik",
+        "label": "Sacred landscapes"
+      }
+    ]
+  },
+  "home": {
+    "sponsorsAria": "Sponsors",
+    "sponsoredBy": "Sponsored by",
+    "quickNavAria": "Jump to section",
+    "jumpTo": "Jump to",
+    "quickNav": {
+      "services": "Services",
+      "snan": "Amrit Snan Dates",
+      "about": "About Kumbh",
+      "attractions": "Attractions",
+      "ghats": "Pooja Ghats",
+      "plan": "Plan Your Visit",
+      "qr": "QR Safety Band",
+      "faq": "FAQ"
+    },
+    "updatesAria": "Updates",
+    "updatesTag": "UPDATES",
+    "tickerItems": [
+      "Simhastha Kumbh Mela 2027 at Nashik & Trimbakeshwar",
+      "Amrit Snan dates: {dates} 2027",
+      "Sacred ghats: Ramkund, Kapila, Ram Ghat, Tapovan, Goda Park and more",
+      "Free QR safety wristbands for every family member",
+      "Emergency 112 · Ambulance 108 · Tourist Helpline 1363",
+      "Trimbakeshwar Jyotirlinga · Panchavati · Kalaram Mandir",
+      "Verified hotels, pandits and travel services listed on this portal"
+    ],
+    "categories": {
+      "eyebrow": "01 · Plan Every Detail",
+      "title": "Explore Listing Categories",
+      "text": "From luxury hotels to humble dharamshalas, certified pandits to medical aid: every service a pilgrim needs, verified and in one place.",
+      "tileAria": "{name}: browse listings",
+      "tileAlt": "{name} for Nashik Kumbh Mela",
+      "browse": "Browse listings →",
+      "missingPrefix": "Do not see your service?",
+      "missingLink": "List your business"
+    },
+    "snan": {
+      "eyebrow": "02 · Amrit Snan 2027",
+      "title": "Three Sacred Dates. Two Holy Cities.",
+      "countdownLabel": "Countdown to the first Amrit Snan",
+      "imgAlt": "{label} Amrit Snan at Nashik Kumbh Mela 2027",
+      "confirmNote": "Always confirm dates with the official Kumbh authority before travelling.",
+      "fullSchedule": "Full schedule and tips"
+    },
+    "about": {
+      "eyebrow": "03 · Your Local Guide to Kumbh 2027",
+      "title": "Where Heaven Touches the Godavari",
+      "p1": "The Nashik Kumbh Mela 2027, known as Simhastha because Jupiter enters the Leo (Simha) zodiac, is one of the four great Kumbh gatherings of India. Held once every twelve years on the banks of the holy Godavari, it turns Nashik and Trimbakeshwar into a glowing constellation of saffron, sacred fire and ancient chants.",
+      "p2": "According to scripture, when the celestial pot of Amrit was carried across the heavens, four drops fell to earth: Prayagraj, Haridwar, Ujjain and Nashik. Bathing in the Godavari during this auspicious window is believed to liberate the soul from the cycle of birth and death.",
+      "readMore": "Read More",
+      "card1Alt": "Ramkund Ghat during Nashik Kumbh Mela",
+      "card1Label": "Ramkund · Holy Godavari",
+      "card2Title": "Once Every 12 Years",
+      "card2Sub": "Simhastha Alignment",
+      "card2Desc": "Held when Jupiter enters Leo (Simha), uniting Nashik and Trimbakeshwar in sacred devotion.",
+      "card2Btn": "Learn More",
+      "card2Aria": "Learn more about Simhastha",
+      "card3Title": "The Sacred Amrit Drop",
+      "card3Sub": "Four Blessed Sites",
+      "card3Desc": "One of four blessed earthly sites where a celestial drop of Amrit fell.",
+      "card3Btn": "Explore Sites",
+      "card3Aria": "Explore sacred sites",
+      "card4Alt": "Trimbakeshwar Temple and devotees",
+      "card4Label": "Trimbakeshwar · Jyotirlinga"
+    },
+    "story": {
+      "eyebrow": "04 · Understand the Kumbh",
+      "title": "Begin With the Story",
+      "text": "Before you plan the journey, know what you are walking into: what the Kumbh is, where it comes from, and the exact moments the river turns sacred.",
+      "readMore": "Read more →",
+      "items": [
+        {
+          "title": "What is Kumbh Mela?",
+          "text": "The largest peaceful gathering on Earth: a confluence of faith, fire and the sacred rivers of Bharat."
+        },
+        {
+          "title": "The History of Kumbh Mela",
+          "text": "A pilgrimage older than written memory, born of myth, carried by sadhus and renewed every twelve years."
+        },
+        {
+          "title": "Amrit Snan: Dates and Full Schedule",
+          "text": "The royal nectar bath. The precise celestial moments when bathing in the Godavari grants moksha. Three main dates, two sacred sites."
+        }
+      ]
+    },
+    "stats": {
+      "aria": "Kumbh at a glance",
+      "years": "Years between each Simhastha",
+      "snan": "Amrit Snan dates in 2027",
+      "akhadas": "Akhadas lead the processions",
+      "ghats": "Sacred ghats on the Godavari"
+    },
+    "attractions": {
+      "eyebrow": "05 · Beyond the Mela",
+      "title": "Nashik's Timeless Attractions",
+      "text": "Sacred temples, hidden ghats, sun-drenched vineyards and Hanuman's birthplace, all within a short drive of the Mela grounds.",
+      "viewAll": "View All Attractions"
+    },
+    "ghats": {
+      "eyebrow": "06 · Sacred Bathing Destinations",
+      "title": "Pooja Ghats at Nashik Kumbh Mela",
+      "text": "Discover the holiest ghats of the Godavari where pilgrims gather for sacred snan, rituals, deep daan and spiritual ceremonies during the divine Simhastha Kumbh Mela.",
+      "viewAll": "View All Sacred Ghats"
+    },
+    "plan": {
+      "eyebrow": "Plan Your Visit",
+      "title": "Everything You Need, One Tap Away",
+      "text": "Routes, stays, parking, safety and rituals: practical guides written by our local team in Nashik.",
+      "items": {
+        "dates": {
+          "title": "Kumbh Mela Dates",
+          "text": "Amrit Snan schedule and calendar"
+        },
+        "reach": {
+          "title": "How to Reach",
+          "text": "Train, flight, road and bus routes"
+        },
+        "stay": {
+          "title": "Where to Stay",
+          "text": "Hotels, lodges and tent camps"
+        },
+        "parking": {
+          "title": "Kumbh Parking",
+          "text": "Parking hubs and shuttle buses"
+        },
+        "akhadas": {
+          "title": "The Akhadas",
+          "text": "Saints who lead the royal bath"
+        },
+        "services": {
+          "title": "Local Services",
+          "text": "Pandits, cabs, food and hospitals"
+        },
+        "emergency": {
+          "title": "Safety & Emergency",
+          "text": "Helplines and crowd safety tips"
+        },
+        "quickGuide": {
+          "title": "Quick Guide",
+          "text": "Your step-by-step planner"
+        }
+      }
+    },
+    "qr": {
+      "badge": "07 · Pilgrim Safety Initiative",
+      "title": "Get Free QR Safety Bands Before You Travel",
+      "text": "Request free official QR wristbands for every member of your family, delivered to your home. Designed to help families stay connected, safe and easily traceable during the massive crowds of Nashik Kumbh Mela 2027.",
+      "tags": [
+        "Easy Identification",
+        "Family Safety",
+        "Emergency Support",
+        "100% Free"
+      ],
+      "cta": "Request a QR Band"
+    },
+    "blog": {
+      "eyebrow": "From the Blog",
+      "title": "Guides for Pilgrims",
+      "text": "Packing lists, darshan tips and planning advice for the Simhastha.",
+      "readBlog": "Read the Blog"
+    },
+    "faq": {
+      "eyebrow": "08 · Good to Know",
+      "title": "Frequently Asked Questions",
+      "viewAll": "View All FAQs"
+    }
+  },
+  "cards": {
+    "attractionAlt": "{name}, Nashik",
+    "ghatAlt": "{name} on the Godavari, Nashik",
+    "listingAlt": "{name} in {area}",
+    "kmFromNashik": "{km} km from Nashik",
+    "readMore": "Read more",
+    "getDirections": "Get Directions",
+    "sacredGhat": "Sacred Ghat",
+    "sample": "Sample",
+    "fromPrice": "From ₹{price}",
+    "viewDetails": "View details",
+    "viewStay": "VIEW STAY"
+  },
+  "postCard": {
+    "minRead": "{mins} min read",
+    "readArticle": "Read article →"
+  },
+  "content": {
+    "onThisPage": "On this page",
+    "readMore": "Read more",
+    "keepExploring": "Keep exploring",
+    "continuePlanning": "Continue planning"
+  },
+  "legal": {
+    "eyebrow": "Legal",
+    "lastUpdated": "Last updated: {date}"
+  },
+  "leadForm": {
+    "thankYou": "Thank you!",
+    "defaultSuccess": "We have received your request and will contact you shortly.",
+    "errorGeneric": "Something went wrong",
+    "selectPlaceholder": "Select",
+    "sending": "Sending…",
+    "defaultSubmit": "Send Enquiry"
+  },
+  "forms": {
+    "yourName": "Your name",
+    "fullName": "Full name",
+    "namePlaceholder": "e.g. Aarav Deshmukh",
+    "emailAddress": "Email address",
+    "emailPlaceholder": "you@example.com",
+    "phone": "Phone number",
+    "phonePlaceholder": "+91 98765 43210",
+    "subject": "Subject",
+    "subjectPlaceholder": "e.g. Tent accommodation near Tapovan or QR Band inquiry",
+    "message": "Message",
+    "messagePlaceholder": "Share your travel dates, group size, or how we can help...",
+    "visitDate": "Visit date",
+    "familyMembers": "Family members travelling",
+    "city": "City",
+    "deliveryAddress": "Delivery address"
+  },
+  "serviceListing": {
+    "groups": {
+      "stay": {
+        "noun": "Hotel",
+        "label": "Accommodation",
+        "all": "All Stays",
+        "unit": "night"
+      },
+      "food": {
+        "noun": "Restaurant",
+        "label": "Food & Entertainment",
+        "all": "All Food & Fun"
+      },
+      "spiritual": {
+        "noun": "Service",
+        "label": "Spiritual Services",
+        "all": "All Spiritual"
+      },
+      "travel": {
+        "noun": "Business",
+        "label": "Travel & Help",
+        "all": "All Travel & Help"
+      },
+      "default": {
+        "noun": "Business",
+        "label": "Services",
+        "all": "All Services"
+      }
+    },
+    "perks": {
+      "visibility": {
+        "title": "High Visibility",
+        "text": "Among thousands of pilgrims"
+      },
+      "trusted": {
+        "title": "Trusted Partner",
+        "text": "Verified partner badge"
+      },
+      "bookings": {
+        "title": "More Bookings",
+        "text": "Reach high-intent travellers"
+      },
+      "exposure": {
+        "title": "Premium Exposure",
+        "text": "Showcase your brand"
+      }
+    },
+    "becomePartnerAria": "Become a {noun} partner",
+    "partnerBadge": "{noun} Partner",
+    "brandYour": "Brand your {noun}",
+    "atKumbh": "At Kumbh 2027",
+    "logoTop": "Your",
+    "logoMid": "{noun} Logo",
+    "logoBot": "Here",
+    "becomePartnerBtn": "Become a {noun} Partner",
+    "filterByType": "Filter by type",
+    "verified": "Verified",
+    "recommended": "Recommended",
+    "moreTags": "+{count} more",
+    "fromLabel": "From",
+    "priceOnRequest": "Price on request",
+    "callNow": "Call Now",
+    "whatsappUs": "WhatsApp Us",
+    "waPrefill": "Hi, I found {name} on the Nashik Kumbh Mela Guide."
+  },
+  "blogDetail": {
+    "metricsAria": "Key Metrics",
+    "topics": "Topics:",
+    "shareArticle": "Share article",
+    "linkCopied": "Link copied",
+    "inThisGuide": "In This Guide",
+    "packedCount": "{completed} / {total} packed",
+    "itemsCount": "{count} items",
+    "pageSectionsAria": "Page sections",
+    "quickReference": "Quick Reference"
+  },
+  "ghatDetail": {
+    "quickFactsAria": "Ghat Quick Facts",
+    "aboutName": "About {name}",
+    "amritSnanDates": "Amrit Snan dates",
+    "colTimeDay": "Time / Day",
+    "colWindow": "Window",
+    "colCrowdLevel": "Crowd Level",
+    "howToReach": "How to Reach {name}",
+    "exploreOtherGhats": "Explore Other Ghats",
+    "otherSacredGhats": "Other sacred ghats",
+    "viewAllGhats": "View all {count} ghats"
+  },
+  "attractionDetail": {
+    "quickFactsAria": "Attraction Quick Facts",
+    "aboutName": "About {name}",
+    "bookTour": "Book a tour",
+    "colRitual": "Ritual / Activity",
+    "colTimings": "Timings",
+    "colNotes": "Notes",
+    "highlightsAria": "Attraction Highlights",
+    "visitorLogistics": "Visitor Logistics",
+    "nearbyCircuit": "Nearby Circuit"
+  },
+  "notFound": {
+    "metaTitle": "Page not found",
+    "title": "This page could not be found",
+    "intro": "The page may have moved. Try our services or search.",
+    "goHome": "Go Home",
+    "browseServices": "Browse Services"
+  },
+  "pages": {
+    "home": {
+      "metaTitle": "Nashik Kumbh Mela 2027: Dates, Ghats, Stay & Complete Pilgrim Guide",
+      "metaDescription": "Plan your Nashik Simhastha Kumbh Mela 2027 pilgrimage. Amrit Snan dates, verified hotels, pandits in Nashik and Trimbakeshwar, pooja ghats, routes, parking, safety tips and free QR safety bands."
+    },
+    "attractions": {
+      "metaTitle": "Nashik Attractions: Temples, Treks, Forts & Hill Stations",
+      "metaDescription": "Explore Nashik's timeless attractions near the Kumbh Mela grounds: Trimbakeshwar, Ramkund, Kalaram Mandir, Tapovan, Kalsubai trek, Bhandardara and more.",
+      "schemaName": "Nashik attractions",
+      "eyebrow": "Beyond the Mela",
+      "title": "Nashik's Timeless Attractions",
+      "intro": "Sacred temples, hidden ghats, hill stations and forts, all within a drive of the Mela grounds.",
+      "imageAlt": "Temple and heritage architecture in Nashik",
+      "crumb": "Attractions"
+    },
+    "attractionDetail": {
+      "metaTitle": "{name}, Nashik: Guide, Distance & Directions",
+      "eyebrowFallback": "Attraction",
+      "morePlaces": "More places to visit"
+    },
+    "ghats": {
+      "metaTitle": "Pooja Ghats in Nashik: Ramkund, Kapila, Tapovan & More",
+      "metaDescription": "Guide to the sacred pooja ghats of the Godavari at Nashik Kumbh Mela 2027: Ramkund, Ganga Ghat, Goda Park, Kapila, Ram, Tapovan, Sita and more, with directions.",
+      "schemaName": "Pooja ghats in Nashik",
+      "eyebrow": "Sacred Bathing Destinations",
+      "title": "Pooja Ghats at Nashik Kumbh Mela",
+      "intro": "The holiest ghats of the Godavari where pilgrims gather for sacred snan, rituals and ceremonies during the Simhastha Kumbh Mela.",
+      "imageAlt": "Pilgrim ghat by the river during Kumbh Mela",
+      "crumb": "Pooja Ghats"
+    },
+    "ghatDetail": {
+      "metaTitle": "{name}, Nashik: Kumbh Mela Ghat Guide"
+    },
+    "blog": {
+      "metaTitle": "Nashik Kumbh Mela Blog: Guides, Tips and Pilgrim Stories",
+      "metaDescription": "Guides, packing lists, darshan tips and planning advice for the Nashik Simhastha Kumbh Mela 2027.",
+      "eyebrow": "Plan Your Visit · Blog",
+      "title": "Kumbh Mela Blog",
+      "intro": "Practical guides, packing lists and darshan tips from our local team in Nashik.",
+      "imageAlt": "Godavari riverfront in Nashik",
+      "crumb": "Blog"
+    },
+    "blogDetail": {
+      "keepReading": "Keep reading",
+      "moreFromBlog": "More from the Blog"
+    },
+    "services": {
+      "metaTitle": "Services for Nashik Kumbh Mela 2027: Hotels, Pandits, Travel & More",
+      "metaDescription": "All services for Nashik Kumbh Mela 2027 in one place: hotels, lodges, resorts, tents, restaurants, pandits, astrologers, tour and travels, car and bike rental, and hospitals.",
+      "schemaName": "Nashik Kumbh Mela services",
+      "eyebrow": "Plan Your Visit",
+      "title": "All Services for Nashik Kumbh Mela 2027",
+      "intro": "Choose a group, then pick the service you need. Every category has verified listings you can call or message directly.",
+      "imageAlt": "Service and accommodation listings for Kumbh Mela visitors",
+      "crumb": "Services",
+      "count": "{count} services"
+    },
+    "category": {
+      "schemaName": "{name} for Nashik Kumbh Mela 2027",
+      "subSingle": "Verified {label} for Kumbh Mela 2027 · {count} listing",
+      "subPlural": "Verified {label} for Kumbh Mela 2027 · {count} listings",
+      "disclaimer": "Listing details and prices are provided by the businesses and may change. Please confirm directly with the business before booking.",
+      "empty": "No listings yet. Send an enquiry below and we will help you find one."
+    },
+    "listingDetail": {
+      "metaTitle": "{name}, {category} in {area}",
+      "about": "About",
+      "highlights": "Highlights",
+      "contact": "Contact",
+      "area": "Area",
+      "address": "Address",
+      "price": "Price",
+      "moreOptions": "More {category} options",
+      "viewCategory": "VIEW {category}",
+      "backToAll": "← Back to all {category} listings",
+      "enquiryAria": "Send an enquiry",
+      "enquiryTitle": "Send an enquiry",
+      "enquiryDesc": "Ask {siteName} about {name}. We usually reply the same day."
+    },
+    "search": {
+      "metaTitle": "Search",
+      "metaDescription": "Search hotels, pandits, ghats, attractions and services for Nashik Kumbh Mela 2027.",
+      "eyebrow": "Search",
+      "resultsFor": "Results for “{q}”",
+      "titleDefault": "Search the guide",
+      "crumb": "Search",
+      "noResults": "No results found. Try a different word or",
+      "browseAll": "browse all services",
+      "services": "Services",
+      "serviceLabel": "Service",
+      "attractions": "Attractions",
+      "ghats": "Ghats"
+    },
+    "aboutKumbh": {
+      "metaTitle": "About Nashik Kumbh Mela 2027: Festival Overview",
+      "metaDescription": "Festival overview of the Nashik Simhastha Kumbh Mela 2027: what it is, its history, Amrit Snan dates, the akhadas, the key locations of Nashik and Trimbakeshwar, and how to plan your visit.",
+      "eyebrow": "About Kumbh · Festival Overview",
+      "title": "Nashik Simhastha Kumbh Mela 2027",
+      "intro": "A once-in-twelve-years confluence of faith, fire and the sacred Godavari, celebrated at Nashik and Trimbakeshwar.",
+      "imageAlt": "Pilgrims at a Kumbh Mela",
+      "crumb": "About Kumbh",
+      "meta": [
+        "Once in 12 years",
+        "Godavari River",
+        "Amrit Snan Aug–Sep 2027"
+      ],
+      "overviewEyebrow": "Overview",
+      "overviewTitle": "Where Heaven Touches the Godavari",
+      "overviewBody": [
+        "The Nashik Kumbh Mela 2027 is called Simhastha because it is held when Jupiter enters the Leo (Simha) zodiac. It is one of the four great Kumbh gatherings of India, alongside Prayagraj, Haridwar and Ujjain, and it returns to the banks of the Godavari once every twelve years.",
+        "According to scripture, when the celestial pot of Amrit was carried across the heavens, four drops fell to earth, and Nashik is one of those places. Bathing in the Godavari during the auspicious window is believed to free the soul from the cycle of birth and death."
+      ],
+      "facts": [
+        {
+          "icon": "flag",
+          "value": "31 Oct 2026",
+          "label": "Simhastha begins (Dhwajarohan)"
+        },
+        {
+          "icon": "calendar",
+          "value": "3 Amrit Snans",
+          "label": "2 Aug, 31 Aug, 11–12 Sep 2027"
+        },
+        {
+          "icon": "map",
+          "value": "2 cities",
+          "label": "Nashik and Trimbakeshwar"
+        },
+        {
+          "icon": "users",
+          "value": "Crores",
+          "label": "Pilgrims expected from India and abroad"
+        }
+      ],
+      "understandEyebrow": "Understand the Kumbh",
+      "understandTitle": "Begin With the Story",
+      "storyCards": [
+        {
+          "title": "What is Kumbh Mela?",
+          "text": "The meaning, types of Kumbh and what happens at the Mela.",
+          "href": "/what-is-kumbh-mela",
+          "image": "/images/pages/sadhus.jpg",
+          "kicker": "Basics"
+        },
+        {
+          "title": "History of Kumbh",
+          "text": "From the Samudra Manthan to the modern Simhastha.",
+          "href": "/history",
+          "image": "/images/pages/kumbh-crowd.jpg",
+          "kicker": "History"
+        },
+        {
+          "title": "Kumbh Mela Dates",
+          "text": "Amrit Snan schedule and the full Mela calendar.",
+          "href": "/kumbh-mela-dates",
+          "image": "/images/ghats/ganga-ghat.jpg",
+          "kicker": "Dates"
+        },
+        {
+          "title": "What is Amrit Snan?",
+          "text": "The royal bath, its order and how to join safely.",
+          "href": "/amrit-snan",
+          "image": "/images/ghats/ramkund.jpg",
+          "kicker": "Rituals"
+        },
+        {
+          "title": "The Akhadas",
+          "text": "The 13 orders of sadhus who lead the processions.",
+          "href": "/akhadas",
+          "image": "/images/attractions/tapovan.jpg",
+          "kicker": "Saints"
+        },
+        {
+          "title": "Pooja Ghats",
+          "text": "Ramkund, Kapila, Tapovan and the sacred ghats.",
+          "href": "/ghats",
+          "image": "/images/ghats/goda-park-ghat.jpg",
+          "kicker": "Key locations"
+        }
+      ],
+      "locationsEyebrow": "Key locations",
+      "locationsTitle": "The Sacred Geography",
+      "locationCards": [
+        {
+          "title": "Ramkund, Panchavati",
+          "text": "The holiest ghat of Nashik and the Vaishnav Amrit Snan site.",
+          "href": "/attractions/ramkund",
+          "image": "/images/attractions/ramkund.jpg"
+        },
+        {
+          "title": "Trimbakeshwar",
+          "text": "Jyotirlinga temple and Kushavarta Tirtha, the Shaiva snan site.",
+          "href": "/attractions/trimbakeshwar-temple",
+          "image": "/images/attractions/trimbakeshwar-temple.jpg"
+        },
+        {
+          "title": "Tapovan",
+          "text": "Forest of penance where the Vaishnav akhadas camp.",
+          "href": "/attractions/tapovan",
+          "image": "/images/attractions/tapovan.jpg"
+        }
+      ]
+    },
+    "aboutUs": {
+      "metaTitle": "About Us: Nashik Kumbh Mela Guide",
+      "metaDescription": "Nashik Kumbh Mela Guide is an independent pilgrim information portal by a local Nashik team, helping families plan a safer, smoother Simhastha Kumbh 2027.",
+      "eyebrow": "About Us",
+      "title": "Your Local Guide to the Simhastha Kumbh",
+      "intro": "We are a small team from Nashik building the most complete, trustworthy guide for pilgrims visiting the Kumbh Mela 2027.",
+      "imageAlt": "Ramkund, Nashik",
+      "crumb": "About Us",
+      "storyEyebrow": "Our story",
+      "storyTitle": "Why we built this guide",
+      "storyBody": [
+        "Every twelve years, crores of pilgrims arrive in Nashik and Trimbakeshwar for the Simhastha Kumbh. Many reach the city for the first time, often with children and elders, and find information scattered across dozens of sources.",
+        "{siteName} brings it together: Amrit Snan dates, ghats, routes, parking, safety tips and a directory of verified hotels, pandits, travel services and hospitals, so that families can focus on their pilgrimage.",
+        "We are an independent, privately run portal. We are not affiliated with any government body or the Kumbh Mela administration, and we always point you to official sources for announcements."
+      ],
+      "valuesEyebrow": "What we stand for",
+      "valuesTitle": "Our Promise to Pilgrims",
+      "values": [
+        {
+          "icon": "check",
+          "title": "Verified information",
+          "text": "We cross-check dates, routes and rules with official sources and update pages as announcements change."
+        },
+        {
+          "icon": "users",
+          "title": "Pilgrims first",
+          "text": "Clear, simple guidance for families, elders and first-time visitors, in plain language."
+        },
+        {
+          "icon": "shield",
+          "title": "Safety focus",
+          "text": "From QR safety bands to helpline numbers, we put safety information one tap away."
+        },
+        {
+          "icon": "heart",
+          "title": "Local and honest",
+          "text": "Run from Nashik by people who know the ghats, roads and temples first-hand."
+        }
+      ],
+      "cta": {
+        "eyebrow": "Work with us",
+        "title": "List your business or report an update",
+        "text": "Hotels, pandits, drivers and restaurants can join the directory. Spotted an error? Tell us and we will fix it.",
+        "actions": [
+          {
+            "label": "Contact Us",
+            "href": "/contact"
+          },
+          {
+            "label": "Read the FAQ",
+            "href": "/faq"
+          }
+        ]
+      }
+    },
+    "akhadas": {
+      "metaTitle": "Akhadas of Kumbh Mela: The 13 Akhadas, Naga Sadhus & Shahi Snan Order",
+      "metaDescription": "Meet the 13 akhadas of the Kumbh Mela: Shaiva (Sanyasi), Vaishnav (Bairagi) and Udasin orders, Naga sadhus, how akhadas are organised and where they bathe at Nashik and Trimbakeshwar.",
+      "eyebrow": "About Kumbh · Akhadas",
+      "title": "The Akhadas of the Kumbh Mela",
+      "intro": "The ancient monastic orders whose saints, Naga sadhus and processions lead the Amrit Snan at Nashik and Trimbakeshwar.",
+      "imageAlt": "Naga sadhus at the Kumbh Mela",
+      "parentCrumb": "About Kumbh",
+      "crumb": "Akhadas",
+      "meta": [
+        "13 recognised akhadas",
+        "Shaiva · Vaishnav · Udasin",
+        "Lead every Amrit Snan"
+      ],
+      "toc": [
+        {
+          "id": "what",
+          "label": "What is an akhada?"
+        },
+        {
+          "id": "list",
+          "label": "The 13 akhadas"
+        },
+        {
+          "id": "structure",
+          "label": "How akhadas are organised"
+        },
+        {
+          "id": "naga",
+          "label": "Naga sadhus"
+        },
+        {
+          "id": "nashik",
+          "label": "Akhadas in Nashik"
+        },
+        {
+          "id": "etiquette",
+          "label": "Visiting etiquette"
+        }
+      ],
+      "whatEyebrow": "Orders of ascetics",
+      "whatTitle": "What is an Akhada?",
+      "whatBody": [
+        "An akhada is a monastic order of sadhus. The word originally meant a wrestling arena, a reminder that many orders were trained to protect dharma and pilgrims in earlier centuries. Today the akhadas are spiritual institutions with their own deities, flags, traditions and leaders.",
+        "The recognised akhadas are represented by the Akhil Bharatiya Akhada Parishad, which coordinates with the authorities on camps, processions and the order of the royal baths."
+      ],
+      "facts": [
+        {
+          "icon": "om",
+          "value": "7",
+          "label": "Shaiva (Sanyasi) akhadas, devotees of Lord Shiva"
+        },
+        {
+          "icon": "sun",
+          "value": "3",
+          "label": "Vaishnav (Bairagi) akhadas, devotees of Lord Vishnu and Rama"
+        },
+        {
+          "icon": "star",
+          "value": "3",
+          "label": "Udasin and Nirmal akhadas"
+        }
+      ],
+      "listEyebrow": "The orders",
+      "listTitle": "The 13 Akhadas",
+      "akhadas": [
+        {
+          "name": "Shri Panch Dashnam Juna Akhada",
+          "sect": "Shaiva · Sanyasi",
+          "color": "#B84A08",
+          "text": "The largest akhada, known for its great numbers of Naga sadhus."
+        },
+        {
+          "name": "Shri Panchayati Akhada Niranjani",
+          "sect": "Shaiva · Sanyasi",
+          "color": "#B84A08",
+          "text": "One of the most prominent Shaiva orders, known for learned ascetics."
+        },
+        {
+          "name": "Shri Panchayati Akhada Mahanirvani",
+          "sect": "Shaiva · Sanyasi",
+          "color": "#B84A08",
+          "text": "An ancient Dashnami order with a long tradition at the Kumbh."
+        },
+        {
+          "name": "Shri Panch Atal Akhada",
+          "sect": "Shaiva · Sanyasi",
+          "color": "#B84A08",
+          "text": "A Dashnami akhada closely associated with Mahanirvani."
+        },
+        {
+          "name": "Shri Tapo Nidhi Anand Akhada",
+          "sect": "Shaiva · Sanyasi",
+          "color": "#B84A08",
+          "text": "A Shaiva order allied with Niranjani in the processions."
+        },
+        {
+          "name": "Shri Panch Dashnam Awahan Akhada",
+          "sect": "Shaiva · Sanyasi",
+          "color": "#B84A08",
+          "text": "An old Dashnami order that marches with Juna Akhada."
+        },
+        {
+          "name": "Shri Panch Agni Akhada",
+          "sect": "Shaiva · Brahmachari",
+          "color": "#B84A08",
+          "text": "An order of brahmacharis who tend the sacred fire."
+        },
+        {
+          "name": "Shri Digambar Ani Akhada",
+          "sect": "Vaishnav · Bairagi",
+          "color": "#1F6AA3",
+          "text": "A leading Vaishnav order devoted to Lord Rama."
+        },
+        {
+          "name": "Shri Nirvani Ani Akhada",
+          "sect": "Vaishnav · Bairagi",
+          "color": "#1F6AA3",
+          "text": "A Vaishnav Bairagi order known for its wrestling tradition."
+        },
+        {
+          "name": "Shri Panch Nirmohi Ani Akhada",
+          "sect": "Vaishnav · Bairagi",
+          "color": "#1F6AA3",
+          "text": "A historic Vaishnav order of Ramanandi sadhus."
+        },
+        {
+          "name": "Shri Panchayati Bada Udasin Akhada",
+          "sect": "Udasin",
+          "color": "#1F7A4F",
+          "text": "Followers of Sri Chand, son of Guru Nanak Dev."
+        },
+        {
+          "name": "Shri Panchayati Naya Udasin Akhada",
+          "sect": "Udasin",
+          "color": "#1F7A4F",
+          "text": "A later Udasin order with its own camp and procession."
+        },
+        {
+          "name": "Shri Nirmal Panchayati Akhada",
+          "sect": "Nirmal",
+          "color": "#7A1F2B",
+          "text": "Scholars of the Sikh tradition who join the Kumbh processions."
+        }
+      ],
+      "structureEyebrow": "Leadership",
+      "structureTitle": "How Akhadas are Organised",
+      "structureImageAlt": "Kumbh Mela gathering",
+      "structureBody": [
+        "Each akhada is led by an Acharya Mahamandaleshwar, supported by Mahamandaleshwars, Mahants and Shri Mahants. Elected panches manage the order's camps and property, and Kotwals keep discipline during the processions.",
+        "Every akhada carries its ishta devta (presiding deity), its flag (dharma dhwaja) and sacred weapons in the Shahi Snan procession, often with elephants, horses, chariots and bands."
+      ],
+      "nagaEyebrow": "Warrior ascetics",
+      "nagaTitle": "Naga Sadhus",
+      "nagaBody": [
+        "Naga sadhus are ascetics who have renounced all possessions, often including clothing, and smear their bodies with sacred ash (vibhuti). They belong mainly to the Shaiva akhadas and are initiated in special ceremonies held during the Kumbh.",
+        "The sight of thousands of Naga sadhus running into the river at the first light of an Amrit Snan is one of the most powerful moments of the entire Mela."
+      ],
+      "nashikEyebrow": "Two snan sites",
+      "nashikTitle": "Akhadas in Nashik and Trimbakeshwar",
+      "nashikBody": [
+        "At the Nashik Simhastha the akhadas divide between two places. The Vaishnav akhadas set up camp at Tapovan and Sadhugram in Nashik and bathe at Ramkund. The Shaiva akhadas camp at Trimbakeshwar and bathe at Kushavarta Tirtha."
+      ],
+      "nashikCalloutTitle": "Visiting the camps",
+      "nashikCalloutBody": "Akhada camps are open to devotees for darshan and satsang through most of the Mela. Camp layouts are published by the Mela authority closer to the dates.",
+      "etiquetteEyebrow": "Be respectful",
+      "etiquetteTitle": "Etiquette When Visiting Akhadas",
+      "etiquetteTips": [
+        "Ask permission before photographing sadhus, and respect a “no”.",
+        "Dress modestly and remove footwear where asked.",
+        "Do not touch sacred objects, fires (dhuni) or weapons.",
+        "Keep away from procession routes on Amrit Snan days; never cross the barricades.",
+        "Offer dakshina only if you wish to; beware of anyone pressuring you for money."
+      ],
+      "related": [
+        {
+          "title": "What is Amrit Snan?",
+          "text": "The royal bath that the akhadas lead.",
+          "href": "/amrit-snan",
+          "image": "/images/ghats/ramkund.jpg"
+        },
+        {
+          "title": "History of Kumbh",
+          "text": "How the akhada system and Kumbh developed.",
+          "href": "/history",
+          "image": "/images/pages/kumbh-crowd.jpg"
+        },
+        {
+          "title": "Tapovan",
+          "text": "Where Vaishnav sadhus camp in Nashik.",
+          "href": "/attractions/tapovan",
+          "image": "/images/attractions/tapovan.jpg"
+        }
+      ]
+    },
+    "amritSnan": {
+      "metaTitle": "Amrit Snan 2027: Shahi Snan Dates, Meaning & Full Schedule",
+      "metaDescription": "What is Amrit Snan? Official Shahi Snan dates for Nashik Simhastha Kumbh Mela 2027 (2 Aug, 31 Aug, 11–12 Sep), procession order, rituals and how to take the holy dip safely.",
+      "eyebrow": "About Kumbh · Amrit Snan",
+      "title": "Amrit Snan: Official Shahi Snan Dates & Schedule",
+      "intro": "Three main dates. Two sacred sites. One timeless faith. The royal nectar bath is the heart of the Simhastha Kumbh.",
+      "imageAlt": "Pilgrims at Ramkund, Nashik",
+      "parentCrumb": "About Kumbh",
+      "crumb": "Amrit Snan",
+      "toc": [
+        {
+          "id": "meaning",
+          "label": "The meaning"
+        },
+        {
+          "id": "two-hearts",
+          "label": "Two sacred hearts"
+        },
+        {
+          "id": "ritual",
+          "label": "The ritual"
+        },
+        {
+          "id": "safety",
+          "label": "Participate safely"
+        }
+      ],
+      "meaningEyebrow": "Nectar bath",
+      "meaningTitle": "The Meaning of Amrit Snan",
+      "meaningImageAlt": "Naga sadhus at a Kumbh",
+      "meaningBody": [
+        "Amrit Snan means “nectar bath”. It is also called Shahi Snan, the royal bath, because the akhadas arrive in grand processions with elephants, horses, chariots, flags, drums and gold and silver staves, led by their Mahamandaleshwars and Naga sadhus.",
+        "It is believed that at these precise planetary moments the river carries the power of the Amrit that fell from the celestial pot. A dip on an Amrit Snan day is considered the most meritorious act of the entire Simhastha."
+      ],
+      "twoHeartsEyebrow": "Nashik + Trimbakeshwar",
+      "twoHeartsTitle": "Two Sacred Hearts of the Mela",
+      "facts": [
+        {
+          "icon": "water",
+          "value": "Ramkund",
+          "label": "Panchavati, Nashik: Vaishnav akhadas bathe here"
+        },
+        {
+          "icon": "om",
+          "value": "Kushavarta",
+          "label": "Trimbakeshwar: Shaiva and Sanyasi akhadas bathe here"
+        },
+        {
+          "icon": "map",
+          "value": "~30 km",
+          "label": "Distance between the two snan sites"
+        },
+        {
+          "icon": "clock",
+          "value": "3–4 AM",
+          "label": "When pilgrims start reaching the ghats"
+        }
+      ],
+      "ritualEyebrow": "Step by step",
+      "ritualTitle": "The Ritual",
+      "ritualImageAlt": "Godavari riverfront, Nashik",
+      "ritualTips": [
+        {
+          "title": "Before dawn:",
+          "text": "pilgrims gather near the ghats from 3–4 AM as processions begin."
+        },
+        {
+          "title": "Akhadas first:",
+          "text": "Naga sadhus and akhadas bathe in a fixed order of seniority."
+        },
+        {
+          "title": "Then householders:",
+          "text": "general pilgrims take the dip once the akhadas have bathed."
+        },
+        {
+          "title": "Offerings:",
+          "text": "flowers, milk and diyas are offered to the Godavari with prayers."
+        },
+        {
+          "title": "Darshan:",
+          "text": "pilgrims visit Kalaram Mandir in Nashik or Trimbakeshwar Jyotirlinga."
+        }
+      ],
+      "safetyEyebrow": "Stay safe",
+      "safetyTitle": "How to Participate Safely",
+      "safetyTips": [
+        "Save your group leader’s number and 112 on every phone; write them on a card too.",
+        "Agree on a meeting point (a temple, pole number or gate) before you enter the crowd.",
+        "Follow barricades, one-way routes and the directions of police and volunteers.",
+        "Carry very few valuables, a little cash, water and any medicines you need.",
+        "Wear modest clothing you can bathe in, and keep a dry change in a plastic bag.",
+        "Hold children’s hands at all times and get a free QR safety band for each of them."
+      ],
+      "safetyCalloutTitle": "Never push or stop suddenly in a crowd",
+      "safetyCalloutBody": "If the crowd surges, move diagonally away from the pressure, keep your arms in front of your chest and stay on your feet. Call 112 in any emergency.",
+      "related": [
+        {
+          "title": "Meet the Akhadas",
+          "text": "The orders that lead the royal processions.",
+          "href": "/akhadas",
+          "image": "/images/pages/sadhus.jpg"
+        },
+        {
+          "title": "Pooja Ghats",
+          "text": "Where to bathe and perform rituals in Nashik.",
+          "href": "/ghats",
+          "image": "/images/ghats/ganga-ghat.jpg"
+        },
+        {
+          "title": "Safety & Emergency",
+          "text": "Helplines, lost-and-found and crowd safety.",
+          "href": "/emergency",
+          "image": "/images/pages/kumbh-crowd.jpg"
+        }
+      ]
+    },
+    "contact": {
+      "metaTitle": "Contact Us and List Your Business",
+      "metaDescription": "Contact Nashik Kumbh Mela Guide for trip help, or list your hotel, restaurant, pandit or travel service in our Kumbh Mela 2027 directory.",
+      "eyebrow": "Contact",
+      "title": "Contact Us and List Your Business",
+      "intro": "Planning a trip, or want your service listed? Send us a message.",
+      "imageAlt": "Service and contact information for Nashik Kumbh Mela visitors",
+      "crumb": "Contact",
+      "directBadge": "Direct Channels",
+      "directHeading": "Reach us directly",
+      "directSubtitle": "Our local team in Nashik assists pilgrims with accommodation inquiries, travel guidance, and business listings.",
+      "phoneLabel": "Phone",
+      "emailLabel": "Email",
+      "whatsappLabel": "WhatsApp",
+      "whatsappValue": "Chat on WhatsApp",
+      "deskTitle": "Nashik Pilgrim Desk",
+      "deskText": "Panchavati & Ramkund Zone, Nashik, Maharashtra 422003 · Open daily 7:00 AM – 10:00 PM IST",
+      "deskBtn": "Message us",
+      "formBadge": "Inquiry Form",
+      "formHeading": "Send a message",
+      "formSubtitle": "Fill out the form below and our team will respond within 24 hours.",
+      "submitLabel": "Send Message"
+    },
+    "credits": {
+      "metaTitle": "Photo Credits",
+      "metaDescription": "Authors and licences of the photographs used on this site.",
+      "eyebrow": "Legal",
+      "title": "Photo Credits",
+      "intro": "Many photographs on this site come from Wikimedia Commons under Creative Commons licences. Thank you to the photographers below.",
+      "crumb": "Photo Credits",
+      "byPrefix": "By",
+      "sourceLink": "Source"
+    },
+    "emergency": {
+      "metaTitle": "Emergency Numbers & Safety Tips for Nashik Kumbh Mela 2027",
+      "metaDescription": "Emergency helpline numbers for Nashik Kumbh Mela 2027 (112, 108, 100, 1363, 1098) plus crowd safety, lost and found, health, river safety and women and child safety tips.",
+      "eyebrow": "Plan Your Visit · Safety",
+      "title": "Emergency Contacts & Safety Tips",
+      "intro": "Save these numbers before you travel. In any life-threatening emergency, call 112 for police, fire and medical help, 24×7.",
+      "imageAlt": "Crowds at a Kumbh Mela",
+      "parentCrumb": "Plan Your Visit",
+      "crumb": "Safety & Emergency",
+      "call112": "Call 112",
+      "ambulance108": "Ambulance 108",
+      "numbersEyebrow": "Tap to call",
+      "numbersTitle": "Emergency Helpline Numbers",
+      "calloutTitle": "Mela control rooms and lost & found",
+      "calloutBody": "The Kumbh administration sets up control rooms, police help posts and Lost & Found (Bhule-Bhatke) centres across Nashik and Trimbakeshwar. If someone in your group is missing, go to the nearest police post or help desk immediately, or call 112.",
+      "safetyEyebrow": "Stay safe",
+      "safetyTitle": "Safety Tips for Pilgrims",
+      "safetyCards": [
+        {
+          "icon": "users",
+          "title": "Crowd safety",
+          "items": [
+            "Move with the flow; never push, run or stop suddenly.",
+            "If a crowd surges, move diagonally to the edge and keep your arms in front of your chest.",
+            "Avoid bottlenecks such as bridges, narrow lanes and ghat steps at peak hours.",
+            "Follow police, volunteers, barricades and one-way signs."
+          ]
+        },
+        {
+          "icon": "heart",
+          "title": "Family and children",
+          "items": [
+            "Get a free QR safety band for every child and senior citizen.",
+            "Put a note with your name and phone number in every child’s pocket.",
+            "Fix a meeting point (gate, temple or pole number) before entering the crowd.",
+            "Take a photo of your children each morning to show what they are wearing."
+          ]
+        },
+        {
+          "icon": "water",
+          "title": "River safety",
+          "items": [
+            "Bathe only in barricaded bathing zones, never in deep water.",
+            "Hold the chains or railings; steps can be slippery and currents strong.",
+            "Do not bathe alone, at night, or after a heavy meal.",
+            "Follow lifeguards and NDRF/SDRF teams stationed at the ghats."
+          ]
+        },
+        {
+          "icon": "hospital",
+          "title": "Health",
+          "items": [
+            "Drink only sealed or purified water and carry ORS.",
+            "Carry your regular medicines, a prescription copy and a medical card.",
+            "Use the free health camps and first-aid posts in the Mela area.",
+            "Wear comfortable footwear and protect yourself from sun and rain."
+          ]
+        },
+        {
+          "icon": "bag",
+          "title": "Belongings and money",
+          "items": [
+            "Carry little cash and keep it in a zipped inner pocket.",
+            "Use UPI where possible; keep phone and ID in a waterproof pouch.",
+            "Use official cloakrooms (jamghar) for bags before bathing.",
+            "Beware of fake guides, touts and anyone asking for OTPs."
+          ]
+        },
+        {
+          "icon": "shield",
+          "title": "Women’s safety",
+          "items": [
+            "Use women-only bathing and changing areas at the ghats.",
+            "Call 1091 or 112 if you feel unsafe; women police help desks are available.",
+            "Share live location with family when moving through crowds.",
+            "Report harassment immediately to the nearest police post."
+          ]
+        }
+      ],
+      "checklistEyebrow": "Before you leave home",
+      "checklistTitle": "Emergency Checklist",
+      "checklistItems": [
+        "Save 112, 108 and your group leader’s number on every phone.",
+        "Write emergency contacts on a card in each person’s pocket.",
+        "Carry a photo ID and a photocopy, plus a medical card for elders.",
+        "Charge your phone fully and carry a power bank.",
+        "Request free QR safety bands for the whole family."
+      ],
+      "wrongPrefix": "Something wrong on this page?",
+      "wrongLink": "Tell us",
+      "wrongSuffix": "and we will correct it.",
+      "cta": {
+        "eyebrow": "Pilgrim safety initiative",
+        "title": "Get free QR safety bands for your family",
+        "text": "If anyone gets separated, a quick scan helps volunteers and police reunite you faster.",
+        "actions": [
+          {
+            "label": "Request a QR Band",
+            "href": "/request-qr-band"
+          },
+          {
+            "label": "Contact & Help",
+            "href": "/contact"
+          }
+        ]
+      }
+    },
+    "entertainment": {
+      "metaTitle": "Entertainment in Nashik: Vineyards, Misal, Parks & Things to Do",
+      "metaDescription": "Things to do in Nashik beyond the Kumbh: vineyard tours, famous misal points, Dadasaheb Phalke Smarak, Pandavleni caves, boating, trekking, shopping and family-friendly parks.",
+      "eyebrow": "Explore Nashik · Entertainment",
+      "title": "Entertainment in Nashik",
+      "intro": "Vineyards, misal, ancient caves and Sahyadri treks. Nashik has plenty to enjoy between darshans and snan days.",
+      "imageAlt": "Vineyards near Nashik",
+      "parentCrumb": "Explore Nashik",
+      "crumb": "Entertainment",
+      "meta": [
+        "Wine capital of India",
+        "Famous misal",
+        "Treks & forts"
+      ],
+      "ideasEyebrow": "Things to do",
+      "ideasTitle": "Beyond the Ghats",
+      "ideas": [
+        {
+          "title": "Vineyard tours",
+          "kicker": "India’s wine capital",
+          "text": "Nashik grows most of India’s wine grapes. Tour the vineyards on Gangapur and Dindori roads.",
+          "href": "/attractions/sula-vineyards",
+          "image": "/images/attractions/sula-vineyards.jpg"
+        },
+        {
+          "title": "Misal pav trail",
+          "kicker": "Food",
+          "text": "Spicy Nashik misal is a must. Try it with pav, curd and a cup of cutting chai.",
+          "href": "/services/restaurant",
+          "image": "/images/categories/restaurant.jpg"
+        },
+        {
+          "title": "Pandavleni Caves",
+          "kicker": "Heritage",
+          "text": "Ancient Buddhist rock-cut caves on Trirashmi hill with sweeping views.",
+          "href": "/attractions/pandavleni-caves",
+          "image": "/images/attractions/pandavleni-caves.jpg"
+        },
+        {
+          "title": "Treks & forts",
+          "kicker": "Adventure",
+          "text": "Harihar, Anjaneri and Kalsubai are classic Sahyadri treks near Nashik.",
+          "href": "/attractions/harihar-fort",
+          "image": "/images/attractions/harihar-fort.jpg"
+        },
+        {
+          "title": "Bhandardara & Igatpuri",
+          "kicker": "Nature",
+          "text": "Lakes, waterfalls and hill views for a calm day away from the crowds.",
+          "href": "/attractions/bhandardara-hill-station",
+          "image": "/images/attractions/bhandardara-hill-station.jpg"
+        },
+        {
+          "title": "Parks, boating & game zones",
+          "kicker": "Family",
+          "text": "Riverside gardens and boating at Someshwar, plus trampoline parks and game zones for children.",
+          "href": "/services/entertainment-in-nashik",
+          "image": "/images/attractions/someshwar-temple.jpg"
+        }
+      ],
+      "tipsEyebrow": "Good to know",
+      "tipsTitle": "Plan Your Free Time",
+      "tips": [
+        "Keep leisure trips for non-snan days; roads and attractions get crowded around Amrit Snan dates.",
+        "Respect local customs: vineyard visits and alcohol are best kept away from temple areas.",
+        "Monsoon (July–September) makes treks slippery; go with a local guide.",
+        "Shop for Paithani sarees, brass items and Nashik grapes and raisins as souvenirs."
+      ],
+      "cta": {
+        "eyebrow": "Make it a complete trip",
+        "title": "Explore all attractions of Nashik",
+        "text": "Temples, forts, hill stations and hidden gems within a short drive of the Mela.",
+        "actions": [
+          {
+            "label": "View Attractions",
+            "href": "/attractions"
+          },
+          {
+            "label": "Tour & Travels",
+            "href": "/services/tour-and-travels"
+          }
+        ]
+      }
+    },
+    "faq": {
+      "metaTitle": "Nashik Kumbh Mela 2027 FAQ: Dates, Travel, Stay, Rituals & Safety",
+      "metaDescription": "Answers to the most common questions about Nashik Kumbh Mela 2027: Amrit Snan dates, how to reach, parking, hotels, tent cities, pujas, safety and QR bands.",
+      "eyebrow": "Help · FAQ",
+      "title": "Frequently Asked Questions",
+      "intro": "Quick answers about dates, travel, stays, rituals and safety at the Nashik Simhastha Kumbh Mela 2027.",
+      "crumb": "FAQ",
+      "generalTopic": "General",
+      "stillQuestion": "Still have a question?",
+      "contactHelpDesk": "Contact our help desk"
+    },
+    "history": {
+      "metaTitle": "History of Kumbh Mela: Samudra Manthan to Nashik Simhastha 2027",
+      "metaDescription": "The history of the Kumbh Mela: the Samudra Manthan legend, the four sacred sites, historical records from Xuanzang to the Peshwas, and why Nashik hosts the Simhastha Kumbh.",
+      "eyebrow": "About Kumbh · History",
+      "title": "The History of Kumbh Mela",
+      "intro": "A pilgrimage older than written memory, born of myth, carried by sadhus and renewed every twelve years on the banks of India's holiest rivers.",
+      "imageAlt": "Pilgrims gathered at a Kumbh Mela",
+      "parentCrumb": "About Kumbh",
+      "crumb": "History",
+      "meta": [
+        "4 sacred sites",
+        "12-year cycle",
+        "UNESCO Intangible Heritage (2017)"
+      ],
+      "toc": [
+        {
+          "id": "origin",
+          "label": "Samudra Manthan"
+        },
+        {
+          "id": "four-sites",
+          "label": "The four sacred sites"
+        },
+        {
+          "id": "nashik",
+          "label": "Why Nashik & Trimbakeshwar"
+        },
+        {
+          "id": "records",
+          "label": "Historical records"
+        },
+        {
+          "id": "timeline",
+          "label": "Timeline"
+        },
+        {
+          "id": "modern",
+          "label": "The modern Kumbh"
+        }
+      ],
+      "originEyebrow": "The legend",
+      "originTitle": "The Mythological Origin: Samudra Manthan",
+      "originImageAlt": "Sadhus at the Kumbh Mela",
+      "originBody": [
+        "The story of the Kumbh begins with the Samudra Manthan, the churning of the cosmic ocean described in the Puranas. The Devas (gods) and Asuras (demons) joined hands to churn the ocean of milk, using Mount Mandara as the churning rod and the serpent Vasuki as the rope, in search of Amrit, the nectar of immortality.",
+        "When Dhanvantari, the divine physician, finally rose from the waters holding the Kumbh (pot) of Amrit, a fierce struggle broke out over it. To keep it from the Asuras, the pot was carried away across the heavens, by Garuda in many tellings.",
+        "The chase lasted twelve divine days, equal to twelve human years. During it, four drops of Amrit fell to earth, and those four places became the sites of the Kumbh Mela."
+      ],
+      "fourSitesEyebrow": "Where the drops fell",
+      "fourSitesTitle": "The Four Sacred Sites",
+      "fourSitesIntro": "Each Kumbh site sits on a sacred river. The Mela rotates between them roughly every three years, returning to each site on a twelve-year cycle set by the positions of Jupiter (Brihaspati), the Sun and the Moon.",
+      "fourSites": [
+        {
+          "icon": "water",
+          "value": "Prayagraj",
+          "label": "Triveni Sangam: Ganga, Yamuna and Saraswati"
+        },
+        {
+          "icon": "water",
+          "value": "Haridwar",
+          "label": "River Ganga at Har ki Pauri"
+        },
+        {
+          "icon": "water",
+          "value": "Ujjain",
+          "label": "River Shipra, the Simhastha of Madhya Pradesh"
+        },
+        {
+          "icon": "water",
+          "value": "Nashik",
+          "label": "River Godavari, Ramkund and Trimbakeshwar"
+        }
+      ],
+      "nashikEyebrow": "Simhastha",
+      "nashikTitle": "Why Nashik and Trimbakeshwar?",
+      "nashikImageAlt": "Ramkund on the Godavari, Nashik",
+      "nashikBody": [
+        "The Nashik Kumbh is called Simhastha because it is held when Jupiter enters the zodiac sign of Leo (Simha). The Godavari, revered as Dakshin Ganga (the Ganga of the South), rises in the Brahmagiri hills above Trimbakeshwar and flows through Panchavati in Nashik, where Lord Rama, Sita and Lakshman are believed to have lived during their exile.",
+        "Trimbakeshwar is one of the twelve Jyotirlingas of Lord Shiva, and the samadhi of Sant Nivruttinath stands nearby. That is why the Nashik Kumbh is unique: it is celebrated at two places at once."
+      ],
+      "nashikCalloutTitle": "Two cities, two traditions",
+      "nashikCalloutBody": "Since the Peshwa era, the Vaishnav akhadas take their Amrit Snan at Ramkund in Nashik, while the Shaiva and Sanyasi akhadas bathe at Kushavarta Tirtha in Trimbakeshwar.",
+      "recordsEyebrow": "From myth to record",
+      "recordsTitle": "Historical Records",
+      "recordsBody": [
+        "The Chinese traveller Xuanzang (Hiuen Tsang) described a great bathing festival at Prayag in the 7th century CE, under King Harshavardhana, where the king gave away his wealth in charity. Many historians see this as one of the earliest written accounts of the Kumbh tradition.",
+        "Tradition credits Adi Shankaracharya (8th century CE) with organising the monastic orders and encouraging regular gatherings of ascetics at the sacred rivers, which shaped the akhada system seen today.",
+        "Under the Marathas and Peshwas, the order of bathing at Nashik and Trimbakeshwar was formalised to settle disputes between akhadas, an arrangement that still guides the Amrit Snan processions."
+      ],
+      "timelineEyebrow": "At a glance",
+      "timelineTitle": "Timeline of the Kumbh",
+      "timeline": [
+        {
+          "when": "Ancient",
+          "title": "Samudra Manthan",
+          "text": "Puranic legend of the Amrit pot and the four drops that sanctify the Kumbh sites."
+        },
+        {
+          "when": "7th c. CE",
+          "title": "Xuanzang's account",
+          "text": "A great bathing and charity festival at Prayag is recorded under King Harsha."
+        },
+        {
+          "when": "8th c. CE",
+          "title": "Monastic orders",
+          "text": "Adi Shankaracharya organises ascetic orders that later become the akhadas."
+        },
+        {
+          "when": "18th c.",
+          "title": "Peshwa arrangement",
+          "text": "Bathing order is fixed: Vaishnavs at Ramkund, Shaivas at Trimbakeshwar."
+        },
+        {
+          "when": "2015",
+          "title": "Nashik Simhastha",
+          "text": "The previous Simhastha Kumbh draws millions to Nashik and Trimbakeshwar."
+        },
+        {
+          "when": "2017",
+          "title": "UNESCO recognition",
+          "text": "Kumbh Mela is inscribed on the UNESCO list of Intangible Cultural Heritage."
+        },
+        {
+          "when": "2027",
+          "title": "Nashik Simhastha",
+          "text": "Amrit Snan on 2 Aug, 31 Aug and 11–12 Sep 2027 at Nashik and Trimbakeshwar."
+        }
+      ],
+      "modernEyebrow": "Today",
+      "modernTitle": "The Modern Kumbh",
+      "modernBody": [
+        "Today the Kumbh Mela is the largest peaceful gathering of people on Earth. In 2017 UNESCO inscribed it on the Representative List of the Intangible Cultural Heritage of Humanity. The Nashik Simhastha of 2027 is expected to draw crores of pilgrims, supported by temporary cities of tents, roads, health camps and security systems.",
+        "For the next Nashik Simhastha after 2027, pilgrims will have to wait another twelve years, until around 2039. That is what makes every Simhastha a once-in-a-lifetime journey for many families."
+      ],
+      "related": [
+        {
+          "title": "What is Kumbh Mela?",
+          "text": "The meaning, rituals and spiritual purpose of the Kumbh.",
+          "href": "/what-is-kumbh-mela",
+          "image": "/images/pages/sadhus.jpg"
+        },
+        {
+          "title": "Meet the Akhadas",
+          "text": "The 13 akhadas that lead the Amrit Snan processions.",
+          "href": "/akhadas",
+          "image": "/images/pages/kumbh-crowd.jpg"
+        },
+        {
+          "title": "Kumbh Mela 2027 Dates",
+          "text": "Full Amrit Snan schedule and the major Mela dates.",
+          "href": "/kumbh-mela-dates",
+          "image": "/images/ghats/ganga-ghat.jpg"
+        }
+      ]
+    },
+    "howToReach": {
+      "metaTitle": "How to Reach Nashik for Kumbh Mela 2027: Train, Flight, Road & Bus",
+      "metaDescription": "How to reach Nashik for the Kumbh Mela 2027 by train (Nashik Road), flight (Ozar airport, Mumbai), road and bus, with distances and travel times from Mumbai, Pune, Thane, Shirdi, Surat, Indore and more.",
+      "eyebrow": "Plan Your Visit · Routes",
+      "title": "How to Reach Nashik",
+      "intro": "Routes and navigation for the Simhastha Kumbh Mela 2027: trains, flights, highways, buses and local transport to the ghats.",
+      "imageAlt": "Highway near Nashik",
+      "parentCrumb": "Plan Your Visit",
+      "crumb": "How to Reach Nashik",
+      "meta": [
+        "Nashik Road station (NK)",
+        "Ozar airport (ISK)",
+        "Mumbai ~170 km"
+      ],
+      "facts": [
+        {
+          "icon": "train",
+          "value": "Nashik Road",
+          "label": "Main railway station, ~10 km from Ramkund"
+        },
+        {
+          "icon": "plane",
+          "value": "Ozar (ISK)",
+          "label": "Nashik airport, ~22 km from the city"
+        },
+        {
+          "icon": "map",
+          "value": "170 km",
+          "label": "From Mumbai by road"
+        },
+        {
+          "icon": "om",
+          "value": "30 km",
+          "label": "Nashik to Trimbakeshwar"
+        }
+      ],
+      "modesEyebrow": "Choose your mode",
+      "modesTitle": "Ways to Reach Nashik",
+      "modes": [
+        {
+          "icon": "train",
+          "title": "By Train",
+          "text": "Nashik Road Junction (NK) is the main station, about 10 km from Panchavati and the ghats.",
+          "points": [
+            "Mumbai CSMT → Nashik Road: about 3–3.5 hrs (Panchavati, Godavari, Rajyarani, Devgiri Express).",
+            "Delhi (Hazrat Nizamuddin) → Nashik Road: about 15–17 hrs by Rajdhani and superfast trains.",
+            "Book 90–120 days ahead; special Kumbh trains are usually announced closer to the dates."
+          ]
+        },
+        {
+          "icon": "plane",
+          "title": "By Flight",
+          "text": "Nashik Airport at Ozar (ISK) is about 20–24 km from the city, with limited domestic flights.",
+          "points": [
+            "Mumbai (BOM) is the nearest major airport, about 170 km away (3.5–5 hrs by road).",
+            "Pune (PNQ) is about 210 km away; Shirdi airport (SAG) is about 90 km away.",
+            "Taxi fares can rise 3–5 times on Amrit Snan days, so pre-book your transfer."
+          ]
+        },
+        {
+          "icon": "bus",
+          "title": "By Road & Bus",
+          "text": "Nashik is well connected by national highways and MSRTC buses from across Maharashtra.",
+          "points": [
+            "Mumbai–Nashik via the Mumbai–Agra highway (NH-160 / old NH-3) through Kasara Ghat.",
+            "Samruddhi Expressway connects Nashik (Igatpuri) with Mumbai and Nagpur.",
+            "MSRTC Shivneri and Shivshahi buses run from Mumbai, Thane, Pune and Shirdi."
+          ]
+        },
+        {
+          "icon": "car",
+          "title": "Getting Around",
+          "text": "Autos, city buses (Citylinc), app cabs and special Kumbh shuttle buses.",
+          "points": [
+            "Roads near the ghats close to vehicles on snan days; be ready to walk 3–6 km.",
+            "Use the official shuttle buses from parking hubs to the Mela area.",
+            "Agree auto fares in advance or use metered and app-based rides."
+          ]
+        }
+      ],
+      "routesEyebrow": "Key routes",
+      "routesTitle": "Distances and Travel Times",
+      "routesText": "Approximate figures in normal traffic. On Amrit Snan days expect 5–8 hour delays near Nashik; travel a day early.",
+      "roadLabel": "Road",
+      "railLabel": "Rail",
+      "busLabel": "Bus",
+      "routes": [
+        {
+          "city": "Mumbai",
+          "km": "~170 km",
+          "road": "3.5–5 hrs via NH-160 / Kasara Ghat",
+          "rail": "3–3.5 hrs to Nashik Road",
+          "bus": "MSRTC from Dadar, Borivali, Mumbai Central"
+        },
+        {
+          "city": "Thane",
+          "km": "~150 km",
+          "road": "3–4.5 hrs via Bhiwandi, Kasara",
+          "rail": "3 hrs to Nashik Road",
+          "bus": "MSRTC from Thane (Khopat)"
+        },
+        {
+          "city": "Navi Mumbai",
+          "km": "~165 km",
+          "road": "3.5–5 hrs via Thane–Bhiwandi",
+          "rail": "Change at Thane or Kalyan",
+          "bus": "MSRTC and private operators"
+        },
+        {
+          "city": "Pune",
+          "km": "~210 km",
+          "road": "4.5–6 hrs via Chakan, Sangamner, Sinnar",
+          "rail": "No direct fast train; 5–7 hrs with change",
+          "bus": "Shivneri from Pune Station, Shivajinagar"
+        },
+        {
+          "city": "Shirdi",
+          "km": "~90 km",
+          "road": "2–2.5 hrs via Sinnar",
+          "rail": "Sainagar Shirdi station, then road",
+          "bus": "Frequent MSRTC buses"
+        },
+        {
+          "city": "Trimbakeshwar",
+          "km": "~30 km",
+          "road": "45 min–1.5 hrs from Nashik",
+          "rail": "No station; nearest is Nashik Road",
+          "bus": "MSRTC shuttles from Nashik CBS"
+        },
+        {
+          "city": "Chh. Sambhajinagar",
+          "origin": "Chhatrapati Sambhajinagar",
+          "km": "~190 km",
+          "road": "4–5 hrs via Vaijapur, Yeola",
+          "rail": "Via Manmad junction",
+          "bus": "MSRTC from Central Bus Stand"
+        },
+        {
+          "city": "Ahilyanagar",
+          "km": "~180 km",
+          "road": "3.5–4.5 hrs via Sinnar",
+          "rail": "Limited; road is better",
+          "bus": "MSRTC services"
+        },
+        {
+          "city": "Dhule",
+          "km": "~160 km",
+          "road": "3–4 hrs via NH-52 / Malegaon",
+          "rail": "Via Manmad junction",
+          "bus": "MSRTC services"
+        },
+        {
+          "city": "Surat",
+          "km": "~230 km",
+          "road": "5–6 hrs via Saputara or Vapi",
+          "rail": "Via Jalgaon or Mumbai; road preferred",
+          "bus": "Private sleeper buses"
+        },
+        {
+          "city": "Vadodara",
+          "km": "~420 km",
+          "road": "8–9 hrs",
+          "rail": "Via Surat and Jalgaon",
+          "bus": "Overnight private buses"
+        },
+        {
+          "city": "Ahmedabad",
+          "km": "~490 km",
+          "road": "9–10 hrs",
+          "rail": "Overnight via Surat / Jalgaon",
+          "bus": "Overnight private buses"
+        },
+        {
+          "city": "Indore",
+          "km": "~420 km",
+          "road": "8–9 hrs via NH-52 (Dhule)",
+          "rail": "Via Manmad / Bhusawal",
+          "bus": "Overnight private buses"
+        },
+        {
+          "city": "New Delhi",
+          "km": "~1,250 km",
+          "road": "20+ hrs; train or flight recommended",
+          "rail": "15–17 hrs to Nashik Road",
+          "bus": "—"
+        }
+      ],
+      "tipsEyebrow": "Travel smart",
+      "tipsTitle": "Travel Tips for Snan Days",
+      "tips": [
+        "Leave very early (before 2 AM) or arrive the day before an Amrit Snan.",
+        "Download offline maps; mobile networks get congested near the ghats.",
+        "Park only at official parking hubs and use shuttle buses to the Mela area.",
+        "Keep your train/bus tickets and ID in a waterproof pouch.",
+        "Check traffic advisories from Nashik Police before you set out."
+      ],
+      "calloutTitle": "Routes change during the Mela",
+      "calloutBody": "Special one-way systems, diversions and vehicle bans are announced by the authorities before each snan. Follow official advisories over any map app.",
+      "cta": {
+        "eyebrow": "Arriving by car?",
+        "title": "Find official parking and shuttle points",
+        "text": "See where to park for Nashik and Trimbakeshwar, and how the shuttle buses work on snan days.",
+        "actions": [
+          {
+            "label": "Kumbh Parking Guide",
+            "href": "/kumbh-parking"
+          },
+          {
+            "label": "Find a Stay",
+            "href": "/where-to-stay"
+          }
+        ]
+      }
+    },
+    "dates": {
+      "metaTitle": "Nashik Kumbh Mela 2027 Dates: Amrit Snan Schedule & Calendar",
+      "metaDescription": "Nashik Kumbh Mela 2027 dates: Amrit Snan on 2 August, 31 August and 11–12 September 2027, main Mela from 15 June to 30 September 2027, Nagar Pradakshina and closing dates.",
+      "eyebrow": "About Kumbh · Dates",
+      "title": "Nashik Kumbh Mela 2027 Dates",
+      "intro": "Amrit Snan schedule and calendar for the Simhastha Kumbh at Nashik and Trimbakeshwar, from the flag hoisting to the closing ceremony.",
+      "imageAlt": "The Godavari at Nashik",
+      "parentCrumb": "About Kumbh",
+      "crumb": "Kumbh Mela Dates",
+      "meta": [
+        "Main Mela: 15 Jun – 30 Sep 2027",
+        "3 Amrit Snan dates",
+        "Last reviewed: Nov 2026"
+      ],
+      "toc": [
+        {
+          "id": "countdown",
+          "label": "Countdown"
+        },
+        {
+          "id": "amrit-snan",
+          "label": "Amrit Snan dates"
+        },
+        {
+          "id": "major",
+          "label": "Major Mela dates"
+        },
+        {
+          "id": "calendar",
+          "label": "Simhastha calendar"
+        },
+        {
+          "id": "plan",
+          "label": "Plan around the dates"
+        },
+        {
+          "id": "faq",
+          "label": "Date FAQs"
+        }
+      ],
+      "countdownEyebrow": "Mark your calendar",
+      "countdownTitle": "Countdown to the First Amrit Snan",
+      "snanEyebrow": "Royal baths",
+      "snanTitle": "Amrit Snan (Shahi Snan) Dates 2027",
+      "tableColumns": [
+        "Amrit Snan",
+        "Date",
+        "Tithi",
+        "Place"
+      ],
+      "tableRows": [
+        [
+          "1st Amrit Snan",
+          "Mon, 2 Aug 2027",
+          "Ashadh Somvati Amavasya",
+          "Ramkund, Nashik"
+        ],
+        [
+          "2nd Amrit Snan",
+          "Tue, 31 Aug 2027",
+          "Shravan Amavasya",
+          "Ramkund, Nashik"
+        ],
+        [
+          "3rd Amrit Snan (Vaishnav)",
+          "Sat, 11 Sep 2027",
+          "Bhadrapada Shuddha Ekadashi",
+          "Ramkund (Ramtirth), Nashik"
+        ],
+        [
+          "3rd Amrit Snan (Shaiva)",
+          "Sun, 12 Sep 2027",
+          "Bhadrapada Shuddha Dwadashi (Vaman Dwadashi)",
+          "Kushavarta Tirtha, Trimbakeshwar"
+        ]
+      ],
+      "calloutTitle": "Nashik and Trimbakeshwar are about 30 km apart",
+      "calloutBody": "If you plan to attend both third-snan days, stay in one town and travel very early. Roads close and traffic is diverted on snan days.",
+      "majorEyebrow": "Milestones",
+      "majorTitle": "Major Nashik Kumbh Mela 2027 Dates",
+      "timeline": [
+        {
+          "when": "31 Oct 2026",
+          "title": "Dhwajarohan",
+          "text": "Flag hoisting at 12:02 PM formally begins the Simhastha period."
+        },
+        {
+          "when": "15 Jun 2027",
+          "title": "Main Mela begins",
+          "text": "Akhada camps, tent cities and pilgrim services open in full."
+        },
+        {
+          "when": "29 Jul 2027",
+          "title": "Nagar Pradakshina",
+          "text": "Ceremonial procession around Nashik city (time to be announced)."
+        },
+        {
+          "when": "2 Aug 2027",
+          "title": "1st Amrit Snan",
+          "text": "Ashadh Somvati Amavasya at Ramkund."
+        },
+        {
+          "when": "31 Aug 2027",
+          "title": "2nd Amrit Snan",
+          "text": "Shravan Amavasya at Ramkund."
+        },
+        {
+          "when": "11–12 Sep 2027",
+          "title": "3rd Amrit Snan",
+          "text": "Vaishnav at Ramkund, Shaiva at Trimbakeshwar."
+        },
+        {
+          "when": "30 Sep 2027",
+          "title": "Main Mela ends",
+          "text": "Most camps and temporary facilities wind down."
+        },
+        {
+          "when": "24 Jul 2028",
+          "title": "Dhwajavatarana",
+          "text": "Flag lowering at 3:36 PM closes the Simhastha."
+        }
+      ],
+      "calendarEyebrow": "More bathing days",
+      "calendarTitle": "The Full Simhastha Snan Calendar",
+      "calendarBody": [
+        "Besides the three Amrit Snans, the official calendar lists many parvakal bathing days (such as Ekadashi, Purnima and Amavasya) through the Simhastha year. These days are auspicious and usually less crowded than the royal baths, which makes them a good choice for families, children and senior pilgrims.",
+        "Check the official Simhastha snan calendar published by the Government of Maharashtra for exact muhurat timings."
+      ],
+      "planEyebrow": "Practical",
+      "planTitle": "Plan Your Trip Around the Dates",
+      "planTips": [
+        "Book rooms 3–6 months ahead. Stays near Ramkund and Trimbakeshwar fill first.",
+        "Book trains 90–120 days ahead; set IRCTC alerts for Nashik Road (NK).",
+        "Arrive at least one day before a snan day; roads close from the previous night.",
+        "Expect to walk 3–6 km on snan days because vehicles stop far from the ghats.",
+        "Request a free QR safety band for each family member before you travel."
+      ],
+      "findStayLink": "Find a stay →",
+      "howToReachLink": "How to reach Nashik →",
+      "faqEyebrow": "Quick answers",
+      "faqTitle": "Kumbh Mela Date FAQs",
+      "faqs": [
+        {
+          "question": "When is the first Amrit Snan of Nashik Kumbh 2027?",
+          "answer": "The first Amrit Snan is on Monday, 2 August 2027 (Ashadh Somvati Amavasya) at Ramkund, Nashik."
+        },
+        {
+          "question": "Why are there two dates for the third Amrit Snan?",
+          "answer": "The Vaishnav akhadas bathe at Ramkund, Nashik on 11 September 2027, and the Shaiva akhadas bathe at Kushavarta Tirtha, Trimbakeshwar on 12 September 2027."
+        },
+        {
+          "question": "When does the Nashik Simhastha end?",
+          "answer": "The Simhastha period formally closes with Dhwajavatarana (flag lowering) on 24 July 2028."
+        },
+        {
+          "question": "When is the next Nashik Kumbh after 2027?",
+          "answer": "The Simhastha returns to Nashik every twelve years, so the next one is expected around 2039."
+        }
+      ],
+      "related": [
+        {
+          "title": "What is Amrit Snan?",
+          "text": "Meaning, procession order and safety on snan days.",
+          "href": "/amrit-snan",
+          "image": "/images/ghats/ramkund.jpg"
+        },
+        {
+          "title": "Where to Stay",
+          "text": "Hotels, lodges, dharamshalas and tent cities.",
+          "href": "/where-to-stay",
+          "image": "/images/categories/hotel.jpg"
+        },
+        {
+          "title": "Kumbh Parking",
+          "text": "Where to park and how shuttle buses work.",
+          "href": "/kumbh-parking",
+          "image": "/images/pages/parking.jpg"
+        }
+      ]
+    },
+    "parking": {
+      "metaTitle": "Kumbh Mela Parking 2027: Nashik & Trimbakeshwar Parking and Shuttle Guide",
+      "metaDescription": "Parking guide for Nashik Kumbh Mela 2027: how the parking hubs and shuttle buses work, which entry road to use from Mumbai, Pune, Gujarat and Marathwada, and parking rules on Amrit Snan days.",
+      "eyebrow": "Plan Your Visit · Parking",
+      "title": "Kumbh Parking Guide",
+      "intro": "Where to leave your vehicle, how the shuttle buses work, and the rules that keep traffic moving during the Simhastha Kumbh.",
+      "imageAlt": "Vehicle parking area",
+      "parentCrumb": "Plan Your Visit",
+      "crumb": "Kumbh Parking",
+      "meta": [
+        "Park at the city edge",
+        "Shuttle to the ghats",
+        "No parking on snan routes"
+      ],
+      "toc": [
+        {
+          "id": "how",
+          "label": "How Kumbh parking works"
+        },
+        {
+          "id": "corridors",
+          "label": "Parking by entry road"
+        },
+        {
+          "id": "trimbak",
+          "label": "Trimbakeshwar parking"
+        },
+        {
+          "id": "rules",
+          "label": "Rules and tips"
+        },
+        {
+          "id": "two-wheelers",
+          "label": "Two-wheelers & taxis"
+        }
+      ],
+      "howEyebrow": "The system",
+      "howTitle": "How Kumbh Parking Works",
+      "howBody": [
+        "During the Simhastha, private vehicles are not allowed near Ramkund, Panchavati or the Kushavarta area on major days. Instead, the authorities set up large parking hubs on every highway entering Nashik, and run shuttle buses from these hubs to drop points near the Mela area."
+      ],
+      "facts": [
+        {
+          "icon": "parking",
+          "value": "Outer hubs",
+          "label": "Big parking grounds at each city entry road"
+        },
+        {
+          "icon": "bus",
+          "value": "Shuttles",
+          "label": "Buses from hubs to Mela drop points"
+        },
+        {
+          "icon": "users",
+          "value": "Walk",
+          "label": "Last 1–3 km to the ghats on foot"
+        },
+        {
+          "icon": "alert",
+          "value": "Snan days",
+          "label": "Strictest restrictions, from the night before"
+        }
+      ],
+      "howCalloutTitle": "Official locations are announced closer to the Mela",
+      "howCalloutBody": "Nashik Police and the Mela administration publish the final list of parking grounds, shuttle routes and diversions before each Amrit Snan. Always follow the latest official plan and the signboards on the road.",
+      "corridorsEyebrow": "Which side are you coming from?",
+      "corridorsTitle": "Parking by Entry Road",
+      "tableColumns": [
+        "Coming from",
+        "Highway into Nashik",
+        "Where to look for parking"
+      ],
+      "tableRows": [
+        [
+          "Mumbai, Thane, Igatpuri",
+          "Mumbai–Agra Highway (NH-160) via Kasara Ghat",
+          "Hubs on the Mumbai Naka / Gonde–Vilholi side"
+        ],
+        [
+          "Pune, Sinnar, Shirdi",
+          "Pune–Nashik Highway via Sinnar",
+          "Hubs on the Nashik Road / Shinde side"
+        ],
+        [
+          "Gujarat, Peth, Dindori",
+          "Peth Road and Dindori Road",
+          "Hubs on the Peth / Dindori approach"
+        ],
+        [
+          "Dhule, Malegaon, Indore",
+          "Agra Road via Ozar",
+          "Hubs on the Adgaon / Ozar side"
+        ],
+        [
+          "Chh. Sambhajinagar, Yeola",
+          "Aurangabad Road",
+          "Hubs on the Aurangabad Road approach"
+        ],
+        [
+          "Trimbakeshwar side",
+          "Trimbak Road",
+          "Hubs outside Trimbak town and on Trimbak Road"
+        ]
+      ],
+      "trimbakEyebrow": "Trimbakeshwar",
+      "trimbakTitle": "Parking at Trimbakeshwar",
+      "trimbakBody": [
+        "Trimbak is a small temple town in a valley, so space is very limited. Vehicles are usually stopped several kilometres outside town on peak days, with shuttles and walking routes to the Jyotirlinga temple and Kushavarta Tirtha. For the Shaiva Amrit Snan on 12 September 2027, plan to park early and walk."
+      ],
+      "rulesEyebrow": "Do's and don'ts",
+      "rulesTitle": "Parking Rules and Tips",
+      "rulesTips": [
+        "Park only in designated parking areas. Vehicles on roadsides may be towed.",
+        "Never block emergency routes, ambulance lanes or procession routes.",
+        "Save your parking hub name, gate and row number with a photo on your phone.",
+        "Keep valuables out of sight and lock your vehicle; carry the key with you.",
+        "Note the last shuttle time back to your hub before you set off for the ghats.",
+        "Carry water and snacks; queues at shuttle points can be long on snan days."
+      ],
+      "rulesCalloutTitle": "Snan days are different",
+      "rulesCalloutBody": "From the evening before each Amrit Snan, heavy vehicle bans, one-way systems and road closures apply across Nashik. If possible, reach Nashik a day early and avoid driving on the snan day itself.",
+      "twoWheelersEyebrow": "Other vehicles",
+      "twoWheelersTitle": "Two-Wheelers, Taxis and Buses",
+      "twoWheelersBody": [
+        "Two-wheelers usually get separate parking zones closer to the city, but they are also stopped from entering the ghat area on peak days. Taxis and private buses drop passengers at designated drop points and must then move to their own parking grounds. Tour operators should check the commercial vehicle plan before booking."
+      ],
+      "related": [
+        {
+          "title": "How to Reach Nashik",
+          "text": "Trains, flights, highways and buses.",
+          "href": "/how-to-reach",
+          "image": "/images/pages/highway.jpg"
+        },
+        {
+          "title": "Car Rental",
+          "text": "Hire a car with a local driver.",
+          "href": "/services/car-rental",
+          "image": "/images/categories/car.jpg"
+        },
+        {
+          "title": "Safety & Emergency",
+          "text": "Helplines and crowd safety tips.",
+          "href": "/emergency",
+          "image": "/images/pages/kumbh-crowd.jpg"
+        }
+      ]
+    },
+    "localServices": {
+      "metaTitle": "Local Services in Nashik: Pandits, Tour & Travels, Car Rental, Hospitals",
+      "metaDescription": "Local services for Nashik Kumbh Mela 2027 pilgrims: pandits in Nashik and Trimbakeshwar, astrologers, tour and travels, car and bike rental, restaurants and hospitals.",
+      "eyebrow": "Explore Nashik · Services",
+      "title": "Local Services in Nashik",
+      "intro": "Trusted pandits for your puja, reliable cabs, good food and medical help: everything a pilgrim family needs in one place.",
+      "imageAlt": "Hindu puja ritual",
+      "parentCrumb": "Explore Nashik",
+      "crumb": "Local Services",
+      "meta": [
+        "Pandits & pujas",
+        "Travel & rentals",
+        "Food",
+        "Hospitals"
+      ],
+      "browseEyebrow": "Browse services",
+      "browseTitle": "What Do You Need?",
+      "viewListings": "View listings",
+      "pujasEyebrow": "Pujas at Nashik & Trimbak",
+      "pujasTitle": "Popular Pujas and Rituals",
+      "pujas": [
+        {
+          "title": "Narayan Nagbali:",
+          "text": "a three-day ritual performed mainly at Trimbakeshwar for ancestors and family peace."
+        },
+        {
+          "title": "Kaal Sarp Dosh Puja:",
+          "text": "performed at Trimbakeshwar to ease the effects of Kaal Sarp yoga."
+        },
+        {
+          "title": "Tripindi Shraddha:",
+          "text": "shraddha for the peace of ancestors, done at Trimbakeshwar or the Godavari ghats."
+        },
+        {
+          "title": "Pind Daan and Asthi Visarjan:",
+          "text": "at Ramkund and the Godavari ghats in Panchavati."
+        },
+        {
+          "title": "Rudrabhishek and Mahamrityunjaya Jaap:",
+          "text": "Shiva pujas for health and protection."
+        },
+        {
+          "title": "Godavari Aarti and Deep Daan:",
+          "text": "evening lamp offerings at the ghats."
+        }
+      ],
+      "tipsEyebrow": "Hire with confidence",
+      "tipsTitle": "Tips for Choosing a Service",
+      "tips": [
+        "Fix the dakshina or fare clearly before the service starts.",
+        "For pujas at Trimbakeshwar, book in advance; dates around the Kumbh fill quickly.",
+        "Ask cab drivers for vehicle permits and a written quote for multi-day hire.",
+        "Save the number of a nearby hospital and pharmacy where you stay.",
+        "Report overcharging or misconduct to us and to the local police."
+      ],
+      "cta": {
+        "eyebrow": "Pandit, driver, restaurant or clinic?",
+        "title": "Get listed for Kumbh Mela 2027",
+        "text": "Be found by pilgrims planning their visit to Nashik and Trimbakeshwar.",
+        "actions": [
+          {
+            "label": "List Your Business",
+            "href": "/contact?subject=Business%20Listing"
+          },
+          {
+            "label": "All Services",
+            "href": "/services"
+          }
+        ]
+      }
+    },
+    "privacy": {
+      "metaTitle": "Privacy Policy",
+      "metaDescription": "How {siteName} collects, uses and protects your information.",
+      "title": "Privacy Policy",
+      "updated": "November 2026",
+      "intro": "How we collect, use and protect the information you share with us.",
+      "sections": [
+        {
+          "heading": "Information we collect",
+          "body": [
+            "When you submit a form (contact, enquiry, business listing or QR band request) we collect the details you enter, such as your name, phone number, email, address and family details.",
+            "We also collect basic, anonymous usage data (pages visited, device type) to improve the site."
+          ]
+        },
+        {
+          "heading": "How we use it",
+          "body": [
+            "To respond to your enquiries, process QR band requests, connect you with the service providers you ask about, and improve our content.",
+            "We do not sell your personal information."
+          ]
+        },
+        {
+          "heading": "Sharing",
+          "body": [
+            "We share enquiry details only with the specific business you contact, or with service partners needed to fulfil your request (for example, delivery of a QR band). We may disclose information where required by law."
+          ]
+        },
+        {
+          "heading": "Cookies",
+          "body": [
+            "We use essential cookies and privacy-friendly analytics. You can block cookies in your browser settings; the site will still work."
+          ]
+        },
+        {
+          "heading": "Data retention and your rights",
+          "body": [
+            "We keep form data only as long as needed for the purpose it was collected. You can ask us to access, correct or delete your information at any time."
+          ]
+        },
+        {
+          "heading": "Contact",
+          "body": [
+            "For privacy questions, email {email} or call {phone}."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "metaTitle": "Terms of Use",
+      "metaDescription": "Terms of use for {siteName}.",
+      "title": "Terms of Use",
+      "updated": "November 2026",
+      "intro": "Please read these terms before using the site.",
+      "sections": [
+        {
+          "heading": "Independent information portal",
+          "body": [
+            "{siteName} is an independent, privately run website. It is not an official website of, nor affiliated with, any government authority or the Kumbh Mela administration."
+          ]
+        },
+        {
+          "heading": "Accuracy of information",
+          "body": [
+            "We work hard to keep dates, routes, rules and listings accurate, but details can change at short notice. Always confirm important information with official sources before you travel. We are not liable for losses arising from reliance on the content of this site."
+          ]
+        },
+        {
+          "heading": "Business listings",
+          "body": [
+            "Listings are provided by businesses or compiled from public information. A listing is not an endorsement. Any booking or payment is a contract between you and the business. Please verify the provider before paying."
+          ]
+        },
+        {
+          "heading": "Acceptable use",
+          "body": [
+            "Do not misuse the site, submit false information, attempt to disrupt the service, or copy content in bulk without permission."
+          ]
+        },
+        {
+          "heading": "Content and photos",
+          "body": [
+            "Text on this site is ours unless stated. Some photographs are used under Creative Commons licences; see the Photo Credits page for authors and licences."
+          ]
+        },
+        {
+          "heading": "Changes",
+          "body": [
+            "We may update these terms from time to time. Continued use of the site means you accept the current terms."
+          ]
+        }
+      ]
+    },
+    "quickGuide": {
+      "metaTitle": "Nashik Kumbh Mela 2027 Quick Guide: Plan Your Pilgrimage Step by Step",
+      "metaDescription": "A quick, step-by-step planner for the Nashik Kumbh Mela 2027: key dates, when to book, what to pack, snan-day plan and the essential links for pilgrims.",
+      "eyebrow": "Plan Your Visit",
+      "title": "Kumbh Mela Quick Guide",
+      "intro": "Everything you need on one page: key facts, a step-by-step planning timeline, a packing list and your snan-day plan.",
+      "imageAlt": "Godavari riverfront in Nashik",
+      "crumb": "Quick Guide",
+      "meta": [
+        "5-minute read",
+        "Printable checklist"
+      ],
+      "facts": [
+        {
+          "icon": "calendar",
+          "value": "2 Aug 2027",
+          "label": "1st Amrit Snan, Ramkund"
+        },
+        {
+          "icon": "calendar",
+          "value": "31 Aug 2027",
+          "label": "2nd Amrit Snan, Ramkund"
+        },
+        {
+          "icon": "calendar",
+          "value": "11–12 Sep",
+          "label": "3rd Amrit Snan, Nashik & Trimbak"
+        },
+        {
+          "icon": "train",
+          "value": "Nashik Road",
+          "label": "Main railway station (NK)"
+        },
+        {
+          "icon": "phone",
+          "value": "112",
+          "label": "All emergencies, 24×7"
+        }
+      ],
+      "essentialsEyebrow": "Essentials",
+      "essentialsTitle": "Your Kumbh Toolkit",
+      "essentials": [
+        {
+          "icon": "calendar",
+          "title": "Kumbh Mela Dates",
+          "text": "Amrit Snan and Mela calendar",
+          "href": "/kumbh-mela-dates"
+        },
+        {
+          "icon": "map",
+          "title": "How to Reach",
+          "text": "Train, flight and road routes",
+          "href": "/how-to-reach"
+        },
+        {
+          "icon": "hotel",
+          "title": "Where to Stay",
+          "text": "Hotels, lodges and tent camps",
+          "href": "/where-to-stay"
+        },
+        {
+          "icon": "waves",
+          "title": "Pooja Ghats",
+          "text": "Ramkund and sacred ghats",
+          "href": "/ghats"
+        },
+        {
+          "icon": "parking",
+          "title": "Kumbh Parking",
+          "text": "Parking hubs and shuttles",
+          "href": "/kumbh-parking"
+        },
+        {
+          "icon": "pandit",
+          "title": "Book a Pandit",
+          "text": "Pujas in Nashik and Trimbak",
+          "href": "/services/pandit-in-nashik"
+        },
+        {
+          "icon": "shield",
+          "title": "Safety & Emergency",
+          "text": "Helplines and crowd tips",
+          "href": "/emergency"
+        },
+        {
+          "icon": "check",
+          "title": "Free QR Band",
+          "text": "Family safety wristbands",
+          "href": "/request-qr-band"
+        }
+      ],
+      "timelineEyebrow": "Step by step",
+      "timelineTitle": "Your Planning Timeline",
+      "timeline": [
+        {
+          "when": "6 months before",
+          "title": "Choose dates and book your stay",
+          "text": "Decide on Nashik, Trimbakeshwar or both, and book rooms near your ghat."
+        },
+        {
+          "when": "4 months before",
+          "title": "Book trains and flights",
+          "text": "Railway booking opens 120 days ahead. Book return tickets too."
+        },
+        {
+          "when": "2 months before",
+          "title": "Request QR bands and plan pujas",
+          "text": "Order free QR safety bands and book your pandit for the rituals you want."
+        },
+        {
+          "when": "2 weeks before",
+          "title": "Check official advisories",
+          "text": "Look up the final parking plan, road closures and snan timings."
+        },
+        {
+          "when": "1 day before",
+          "title": "Arrive and walk the route",
+          "text": "Reach Nashik early, locate your ghat, shuttle point and meeting point."
+        },
+        {
+          "when": "Snan day",
+          "title": "Start before dawn",
+          "text": "Leave at 3–4 AM, carry little, stay together and follow the volunteers."
+        }
+      ],
+      "packingEyebrow": "Pack right",
+      "packingTitle": "Packing Checklist",
+      "packingLeft": [
+        "Photo ID + photocopy",
+        "Booking confirmations (offline)",
+        "Small cash + UPI",
+        "Phone, power bank, charger",
+        "Waterproof pouch"
+      ],
+      "packingRight": [
+        "Bathing clothes + towel",
+        "Dry change of clothes",
+        "Raincoat / umbrella",
+        "Medicines + ORS",
+        "Emergency contact card"
+      ],
+      "cta": {
+        "eyebrow": "Ready to plan?",
+        "title": "Find a verified stay near the ghats",
+        "text": "Hotels, lodges, resorts and tent camps for every budget.",
+        "actions": [
+          {
+            "label": "Where to Stay",
+            "href": "/where-to-stay"
+          },
+          {
+            "label": "Request a QR Band",
+            "href": "/request-qr-band"
+          }
+        ]
+      }
+    },
+    "qrBand": {
+      "metaTitle": "Request Free QR Safety Bands for Nashik Kumbh Mela 2027",
+      "metaDescription": "Request free QR wristbands for every family member before you travel to Nashik Kumbh Mela 2027. Helps families stay connected and easily traceable in large crowds.",
+      "eyebrow": "Pilgrim Safety Initiative",
+      "title": "Get Free QR Safety Bands Before You Travel",
+      "intro": "Request free QR wristbands for every member of your family, delivered to your home.",
+      "imageAlt": "QR safety band request for pilgrims",
+      "crumb": "Request a QR Band",
+      "whyTitle": "Why use a QR band?",
+      "reasons": [
+        "Easy identification in large crowds",
+        "Keeps families connected and traceable",
+        "Emergency contact details one scan away",
+        "100% free"
+      ],
+      "formTitle": "Request your bands",
+      "submitLabel": "Request QR Band",
+      "successText": "Your QR band request has been received. We will contact you to confirm the delivery address."
+    },
+    "whatIsKumbh": {
+      "metaTitle": "What is Kumbh Mela? Meaning, Types, Rituals and Nashik Simhastha",
+      "metaDescription": "What is the Kumbh Mela? The meaning of the word Kumbh, the types of Kumbh (Maha, Purna, Ardh and Simhastha), its rituals, and what to expect at the Nashik Kumbh Mela 2027.",
+      "eyebrow": "About Kumbh",
+      "title": "What is Kumbh Mela?",
+      "intro": "The largest peaceful gathering on Earth: a confluence of faith, fire and the sacred rivers of Bharat, held in rotation at four holy cities.",
+      "imageAlt": "Sadhus at the Kumbh Mela",
+      "parentCrumb": "About Kumbh",
+      "crumb": "What is Kumbh Mela?",
+      "meta": [
+        "Once every 12 years in Nashik",
+        "Nashik + Trimbakeshwar",
+        "Amrit Snan: Aug–Sep 2027"
+      ],
+      "toc": [
+        {
+          "id": "meaning",
+          "label": "Meaning of Kumbh"
+        },
+        {
+          "id": "types",
+          "label": "Types of Kumbh"
+        },
+        {
+          "id": "rituals",
+          "label": "Rituals and experiences"
+        },
+        {
+          "id": "who",
+          "label": "Who comes to the Kumbh"
+        },
+        {
+          "id": "nashik-2027",
+          "label": "Nashik Kumbh 2027"
+        }
+      ],
+      "meaningEyebrow": "The word",
+      "meaningTitle": "The Meaning of Kumbh Mela",
+      "meaningBody": [
+        "Kumbh means a pot or pitcher, recalling the pot of Amrit (nectar of immortality) that emerged during the Samudra Manthan. Mela means a fair or gathering. Together, the Kumbh Mela is the “festival of the sacred pitcher”, a gathering at the four places where drops of Amrit are believed to have fallen.",
+        "Pilgrims come to take a holy dip in the river during auspicious planetary alignments. Bathing at these moments is believed to wash away sins and help the soul toward moksha, liberation from the cycle of birth and death."
+      ],
+      "typesEyebrow": "Many forms",
+      "typesTitle": "Types of Kumbh Mela",
+      "types": [
+        {
+          "icon": "star",
+          "value": "Maha Kumbh",
+          "label": "Prayagraj, once every 144 years (after 12 Purna Kumbhs)"
+        },
+        {
+          "icon": "sun",
+          "value": "Purna Kumbh",
+          "label": "Every 12 years at each of the four sites"
+        },
+        {
+          "icon": "calendar",
+          "value": "Ardh Kumbh",
+          "label": "Every 6 years at Prayagraj and Haridwar"
+        },
+        {
+          "icon": "om",
+          "value": "Simhastha",
+          "label": "Nashik and Ujjain, when Jupiter is in Leo (Simha)"
+        }
+      ],
+      "typesOutro": "The Nashik Kumbh is a Simhastha Kumbh. It is held when Jupiter enters Leo, and it is the only Kumbh celebrated at two places together: the Godavari ghats of Nashik and the Kushavarta Tirtha of Trimbakeshwar.",
+      "ritualsEyebrow": "What happens",
+      "ritualsTitle": "Rituals and Experiences",
+      "ritualsImageAlt": "Pilgrims at Ramkund ghat in Nashik",
+      "rituals": [
+        {
+          "title": "Amrit Snan (Shahi Snan):",
+          "text": "the royal bath, led by the akhadas in grand processions on fixed dates."
+        },
+        {
+          "title": "Holy dip:",
+          "text": "householder pilgrims bathe at the ghats after the akhadas, on snan and parvakal days."
+        },
+        {
+          "title": "Puja and daan:",
+          "text": "rituals by pandits, charity, pind daan and offerings to ancestors at the ghats."
+        },
+        {
+          "title": "Satsang and pravachan:",
+          "text": "spiritual discourses by saints in the akhada camps."
+        },
+        {
+          "title": "Goda Aarti:",
+          "text": "evening lamp worship of the Godavari, with diyas floating on the river."
+        },
+        {
+          "title": "Darshan:",
+          "text": "visiting Trimbakeshwar Jyotirlinga, Kalaram Mandir and the temples of Panchavati."
+        }
+      ],
+      "whoEyebrow": "The people",
+      "whoTitle": "Who Comes to the Kumbh?",
+      "whoBody": [
+        "The Kumbh brings together Naga sadhus who renounce all possessions, akhadas (monastic orders) of the Shaiva, Vaishnava and Udasin traditions, kalpavasis who stay for the whole Mela, and crores of ordinary families from every corner of India and the world.",
+        "Nashik also welcomes travellers, photographers and researchers. All visitors are welcome, but please respect the rituals, ask before photographing sadhus, and follow the instructions of officials at the ghats."
+      ],
+      "nashikEyebrow": "This Simhastha",
+      "nashikTitle": "Nashik Kumbh Mela 2027 at a Glance",
+      "nashikFacts": [
+        {
+          "icon": "flag",
+          "value": "31 Oct 2026",
+          "label": "Dhwajarohan (flag hoisting) opens the Simhastha"
+        },
+        {
+          "icon": "calendar",
+          "value": "2 Aug 2027",
+          "label": "First Amrit Snan, Ramkund"
+        },
+        {
+          "icon": "calendar",
+          "value": "31 Aug 2027",
+          "label": "Second Amrit Snan, Ramkund"
+        },
+        {
+          "icon": "calendar",
+          "value": "11–12 Sep",
+          "label": "Third Amrit Snan, Nashik and Trimbakeshwar"
+        }
+      ],
+      "calloutTitle": "Always confirm official dates",
+      "calloutBody": "Dates on this site follow the published Simhastha schedule. Timings can change, so check official government sources before you travel.",
+      "related": [
+        {
+          "title": "History of Kumbh Mela",
+          "text": "From Samudra Manthan to the modern Simhastha.",
+          "href": "/history",
+          "image": "/images/pages/kumbh-crowd.jpg"
+        },
+        {
+          "title": "What is Amrit Snan?",
+          "text": "The royal bath, its order and how to take part safely.",
+          "href": "/amrit-snan",
+          "image": "/images/ghats/ganga-ghat.jpg"
+        },
+        {
+          "title": "Pooja Ghats of Nashik",
+          "text": "Ramkund, Kapila, Tapovan and other sacred ghats.",
+          "href": "/ghats",
+          "image": "/images/ghats/goda-park-ghat.jpg"
+        }
+      ]
+    },
+    "whereToStay": {
+      "metaTitle": "Where to Stay for Nashik Kumbh Mela 2027: Hotels, Lodges, Tents & Areas",
+      "metaDescription": "Where to stay for the Nashik Kumbh Mela 2027: hotels, lodges, resorts and tent camps, the best areas (Panchavati, Nashik Road, Gangapur Road, Trimbakeshwar, Igatpuri) and booking tips.",
+      "eyebrow": "Explore Nashik · Stay",
+      "title": "Where to Stay for Nashik Kumbh Mela 2027",
+      "intro": "From luxury hotels to humble dharamshalas and riverside tent cities: find a stay that fits your budget and is close to the ghats.",
+      "imageAlt": "Hotel room",
+      "parentCrumb": "Explore Nashik",
+      "crumb": "Where to Stay",
+      "meta": [
+        "Hotels",
+        "Lodges & dharamshalas",
+        "Resorts & villas",
+        "Tent camps"
+      ],
+      "browseEyebrow": "Browse by type",
+      "browseTitle": "Choose Your Stay",
+      "viewListings": "View listings",
+      "areaEyebrow": "Area guide",
+      "areaTitle": "Best Areas to Stay in Nashik",
+      "areaText": "Closer to Ramkund means less walking on snan days but higher prices and earlier sell-outs.",
+      "tableColumns": [
+        "Area",
+        "Why stay here",
+        "Best for"
+      ],
+      "tableRows": [
+        [
+          "Panchavati / Ramkund",
+          "Walk to the ghats; Kalaram Mandir, Sita Gufa",
+          "Pilgrims who want to be at the centre"
+        ],
+        [
+          "Nashik Road",
+          "Near the railway station; good connections",
+          "Train travellers, budget stays"
+        ],
+        [
+          "College Rd / Gangapur Rd",
+          "Modern hotels, cafés; 4–7 km to ghats",
+          "Families wanting comfort"
+        ],
+        [
+          "Mumbai Naka / Dwarka",
+          "Highway access, big hotels",
+          "Road trippers and groups"
+        ],
+        [
+          "Trimbakeshwar",
+          "Temple town; Kushavarta, Jyotirlinga",
+          "Shaiva snan, pujas at Trimbak"
+        ],
+        [
+          "Igatpuri / Ghoti",
+          "Hill resorts 45–50 km away",
+          "Quiet stays, day trips"
+        ]
+      ],
+      "tipsEyebrow": "Book smart",
+      "tipsTitle": "Booking Tips for the Kumbh",
+      "tips": [
+        "Book 3–6 months in advance; Amrit Snan weekends sell out first.",
+        "Confirm the exact distance to Ramkund and whether vehicles can reach the property on snan days.",
+        "Ask about minimum-night packages and cancellation rules during the Mela.",
+        "Prefer verified listings and pay advance only through traceable methods (UPI/bank).",
+        "Beware of fake booking pages and anyone asking for full payment by personal transfer.",
+        "Families with elders: choose ground-floor rooms and stays near a hospital."
+      ],
+      "cta": {
+        "eyebrow": "Own a hotel, lodge or homestay?",
+        "title": "List your property for Kumbh 2027",
+        "text": "Reach pilgrims searching for stays near Ramkund and Trimbakeshwar.",
+        "actions": [
+          {
+            "label": "List Your Business",
+            "href": "/contact?subject=Business%20Listing"
+          },
+          {
+            "label": "All Services",
+            "href": "/services"
+          }
+        ]
+      }
+    }
+  }
+}

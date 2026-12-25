@@ -6,30 +6,43 @@ import TiltCard from '@/components/TiltCard';
 import { getGroupsWithCategories } from '@/lib/api';
 import { buildMetadata } from '@/lib/seo';
 import { itemListSchema } from '@/lib/schema';
+import { getServerLocale } from '@/lib/i18n-server';
+import { createTranslator, getDictionary } from '@/lib/dictionary';
 
 export const revalidate = 600;
 
-export const metadata = buildMetadata({
-  title: 'Services for Nashik Kumbh Mela 2027: Hotels, Pandits, Travel & More',
-  description:
-    'All services for Nashik Kumbh Mela 2027 in one place: hotels, lodges, resorts, tents, restaurants, pandits, astrologers, tour and travels, car and bike rental, and hospitals.',
-  path: '/services',
-});
+export async function generateMetadata() {
+  const locale = getServerLocale();
+  const t = createTranslator(getDictionary(locale));
+  return buildMetadata({
+    title: t('pages.services.metaTitle'),
+    description: t('pages.services.metaDescription'),
+    path: '/services',
+    locale,
+  });
+}
 
 export default async function ServicesPage() {
-  const groups = await getGroupsWithCategories();
+  const locale = getServerLocale();
+  const t = createTranslator(getDictionary(locale));
+  const groups = await getGroupsWithCategories(locale);
   const all = groups.flatMap((g) => g.categories);
 
   return (
     <>
-      <JsonLd data={itemListSchema('Nashik Kumbh Mela services', all.map((c) => ({ name: c.name, path: `/services/${c.slug}` })))} />
+      <JsonLd
+        data={itemListSchema(
+          t('pages.services.schemaName'),
+          all.map((c) => ({ name: c.name, path: `/services/${c.slug}` }))
+        )}
+      />
       <PageHero
-        eyebrow="Plan Your Visit"
-        title="All Services for Nashik Kumbh Mela 2027"
-        intro="Choose a group, then pick the service you need. Every category has verified listings you can call or message directly."
+        eyebrow={t('pages.services.eyebrow')}
+        title={t('pages.services.title')}
+        intro={t('pages.services.intro')}
         image="/images/categories/hotel.jpg"
-        imageAlt="Service and accommodation listings for Kumbh Mela visitors"
-        crumbs={[{ name: 'Services', path: '/services' }]}
+        imageAlt={t('pages.services.imageAlt')}
+        crumbs={[{ name: t('pages.services.crumb'), path: '/services' }]}
       />
       <section className="section section--white">
         <div className="container groups">
@@ -37,7 +50,13 @@ export default async function ServicesPage() {
             <section
               key={g.id}
               className="group"
-              style={{ '--g-bg': g.theme.bg, '--g-border': g.theme.border, '--g-ink': g.theme.ink, '--g-solid': g.theme.solid, '--g-tile': g.theme.tile }}
+              style={{
+                '--g-bg': g.theme.bg,
+                '--g-border': g.theme.border,
+                '--g-ink': g.theme.ink,
+                '--g-solid': g.theme.solid,
+                '--g-tile': g.theme.tile,
+              }}
             >
               <header className="group__head">
                 <span className="group__num">{g.num}</span>
@@ -45,7 +64,9 @@ export default async function ServicesPage() {
                   <h2>{g.title}</h2>
                   <p>{g.desc}</p>
                 </div>
-                <span className="group__count">{g.categories.length} services</span>
+                <span className="group__count">
+                  {t('pages.services.count', { count: g.categories.length })}
+                </span>
               </header>
               <div className="group__items">
                 {g.categories.map((c) => (
@@ -55,7 +76,7 @@ export default async function ServicesPage() {
                       <span className="svc__text">
                         <span className="svc__name">{c.name}</span>
                         <span className="svc__note">{c.description}</span>
-                        <span className="svc__more">Browse listings →</span>
+                        <span className="svc__more">{t('home.categories.browse')}</span>
                       </span>
                     </Link>
                   </TiltCard>

@@ -1,0 +1,1244 @@
+[
+  {
+    "id": "hotel-1",
+    "slug": "sample-hotel-1",
+    "category": "hotel",
+    "name": "होटल सेवन हेवन",
+    "area": "नाशिक",
+    "summary": "नमूना होटल लिस्टिंग। इसे अपने CMS से वास्तविक व्यवसाय विवरण के साथ बदलें।",
+    "description": "गोल्डन जुबली हॉस्पिटैलिटी प्रा. लि. में हमें आपको 'होटल सेवन हेवन' (आराम और विलासिता का उत्तम संगम) से परिचित कराते हुए अत्यंत प्रसन्नता हो रही है। हमें स्वयं को नाशिक के सर्वश्रेष्ठ बुटीक होटलों में से एक कहते हुए गर्व है। हमारी मुख्य विशेषता शहर के करीब हमारा स्थान है। हम पांडवलेनी से केवल 1/2 किमी, अंबड इंडस्ट्रियल हब से 1 किमी, पंचवटी से 4 किमी, नाशिक रेलवे स्टेशन से 10 किमी और ओझर हवाई अड्डे से 12 किमी की दूरी पर स्थित हैं। आतिथ्य हमारा ध्येय है और हम अपने अतिथियों को नवीनतम सुविधाएँ एवं तकनीक उपलब्ध कराना सुनिश्चित करते हैं। सेवन हेवन की हमारी छोटी सी दुनिया में हम आप सभी का हार्दिक स्वागत करते हैं।",
+    "address": "मुंबई रोड, ज्ञानेश्वर नगर, पाथर्डी फाटा, नाशिक, महाराष्ट्र 422009, भारत",
+    "phone": "0123456789",
+    "whatsapp": "0123456789",
+    "priceFrom": null,
+    "tags": [
+      "नमूना",
+      "होटल"
+    ],
+    "amenities": [
+      "वाई-फाई",
+      "एसी",
+      "गर्म पानी",
+      "पार्किंग",
+      "रूम सर्विस"
+    ],
+    "amenityKeys": [
+      "WiFi",
+      "AC",
+      "Hot Water",
+      "Parking",
+      "Room Service"
+    ],
+    "image": [
+      "/images/categories/hotel.jpg",
+      "/images/categories/lodge.jpg",
+      "/images/categories/resort.jpg"
+    ],
+    "isSample": true
+  },
+  {
+    "id": "hotel-2",
+    "slug": "sample-hotel-2",
+    "category": "hotel",
+    "name": "होटल लिस्टिंग 2 (नमूना)",
+    "area": "नाशिक",
+    "summary": "नमूना होटल लिस्टिंग। इसे अपने CMS से वास्तविक व्यवसाय विवरण के साथ बदलें।",
+    "description": "यह एक नमूना लिस्टिंग है ताकि आप पेज लेआउट देख सकें। यहाँ होटल का वास्तविक विवरण, सेवाएँ, समय और फ़ोटो जोड़ें।",
+    "address": "[पता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमूना",
+      "होटल"
+    ],
+    "amenities": [
+      "सुविधा 1 जोड़ें",
+      "सुविधा 2 जोड़ें",
+      "सुविधा 3 जोड़ें"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/hotel.jpg",
+    "isSample": true
+  },
+  {
+    "id": "hotel-3",
+    "slug": "sample-hotel-3",
+    "category": "hotel",
+    "name": "होटल लिस्टिंग 3 (नमूना)",
+    "area": "नाशिक",
+    "summary": "नमूना होटल लिस्टिंग। इसे अपने CMS से वास्तविक व्यवसाय विवरण के साथ बदलें।",
+    "description": "यह एक नमूना लिस्टिंग है ताकि आप पेज लेआउट देख सकें। यहाँ होटल का वास्तविक विवरण, सेवाएँ, समय और फ़ोटो जोड़ें।",
+    "address": "[पता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमूना",
+      "होटल"
+    ],
+    "amenities": [
+      "सुविधा 1 जोड़ें",
+      "सुविधा 2 जोड़ें",
+      "सुविधा 3 जोड़ें"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/hotel.jpg",
+    "isSample": true
+  },
+  {
+    "id": "lodge-1",
+    "slug": "sample-lodge-1",
+    "category": "lodge",
+    "name": "होटल साईं यात्री",
+    "area": "नाशिक",
+    "summary": "नमूना लॉज लिस्टिंग। इसे अपने CMS से वास्तविक व्यवसाय विवरण के साथ बदलें।",
+    "description": [
+      "होटल साईं यात्री – त्र्यंबकेश्वर में सर्वश्रेष्ठ लॉजिंग सेवा",
+      "क्या आप नाशिक कुंभ मेला 2027 और त्र्यंबकेश्वर ज्योतिर्लिंग की यात्रा की योजना बना रहे हैं? होटल साईं यात्री त्र्यंबकेश्वर में आरामदायक आवास प्रदान करता है, जो तीर्थयात्रियों, भक्तों, परिवारों और यात्रियों के लिए एक सुविधाजनक ठहराव विकल्प है।",
+      "त्र्यंबकेश्वर क्षेत्र में स्थित, होटल साईं यात्री कुंभ मेला, मंदिर दर्शन, तीर्थयात्रा और दर्शनीय स्थलों की यात्रा के लिए आने वाले आगंतुकों के लिए उपयुक्त है। अपनी नाशिक कुंभ मेला 2027 यात्रा के दौरान त्र्यंबकेश्वर और आसपास के आकर्षणों को घूमते हुए आरामदायक प्रवास का आनंद लें।"
+    ],
+    "descriptionList": [
+      "कुंभ मेला तीर्थयात्रियों एवं भक्तों के लिए आदर्श",
+      "त्र्यंबकेश्वर में आरामदायक लॉजिंग",
+      "त्र्यंबकेश्वर मंदिर दर्शन के लिए सुविधाजनक",
+      "आपकी नाशिक–त्र्यंबकेश्वर यात्रा के लिए बढ़िया ठहराव विकल्प"
+    ],
+    "address": "[पता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमूना",
+      "लॉज"
+    ],
+    "amenities": [
+      "वाई-फाई",
+      "एसी",
+      "गर्म पानी",
+      "पार्किंग",
+      "जनरेटर",
+      "रूम सर्विस"
+    ],
+    "amenityKeys": [
+      "WiFi",
+      "AC",
+      "Hot Water",
+      "Parking",
+      "Generator",
+      "Room Service"
+    ],
+    "image": "/images/categories/lodge.jpg",
+    "isSample": true
+  },
+  {
+    "id": "lodge-2",
+    "slug": "sample-lodge-2",
+    "category": "lodge",
+    "name": "लॉज लिस्टिंग 2 (नमूना)",
+    "area": "नाशिक",
+    "summary": "नमूना लॉज लिस्टिंग। इसे अपने CMS से वास्तविक व्यवसाय विवरण के साथ बदलें।",
+    "description": "यह एक नमूना लिस्टिंग है ताकि आप पेज लेआउट देख सकें। यहाँ लॉज का वास्तविक विवरण, सेवाएँ, समय और फ़ोटो जोड़ें।",
+    "address": "[पता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमूना",
+      "लॉज"
+    ],
+    "amenities": [
+      "सुविधा 1 जोड़ें",
+      "सुविधा 2 जोड़ें",
+      "सुविधा 3 जोड़ें"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/lodge.jpg",
+    "isSample": true
+  },
+  {
+    "id": "lodge-3",
+    "slug": "sample-lodge-3",
+    "category": "lodge",
+    "name": "लॉज लिस्टिंग 3 (नमूना)",
+    "area": "नाशिक",
+    "summary": "नमूना लॉज लिस्टिंग। इसे अपने CMS से वास्तविक व्यवसाय विवरण के साथ बदलें।",
+    "description": "यह एक नमूना लिस्टिंग है ताकि आप पेज लेआउट देख सकें। यहाँ लॉज का वास्तविक विवरण, सेवाएँ, समय और फ़ोटो जोड़ें।",
+    "address": "[पता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमूना",
+      "लॉज"
+    ],
+    "amenities": [
+      "सुविधा 1 जोड़ें",
+      "सुविधा 2 जोड़ें",
+      "सुविधा 3 जोड़ें"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/lodge.jpg",
+    "isSample": true
+  },
+  {
+    "id": "resort-and-villas-1",
+    "slug": "sample-resort-and-villas-1",
+    "category": "resort-and-villas",
+    "name": "रिसॉर्ट एवं विला लिस्टिंग 1 (नमूना)",
+    "area": "नाशिक",
+    "summary": "नमूना रिसॉर्ट एवं विला लिस्टिंग। इसे अपने CMS से वास्तविक व्यवसाय विवरण के साथ बदलें।",
+    "description": "यह एक नमूना लिस्टिंग है ताकि आप पेज लेआउट देख सकें। यहाँ रिसॉर्ट एवं विला का वास्तविक विवरण, सेवाएँ, समय और फ़ोटो जोड़ें।",
+    "address": "[पता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमूना",
+      "रिसॉर्ट एवं विला"
+    ],
+    "amenities": [
+      "सुविधा 1 जोड़ें",
+      "सुविधा 2 जोड़ें",
+      "सुविधा 3 जोड़ें"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/resort.jpg",
+    "isSample": true
+  },
+  {
+    "id": "resort-and-villas-2",
+    "slug": "sample-resort-and-villas-2",
+    "category": "resort-and-villas",
+    "name": "रिसॉर्ट एवं विला लिस्टिंग 2 (नमूना)",
+    "area": "नाशिक",
+    "summary": "नमूना रिसॉर्ट एवं विला लिस्टिंग। इसे अपने CMS से वास्तविक व्यवसाय विवरण के साथ बदलें।",
+    "description": "यह एक नमूना लिस्टिंग है ताकि आप पेज लेआउट देख सकें। यहाँ रिसॉर्ट एवं विला का वास्तविक विवरण, सेवाएँ, समय और फ़ोटो जोड़ें।",
+    "address": "[पता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमूना",
+      "रिसॉर्ट एवं विला"
+    ],
+    "amenities": [
+      "सुविधा 1 जोड़ें",
+      "सुविधा 2 जोड़ें",
+      "सुविधा 3 जोड़ें"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/resort.jpg",
+    "isSample": true
+  },
+  {
+    "id": "resort-and-villas-3",
+    "slug": "sample-resort-and-villas-3",
+    "category": "resort-and-villas",
+    "name": "रिसॉर्ट एवं विला लिस्टिंग 3 (नमूना)",
+    "area": "नाशिक",
+    "summary": "नमूना रिसॉर्ट एवं विला लिस्टिंग। इसे अपने CMS से वास्तविक व्यवसाय विवरण के साथ बदलें।",
+    "description": "यह एक नमूना लिस्टिंग है ताकि आप पेज लेआउट देख सकें। यहाँ रिसॉर्ट एवं विला का वास्तविक विवरण, सेवाएँ, समय और फ़ोटो जोड़ें।",
+    "address": "[पता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमूना",
+      "रिसॉर्ट एवं विला"
+    ],
+    "amenities": [
+      "सुविधा 1 जोड़ें",
+      "सुविधा 2 जोड़ें",
+      "सुविधा 3 जोड़ें"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/resort.jpg",
+    "isSample": true
+  },
+  {
+    "id": "tent-booking-1",
+    "slug": "sample-tent-booking-1",
+    "category": "tent-booking",
+    "name": "टेंट बुकिंग लिस्टिंग 1 (नमूना)",
+    "area": "नाशिक",
+    "summary": "नमूना टेंट बुकिंग लिस्टिंग। इसे अपने CMS से वास्तविक व्यवसाय विवरण के साथ बदलें।",
+    "description": "यह एक नमूना लिस्टिंग है ताकि आप पेज लेआउट देख सकें। यहाँ टेंट बुकिंग का वास्तविक विवरण, सेवाएँ, समय और फ़ोटो जोड़ें।",
+    "address": "[पता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमूना",
+      "टेंट बुकिंग"
+    ],
+    "amenities": [
+      "सुविधा 1 जोड़ें",
+      "सुविधा 2 जोड़ें",
+      "सुविधा 3 जोड़ें"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/tent.jpg",
+    "isSample": true
+  },
+  {
+    "id": "tent-booking-2",
+    "slug": "sample-tent-booking-2",
+    "category": "tent-booking",
+    "name": "टेंट बुकिंग लिस्टिंग 2 (नमूना)",
+    "area": "नाशिक",
+    "summary": "नमूना टेंट बुकिंग लिस्टिंग। इसे अपने CMS से वास्तविक व्यवसाय विवरण के साथ बदलें।",
+    "description": "यह एक नमूना लिस्टिंग है ताकि आप पेज लेआउट देख सकें। यहाँ टेंट बुकिंग का वास्तविक विवरण, सेवाएँ, समय और फ़ोटो जोड़ें।",
+    "address": "[पता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमूना",
+      "टेंट बुकिंग"
+    ],
+    "amenities": [
+      "सुविधा 1 जोड़ें",
+      "सुविधा 2 जोड़ें",
+      "सुविधा 3 जोड़ें"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/tent.jpg",
+    "isSample": true
+  },
+  {
+    "id": "tent-booking-3",
+    "slug": "sample-tent-booking-3",
+    "category": "tent-booking",
+    "name": "टेंट बुकिंग लिस्टिंग 3 (नमूना)",
+    "area": "नाशिक",
+    "summary": "नमूना टेंट बुकिंग लिस्टिंग। इसे अपने CMS से वास्तविक व्यवसाय विवरण के साथ बदलें।",
+    "description": "यह एक नमूना लिस्टिंग है ताकि आप पेज लेआउट देख सकें। यहाँ टेंट बुकिंग का वास्तविक विवरण, सेवाएँ, समय और फ़ोटो जोड़ें।",
+    "address": "[पता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमूना",
+      "टेंट बुकिंग"
+    ],
+    "amenities": [
+      "सुविधा 1 जोड़ें",
+      "सुविधा 2 जोड़ें",
+      "सुविधा 3 जोड़ें"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/tent.jpg",
+    "isSample": true
+  },
+  {
+    "id": "restaurant-1",
+    "slug": "sample-restaurant-1",
+    "category": "restaurant",
+    "name": "रेस्टोरेंट लिस्टिंग 1 (नमूना)",
+    "area": "नाशिक",
+    "summary": "नमूना रेस्टोरेंट लिस्टिंग। इसे अपने CMS से वास्तविक व्यवसाय विवरण के साथ बदलें।",
+    "description": "यह एक नमूना लिस्टिंग है ताकि आप पेज लेआउट देख सकें। यहाँ रेस्टोरेंट का वास्तविक विवरण, सेवाएँ, समय और फ़ोटो जोड़ें।",
+    "address": "[पता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमूना",
+      "रेस्टोरेंट"
+    ],
+    "amenities": [
+      "सुविधा 1 जोड़ें",
+      "सुविधा 2 जोड़ें",
+      "सुविधा 3 जोड़ें"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/restaurant.jpg",
+    "isSample": true
+  },
+  {
+    "id": "restaurant-2",
+    "slug": "sample-restaurant-2",
+    "category": "restaurant",
+    "name": "रेस्टोरेंट लिस्टिंग 2 (नमूना)",
+    "area": "नाशिक",
+    "summary": "नमूना रेस्टोरेंट लिस्टिंग। इसे अपने CMS से वास्तविक व्यवसाय विवरण के साथ बदलें।",
+    "description": "यह एक नमूना लिस्टिंग है ताकि आप पेज लेआउट देख सकें। यहाँ रेस्टोरेंट का वास्तविक विवरण, सेवाएँ, समय और फ़ोटो जोड़ें।",
+    "address": "[पता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमूना",
+      "रेस्टोरेंट"
+    ],
+    "amenities": [
+      "सुविधा 1 जोड़ें",
+      "सुविधा 2 जोड़ें",
+      "सुविधा 3 जोड़ें"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/restaurant.jpg",
+    "isSample": true
+  },
+  {
+    "id": "restaurant-3",
+    "slug": "sample-restaurant-3",
+    "category": "restaurant",
+    "name": "रेस्टोरेंट लिस्टिंग 3 (नमूना)",
+    "area": "नाशिक",
+    "summary": "नमूना रेस्टोरेंट लिस्टिंग। इसे अपने CMS से वास्तविक व्यवसाय विवरण के साथ बदलें।",
+    "description": "यह एक नमूना लिस्टिंग है ताकि आप पेज लेआउट देख सकें। यहाँ रेस्टोरेंट का वास्तविक विवरण, सेवाएँ, समय और फ़ोटो जोड़ें।",
+    "address": "[पता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमूना",
+      "रेस्टोरेंट"
+    ],
+    "amenities": [
+      "सुविधा 1 जोड़ें",
+      "सुविधा 2 जोड़ें",
+      "सुविधा 3 जोड़ें"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/restaurant.jpg",
+    "isSample": true
+  },
+  {
+    "id": "entertainment-in-nashik-1",
+    "slug": "sample-entertainment-in-nashik-1",
+    "category": "entertainment-in-nashik",
+    "name": "नाशिक में मनोरंजन लिस्टिंग 1 (नमूना)",
+    "area": "नाशिक",
+    "summary": "नमूना नाशिक में मनोरंजन लिस्टिंग। इसे अपने CMS से वास्तविक व्यवसाय विवरण के साथ बदलें।",
+    "description": "यह एक नमूना लिस्टिंग है ताकि आप पेज लेआउट देख सकें। यहाँ नाशिक में मनोरंजन का वास्तविक विवरण, सेवाएँ, समय और फ़ोटो जोड़ें।",
+    "address": "[पता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमूना",
+      "नाशिक में मनोरंजन"
+    ],
+    "amenities": [
+      "सुविधा 1 जोड़ें",
+      "सुविधा 2 जोड़ें",
+      "सुविधा 3 जोड़ें"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/entertainment.jpg",
+    "isSample": true
+  },
+  {
+    "id": "entertainment-in-nashik-2",
+    "slug": "sample-entertainment-in-nashik-2",
+    "category": "entertainment-in-nashik",
+    "name": "नाशिक में मनोरंजन लिस्टिंग 2 (नमूना)",
+    "area": "नाशिक",
+    "summary": "नमूना नाशिक में मनोरंजन लिस्टिंग। इसे अपने CMS से वास्तविक व्यवसाय विवरण के साथ बदलें।",
+    "description": "यह एक नमूना लिस्टिंग है ताकि आप पेज लेआउट देख सकें। यहाँ नाशिक में मनोरंजन का वास्तविक विवरण, सेवाएँ, समय और फ़ोटो जोड़ें।",
+    "address": "[पता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमूना",
+      "नाशिक में मनोरंजन"
+    ],
+    "amenities": [
+      "सुविधा 1 जोड़ें",
+      "सुविधा 2 जोड़ें",
+      "सुविधा 3 जोड़ें"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/entertainment.jpg",
+    "isSample": true
+  },
+  {
+    "id": "entertainment-in-nashik-3",
+    "slug": "sample-entertainment-in-nashik-3",
+    "category": "entertainment-in-nashik",
+    "name": "नाशिक में मनोरंजन लिस्टिंग 3 (नमूना)",
+    "area": "नाशिक",
+    "summary": "नमूना नाशिक में मनोरंजन लिस्टिंग। इसे अपने CMS से वास्तविक व्यवसाय विवरण के साथ बदलें।",
+    "description": "यह एक नमूना लिस्टिंग है ताकि आप पेज लेआउट देख सकें। यहाँ नाशिक में मनोरंजन का वास्तविक विवरण, सेवाएँ, समय और फ़ोटो जोड़ें।",
+    "address": "[पता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमूना",
+      "नाशिक में मनोरंजन"
+    ],
+    "amenities": [
+      "सुविधा 1 जोड़ें",
+      "सुविधा 2 जोड़ें",
+      "सुविधा 3 जोड़ें"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/entertainment.jpg",
+    "isSample": true
+  },
+  {
+    "id": "pandit-in-nashik-1",
+    "slug": "sample-pandit-in-nashik-1",
+    "category": "pandit-in-nashik",
+    "name": "नाशिक में पंडित लिस्टिंग 1 (नमूना)",
+    "area": "नाशिक",
+    "summary": "नमूना नाशिक में पंडित लिस्टिंग। इसे अपने CMS से वास्तविक व्यवसाय विवरण के साथ बदलें।",
+    "description": "यह एक नमूना लिस्टिंग है ताकि आप पेज लेआउट देख सकें। यहाँ नाशिक में पंडित का वास्तविक विवरण, सेवाएँ, समय और फ़ोटो जोड़ें।",
+    "address": "[पता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमूना",
+      "नाशिक में पंडित"
+    ],
+    "amenities": [
+      "सुविधा 1 जोड़ें",
+      "सुविधा 2 जोड़ें",
+      "सुविधा 3 जोड़ें"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/pandit.jpg",
+    "isSample": true
+  },
+  {
+    "id": "pandit-in-nashik-2",
+    "slug": "sample-pandit-in-nashik-2",
+    "category": "pandit-in-nashik",
+    "name": "नाशिक में पंडित लिस्टिंग 2 (नमूना)",
+    "area": "नाशिक",
+    "summary": "नमूना नाशिक में पंडित लिस्टिंग। इसे अपने CMS से वास्तविक व्यवसाय विवरण के साथ बदलें।",
+    "description": "यह एक नमूना लिस्टिंग है ताकि आप पेज लेआउट देख सकें। यहाँ नाशिक में पंडित का वास्तविक विवरण, सेवाएँ, समय और फ़ोटो जोड़ें।",
+    "address": "[पता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमूना",
+      "नाशिक में पंडित"
+    ],
+    "amenities": [
+      "सुविधा 1 जोड़ें",
+      "सुविधा 2 जोड़ें",
+      "सुविधा 3 जोड़ें"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/pandit.jpg",
+    "isSample": true
+  },
+  {
+    "id": "pandit-in-nashik-3",
+    "slug": "sample-pandit-in-nashik-3",
+    "category": "pandit-in-nashik",
+    "name": "नाशिक में पंडित लिस्टिंग 3 (नमूना)",
+    "area": "नाशिक",
+    "summary": "नमूना नाशिक में पंडित लिस्टिंग। इसे अपने CMS से वास्तविक व्यवसाय विवरण के साथ बदलें।",
+    "description": "यह एक नमूना लिस्टिंग है ताकि आप पेज लेआउट देख सकें। यहाँ नाशिक में पंडित का वास्तविक विवरण, सेवाएँ, समय और फ़ोटो जोड़ें।",
+    "address": "[पता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमूना",
+      "नाशिक में पंडित"
+    ],
+    "amenities": [
+      "सुविधा 1 जोड़ें",
+      "सुविधा 2 जोड़ें",
+      "सुविधा 3 जोड़ें"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/pandit.jpg",
+    "isSample": true
+  },
+  {
+    "id": "pandit-in-trimbakeshwar-1",
+    "slug": "sample-pandit-in-trimbakeshwar-1",
+    "category": "pandit-in-trimbakeshwar",
+    "name": "त्र्यंबकेश्वर में पंडित लिस्टिंग 1 (नमूना)",
+    "area": "त्र्यंबकेश्वर",
+    "summary": "नमूना त्र्यंबकेश्वर में पंडित लिस्टिंग। इसे अपने CMS से वास्तविक व्यवसाय विवरण के साथ बदलें।",
+    "description": "यह एक नमूना लिस्टिंग है ताकि आप पेज लेआउट देख सकें। यहाँ त्र्यंबकेश्वर में पंडित का वास्तविक विवरण, सेवाएँ, समय और फ़ोटो जोड़ें।",
+    "address": "[पता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमूना",
+      "त्र्यंबकेश्वर में पंडित"
+    ],
+    "amenities": [
+      "सुविधा 1 जोड़ें",
+      "सुविधा 2 जोड़ें",
+      "सुविधा 3 जोड़ें"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/trimbak-pandit.jpg",
+    "isSample": true
+  },
+  {
+    "id": "pandit-in-trimbakeshwar-2",
+    "slug": "sample-pandit-in-trimbakeshwar-2",
+    "category": "pandit-in-trimbakeshwar",
+    "name": "त्र्यंबकेश्वर में पंडित लिस्टिंग 2 (नमूना)",
+    "area": "त्र्यंबकेश्वर",
+    "summary": "नमूना त्र्यंबकेश्वर में पंडित लिस्टिंग। इसे अपने CMS से वास्तविक व्यवसाय विवरण के साथ बदलें।",
+    "description": "यह एक नमूना लिस्टिंग है ताकि आप पेज लेआउट देख सकें। यहाँ त्र्यंबकेश्वर में पंडित का वास्तविक विवरण, सेवाएँ, समय और फ़ोटो जोड़ें।",
+    "address": "[पता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमूना",
+      "त्र्यंबकेश्वर में पंडित"
+    ],
+    "amenities": [
+      "सुविधा 1 जोड़ें",
+      "सुविधा 2 जोड़ें",
+      "सुविधा 3 जोड़ें"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/trimbak-pandit.jpg",
+    "isSample": true
+  },
+  {
+    "id": "pandit-in-trimbakeshwar-3",
+    "slug": "sample-pandit-in-trimbakeshwar-3",
+    "category": "pandit-in-trimbakeshwar",
+    "name": "त्र्यंबकेश्वर में पंडित लिस्टिंग 3 (नमूना)",
+    "area": "त्र्यंबकेश्वर",
+    "summary": "नमूना त्र्यंबकेश्वर में पंडित लिस्टिंग। इसे अपने CMS से वास्तविक व्यवसाय विवरण के साथ बदलें।",
+    "description": "यह एक नमूना लिस्टिंग है ताकि आप पेज लेआउट देख सकें। यहाँ त्र्यंबकेश्वर में पंडित का वास्तविक विवरण, सेवाएँ, समय और फ़ोटो जोड़ें।",
+    "address": "[पता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमूना",
+      "त्र्यंबकेश्वर में पंडित"
+    ],
+    "amenities": [
+      "सुविधा 1 जोड़ें",
+      "सुविधा 2 जोड़ें",
+      "सुविधा 3 जोड़ें"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/trimbak-pandit.jpg",
+    "isSample": true
+  },
+  {
+    "id": "astrologer-1",
+    "slug": "sample-astrologer-1",
+    "category": "astrologer",
+    "name": "ज्योतिषी लिस्टिंग 1 (नमूना)",
+    "area": "नाशिक",
+    "summary": "नमूना ज्योतिषी लिस्टिंग। इसे अपने CMS से वास्तविक व्यवसाय विवरण के साथ बदलें।",
+    "description": "यह एक नमूना लिस्टिंग है ताकि आप पेज लेआउट देख सकें। यहाँ ज्योतिषी का वास्तविक विवरण, सेवाएँ, समय और फ़ोटो जोड़ें।",
+    "address": "[पता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमूना",
+      "ज्योतिषी"
+    ],
+    "amenities": [
+      "सुविधा 1 जोड़ें",
+      "सुविधा 2 जोड़ें",
+      "सुविधा 3 जोड़ें"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/astrologer.jpg",
+    "isSample": true
+  },
+  {
+    "id": "astrologer-2",
+    "slug": "sample-astrologer-2",
+    "category": "astrologer",
+    "name": "ज्योतिषी लिस्टिंग 2 (नमूना)",
+    "area": "नाशिक",
+    "summary": "नमूना ज्योतिषी लिस्टिंग। इसे अपने CMS से वास्तविक व्यवसाय विवरण के साथ बदलें।",
+    "description": "यह एक नमूना लिस्टिंग है ताकि आप पेज लेआउट देख सकें। यहाँ ज्योतिषी का वास्तविक विवरण, सेवाएँ, समय और फ़ोटो जोड़ें।",
+    "address": "[पता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमूना",
+      "ज्योतिषी"
+    ],
+    "amenities": [
+      "सुविधा 1 जोड़ें",
+      "सुविधा 2 जोड़ें",
+      "सुविधा 3 जोड़ें"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/astrologer.jpg",
+    "isSample": true
+  },
+  {
+    "id": "astrologer-3",
+    "slug": "sample-astrologer-3",
+    "category": "astrologer",
+    "name": "ज्योतिषी लिस्टिंग 3 (नमूना)",
+    "area": "नाशिक",
+    "summary": "नमूना ज्योतिषी लिस्टिंग। इसे अपने CMS से वास्तविक व्यवसाय विवरण के साथ बदलें।",
+    "description": "यह एक नमूना लिस्टिंग है ताकि आप पेज लेआउट देख सकें। यहाँ ज्योतिषी का वास्तविक विवरण, सेवाएँ, समय और फ़ोटो जोड़ें।",
+    "address": "[पता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमूना",
+      "ज्योतिषी"
+    ],
+    "amenities": [
+      "सुविधा 1 जोड़ें",
+      "सुविधा 2 जोड़ें",
+      "सुविधा 3 जोड़ें"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/astrologer.jpg",
+    "isSample": true
+  },
+  {
+    "id": "nashik-famous-places-1",
+    "slug": "sample-nashik-famous-places-1",
+    "category": "nashik-famous-places",
+    "name": "नाशिक के प्रसिद्ध स्थान लिस्टिंग 1 (नमूना)",
+    "area": "नाशिक",
+    "summary": "नमूना नाशिक के प्रसिद्ध स्थान लिस्टिंग। इसे अपने CMS से वास्तविक व्यवसाय विवरण के साथ बदलें।",
+    "description": "यह एक नमूना लिस्टिंग है ताकि आप पेज लेआउट देख सकें। यहाँ नाशिक के प्रसिद्ध स्थानों का वास्तविक विवरण, सेवाएँ, समय और फ़ोटो जोड़ें।",
+    "address": "[पता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमूना",
+      "नाशिक के प्रसिद्ध स्थान"
+    ],
+    "amenities": [
+      "सुविधा 1 जोड़ें",
+      "सुविधा 2 जोड़ें",
+      "सुविधा 3 जोड़ें"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/places.jpg",
+    "isSample": true
+  },
+  {
+    "id": "nashik-famous-places-2",
+    "slug": "sample-nashik-famous-places-2",
+    "category": "nashik-famous-places",
+    "name": "नाशिक के प्रसिद्ध स्थान लिस्टिंग 2 (नमूना)",
+    "area": "नाशिक",
+    "summary": "नमूना नाशिक के प्रसिद्ध स्थान लिस्टिंग। इसे अपने CMS से वास्तविक व्यवसाय विवरण के साथ बदलें।",
+    "description": "यह एक नमूना लिस्टिंग है ताकि आप पेज लेआउट देख सकें। यहाँ नाशिक के प्रसिद्ध स्थानों का वास्तविक विवरण, सेवाएँ, समय और फ़ोटो जोड़ें।",
+    "address": "[पता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमूना",
+      "नाशिक के प्रसिद्ध स्थान"
+    ],
+    "amenities": [
+      "सुविधा 1 जोड़ें",
+      "सुविधा 2 जोड़ें",
+      "सुविधा 3 जोड़ें"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/places.jpg",
+    "isSample": true
+  },
+  {
+    "id": "nashik-famous-places-3",
+    "slug": "sample-nashik-famous-places-3",
+    "category": "nashik-famous-places",
+    "name": "नाशिक के प्रसिद्ध स्थान लिस्टिंग 3 (नमूना)",
+    "area": "नाशिक",
+    "summary": "नमूना नाशिक के प्रसिद्ध स्थान लिस्टिंग। इसे अपने CMS से वास्तविक व्यवसाय विवरण के साथ बदलें।",
+    "description": "यह एक नमूना लिस्टिंग है ताकि आप पेज लेआउट देख सकें। यहाँ नाशिक के प्रसिद्ध स्थानों का वास्तविक विवरण, सेवाएँ, समय और फ़ोटो जोड़ें।",
+    "address": "[पता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमूना",
+      "नाशिक के प्रसिद्ध स्थान"
+    ],
+    "amenities": [
+      "सुविधा 1 जोड़ें",
+      "सुविधा 2 जोड़ें",
+      "सुविधा 3 जोड़ें"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/places.jpg",
+    "isSample": true
+  },
+  {
+    "id": "tour-and-travels-1",
+    "slug": "sample-tour-and-travels-1",
+    "category": "tour-and-travels",
+    "name": "टूर एवं ट्रैवल्स लिस्टिंग 1 (नमूना)",
+    "area": "नाशिक",
+    "summary": "नमूना टूर एवं ट्रैवल्स लिस्टिंग। इसे अपने CMS से वास्तविक व्यवसाय विवरण के साथ बदलें।",
+    "description": "यह एक नमूना लिस्टिंग है ताकि आप पेज लेआउट देख सकें। यहाँ टूर एवं ट्रैवल्स का वास्तविक विवरण, सेवाएँ, समय और फ़ोटो जोड़ें।",
+    "address": "[पता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमूना",
+      "टूर एवं ट्रैवल्स"
+    ],
+    "amenities": [
+      "सुविधा 1 जोड़ें",
+      "सुविधा 2 जोड़ें",
+      "सुविधा 3 जोड़ें"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/tour.jpg",
+    "isSample": true
+  },
+  {
+    "id": "tour-and-travels-2",
+    "slug": "sample-tour-and-travels-2",
+    "category": "tour-and-travels",
+    "name": "टूर एवं ट्रैवल्स लिस्टिंग 2 (नमूना)",
+    "area": "नाशिक",
+    "summary": "नमूना टूर एवं ट्रैवल्स लिस्टिंग। इसे अपने CMS से वास्तविक व्यवसाय विवरण के साथ बदलें।",
+    "description": "यह एक नमूना लिस्टिंग है ताकि आप पेज लेआउट देख सकें। यहाँ टूर एवं ट्रैवल्स का वास्तविक विवरण, सेवाएँ, समय और फ़ोटो जोड़ें।",
+    "address": "[पता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमूना",
+      "टूर एवं ट्रैवल्स"
+    ],
+    "amenities": [
+      "सुविधा 1 जोड़ें",
+      "सुविधा 2 जोड़ें",
+      "सुविधा 3 जोड़ें"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/tour.jpg",
+    "isSample": true
+  },
+  {
+    "id": "tour-and-travels-3",
+    "slug": "sample-tour-and-travels-3",
+    "category": "tour-and-travels",
+    "name": "टूर एवं ट्रैवल्स लिस्टिंग 3 (नमूना)",
+    "area": "नाशिक",
+    "summary": "नमूना टूर एवं ट्रैवल्स लिस्टिंग। इसे अपने CMS से वास्तविक व्यवसाय विवरण के साथ बदलें।",
+    "description": "यह एक नमूना लिस्टिंग है ताकि आप पेज लेआउट देख सकें। यहाँ टूर एवं ट्रैवल्स का वास्तविक विवरण, सेवाएँ, समय और फ़ोटो जोड़ें।",
+    "address": "[पता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमूना",
+      "टूर एवं ट्रैवल्स"
+    ],
+    "amenities": [
+      "सुविधा 1 जोड़ें",
+      "सुविधा 2 जोड़ें",
+      "सुविधा 3 जोड़ें"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/tour.jpg",
+    "isSample": true
+  },
+  {
+    "id": "car-rental-1",
+    "slug": "sample-car-rental-1",
+    "category": "car-rental",
+    "name": "कार रेंटल लिस्टिंग 1 (नमूना)",
+    "area": "नाशिक",
+    "summary": "नमूना कार रेंटल लिस्टिंग। इसे अपने CMS से वास्तविक व्यवसाय विवरण के साथ बदलें।",
+    "description": "यह एक नमूना लिस्टिंग है ताकि आप पेज लेआउट देख सकें। यहाँ कार रेंटल का वास्तविक विवरण, सेवाएँ, समय और फ़ोटो जोड़ें।",
+    "address": "[पता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमूना",
+      "कार रेंटल"
+    ],
+    "amenities": [
+      "सुविधा 1 जोड़ें",
+      "सुविधा 2 जोड़ें",
+      "सुविधा 3 जोड़ें"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/car.jpg",
+    "isSample": true
+  },
+  {
+    "id": "car-rental-2",
+    "slug": "sample-car-rental-2",
+    "category": "car-rental",
+    "name": "कार रेंटल लिस्टिंग 2 (नमूना)",
+    "area": "नाशिक",
+    "summary": "नमूना कार रेंटल लिस्टिंग। इसे अपने CMS से वास्तविक व्यवसाय विवरण के साथ बदलें।",
+    "description": "यह एक नमूना लिस्टिंग है ताकि आप पेज लेआउट देख सकें। यहाँ कार रेंटल का वास्तविक विवरण, सेवाएँ, समय और फ़ोटो जोड़ें।",
+    "address": "[पता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमूना",
+      "कार रेंटल"
+    ],
+    "amenities": [
+      "सुविधा 1 जोड़ें",
+      "सुविधा 2 जोड़ें",
+      "सुविधा 3 जोड़ें"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/car.jpg",
+    "isSample": true
+  },
+  {
+    "id": "car-rental-3",
+    "slug": "sample-car-rental-3",
+    "category": "car-rental",
+    "name": "कार रेंटल लिस्टिंग 3 (नमूना)",
+    "area": "नाशिक",
+    "summary": "नमूना कार रेंटल लिस्टिंग। इसे अपने CMS से वास्तविक व्यवसाय विवरण के साथ बदलें।",
+    "description": "यह एक नमूना लिस्टिंग है ताकि आप पेज लेआउट देख सकें। यहाँ कार रेंटल का वास्तविक विवरण, सेवाएँ, समय और फ़ोटो जोड़ें।",
+    "address": "[पता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमूना",
+      "कार रेंटल"
+    ],
+    "amenities": [
+      "सुविधा 1 जोड़ें",
+      "सुविधा 2 जोड़ें",
+      "सुविधा 3 जोड़ें"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/car.jpg",
+    "isSample": true
+  },
+  {
+    "id": "bike-rental-1",
+    "slug": "sample-bike-rental-1",
+    "category": "bike-rental",
+    "name": "बाइक रेंटल लिस्टिंग 1 (नमूना)",
+    "area": "नाशिक",
+    "summary": "नमूना बाइक रेंटल लिस्टिंग। इसे अपने CMS से वास्तविक व्यवसाय विवरण के साथ बदलें।",
+    "description": "यह एक नमूना लिस्टिंग है ताकि आप पेज लेआउट देख सकें। यहाँ बाइक रेंटल का वास्तविक विवरण, सेवाएँ, समय और फ़ोटो जोड़ें।",
+    "address": "[पता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमूना",
+      "बाइक रेंटल"
+    ],
+    "amenities": [
+      "सुविधा 1 जोड़ें",
+      "सुविधा 2 जोड़ें",
+      "सुविधा 3 जोड़ें"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/bike.jpg",
+    "isSample": true
+  },
+  {
+    "id": "bike-rental-2",
+    "slug": "sample-bike-rental-2",
+    "category": "bike-rental",
+    "name": "बाइक रेंटल लिस्टिंग 2 (नमूना)",
+    "area": "नाशिक",
+    "summary": "नमूना बाइक रेंटल लिस्टिंग। इसे अपने CMS से वास्तविक व्यवसाय विवरण के साथ बदलें।",
+    "description": "यह एक नमूना लिस्टिंग है ताकि आप पेज लेआउट देख सकें। यहाँ बाइक रेंटल का वास्तविक विवरण, सेवाएँ, समय और फ़ोटो जोड़ें।",
+    "address": "[पता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमूना",
+      "बाइक रेंटल"
+    ],
+    "amenities": [
+      "सुविधा 1 जोड़ें",
+      "सुविधा 2 जोड़ें",
+      "सुविधा 3 जोड़ें"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/bike.jpg",
+    "isSample": true
+  },
+  {
+    "id": "bike-rental-3",
+    "slug": "sample-bike-rental-3",
+    "category": "bike-rental",
+    "name": "बाइक रेंटल लिस्टिंग 3 (नमूना)",
+    "area": "नाशिक",
+    "summary": "नमूना बाइक रेंटल लिस्टिंग। इसे अपने CMS से वास्तविक व्यवसाय विवरण के साथ बदलें।",
+    "description": "यह एक नमूना लिस्टिंग है ताकि आप पेज लेआउट देख सकें। यहाँ बाइक रेंटल का वास्तविक विवरण, सेवाएँ, समय और फ़ोटो जोड़ें।",
+    "address": "[पता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमूना",
+      "बाइक रेंटल"
+    ],
+    "amenities": [
+      "सुविधा 1 जोड़ें",
+      "सुविधा 2 जोड़ें",
+      "सुविधा 3 जोड़ें"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/bike.jpg",
+    "isSample": true
+  },
+  {
+    "id": "hospital-1",
+    "slug": "sample-hospital-1",
+    "category": "hospital",
+    "name": "अस्पताल लिस्टिंग 1 (नमूना)",
+    "area": "नाशिक",
+    "summary": "नमूना अस्पताल लिस्टिंग। इसे अपने CMS से वास्तविक व्यवसाय विवरण के साथ बदलें।",
+    "description": "यह एक नमूना लिस्टिंग है ताकि आप पेज लेआउट देख सकें। यहाँ अस्पताल का वास्तविक विवरण, सेवाएँ, समय और फ़ोटो जोड़ें।",
+    "address": "[पता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमूना",
+      "अस्पताल"
+    ],
+    "amenities": [
+      "सुविधा 1 जोड़ें",
+      "सुविधा 2 जोड़ें",
+      "सुविधा 3 जोड़ें"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/hospital.jpg",
+    "isSample": true
+  },
+  {
+    "id": "hospital-2",
+    "slug": "sample-hospital-2",
+    "category": "hospital",
+    "name": "अस्पताल लिस्टिंग 2 (नमूना)",
+    "area": "नाशिक",
+    "summary": "नमूना अस्पताल लिस्टिंग। इसे अपने CMS से वास्तविक व्यवसाय विवरण के साथ बदलें।",
+    "description": "यह एक नमूना लिस्टिंग है ताकि आप पेज लेआउट देख सकें। यहाँ अस्पताल का वास्तविक विवरण, सेवाएँ, समय और फ़ोटो जोड़ें।",
+    "address": "[पता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमूना",
+      "अस्पताल"
+    ],
+    "amenities": [
+      "सुविधा 1 जोड़ें",
+      "सुविधा 2 जोड़ें",
+      "सुविधा 3 जोड़ें"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/hospital.jpg",
+    "isSample": true
+  },
+  {
+    "id": "hospital-3",
+    "slug": "sample-hospital-3",
+    "category": "hospital",
+    "name": "अस्पताल लिस्टिंग 3 (नमूना)",
+    "area": "नाशिक",
+    "summary": "नमूना अस्पताल लिस्टिंग। इसे अपने CMS से वास्तविक व्यवसाय विवरण के साथ बदलें।",
+    "description": "यह एक नमूना लिस्टिंग है ताकि आप पेज लेआउट देख सकें। यहाँ अस्पताल का वास्तविक विवरण, सेवाएँ, समय और फ़ोटो जोड़ें।",
+    "address": "[पता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमूना",
+      "अस्पताल"
+    ],
+    "amenities": [
+      "सुविधा 1 जोड़ें",
+      "सुविधा 2 जोड़ें",
+      "सुविधा 3 जोड़ें"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/hospital.jpg",
+    "isSample": true
+  }
+]

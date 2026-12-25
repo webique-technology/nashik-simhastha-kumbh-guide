@@ -1,10 +1,15 @@
+"use client";
+
 import Link from "next/link";
 import SmartImage from "./SmartImage";
 import TiltCard from "./TiltCard";
 import { ArrowRight } from "lucide-react";
 import Icon from "./Icon";
+import { useLanguage } from "./LanguageContext";
+import { formatPrice } from "@/lib/format";
 
 export function AttractionCard({ item }) {
+  const { t } = useLanguage();
   return (
     <TiltCard className="tilt">
       <article className="card">
@@ -15,13 +20,15 @@ export function AttractionCard({ item }) {
         >
           <SmartImage
             src={item.image}
-            alt={`${item.name}, Nashik`}
+            alt={t("cards.attractionAlt", { name: item.name })}
             fallback="/images/placeholders/temple.svg"
           />
         </Link>
         <div className="card__body">
           {item.distanceKm != null && (
-            <span className="pill">{item.distanceKm} km from Nashik</span>
+            <span className="pill">
+              {t("cards.kmFromNashik", { km: item.distanceKm })}
+            </span>
           )}
           <h3 className="card__title">
             <Link href={`/attractions/${item.slug}`}>{item.name}</Link>
@@ -29,7 +36,7 @@ export function AttractionCard({ item }) {
           <p>{item.summary}</p>
           <div className="card__actions">
             <Link href={`/attractions/${item.slug}`} className="link-strong">
-              Read more
+              {t("cards.readMore")}
             </Link>
             <a
               className="btn btn--small btn--primary"
@@ -37,7 +44,7 @@ export function AttractionCard({ item }) {
               target="_blank"
               rel="noopener noreferrer"
             >
-              Get Directions
+              {t("cards.getDirections")}
             </a>
           </div>
         </div>
@@ -47,6 +54,7 @@ export function AttractionCard({ item }) {
 }
 
 export function GhatCard({ item }) {
+  const { t } = useLanguage();
   return (
     <TiltCard className="tilt">
       <article className="card card--row">
@@ -57,24 +65,28 @@ export function GhatCard({ item }) {
         >
           <SmartImage
             src={item.image}
-            alt={`${item.name} on the Godavari, Nashik`}
+            alt={t("cards.ghatAlt", { name: item.name })}
             ratio="1 / 1"
             sizes="160px"
           />
-          <span className="pill card-badge-absolute">Sacred Ghat</span>
+          <span className="pill card-badge-absolute">
+            {t("cards.sacredGhat")}
+          </span>
         </Link>
-        <div className="card__body">
-          <h3 className="card__title">
-            <Link href={`/ghats/${item.slug}`}>{item.name}</Link>
-          </h3>
-          <p className="line-clamp-3">{item.summary}</p>
+        <div className="card__body justify-between">
+          <div>
+            <h3 className="card__title">
+              <Link href={`/ghats/${item.slug}`}>{item.name}</Link>
+            </h3>
+            <p className="line-clamp-3">{item.summary}</p>
+          </div>
           <a
             className="btn btn--small btn--primary"
             href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(item.mapsQuery || item.name)}`}
             target="_blank"
             rel="noopener noreferrer"
           >
-            Get Directions
+            {t("cards.getDirections")}
           </a>
         </div>
       </article>
@@ -83,6 +95,7 @@ export function GhatCard({ item }) {
 }
 
 export function ListingCard({ item, categoryName }) {
+  const { locale, t } = useLanguage();
   return (
     <TiltCard className="tilt">
       <article className="card">
@@ -92,15 +105,17 @@ export function ListingCard({ item, categoryName }) {
           aria-label={item.name}
         >
           <SmartImage
-            src={item.image}
-            alt={`${item.name} in ${item.area}`}
+            src={Array.isArray(item.image) ? item.image[0] : item.image}
+            alt={t("cards.listingAlt", { name: item.name, area: item.area })}
             fallback="/images/placeholders/service.svg"
           />
         </Link>
         <div className="card__body">
           <div className="pill-row">
             <span className="pill">{item.area}</span>
-            {item.isSample && <span className="pill pill--muted">Sample</span>}
+            {item.isSample && (
+              <span className="pill pill--muted">{t("cards.sample")}</span>
+            )}
           </div>
           <h3 className="card__title">
             <Link href={`/services/${item.category}/${item.slug}`}>
@@ -110,7 +125,11 @@ export function ListingCard({ item, categoryName }) {
           <p>{item.summary}</p>
           <div className="card__actions">
             {item.priceFrom ? (
-              <strong>From ₹{item.priceFrom}</strong>
+              <strong>
+                {t("cards.fromPrice", {
+                  price: formatPrice(item.priceFrom, locale),
+                })}
+              </strong>
             ) : (
               <span className="muted">{categoryName}</span>
             )}
@@ -118,7 +137,7 @@ export function ListingCard({ item, categoryName }) {
               href={`/services/${item.category}/${item.slug}`}
               className="btn btn--small btn--outline"
             >
-              View details <Icon name="arrow" size={16} />
+              {t("cards.viewDetails")} <Icon name="arrow" size={16} />
             </Link>
           </div>
         </div>
@@ -127,18 +146,14 @@ export function ListingCard({ item, categoryName }) {
   );
 }
 
-export function StayCard({ item, ctaText = "VIEW STAY", distance, href }) {
+export function StayCard({ item, ctaText, distance, href }) {
+  const { t } = useLanguage();
   if (!item) return null;
 
-  // Handle both string and array image formats safely
   const primaryImage = Array.isArray(item.image) ? item.image[0] : item.image;
-
-  // Build subtitle (e.g., "Ramkund · 0.6 km" or just "Nashik")
   const locationText = [item.area, distance || item.distance]
     .filter(Boolean)
     .join(" · ");
-
-  // Default route to your dynamic listing page unless overridden
   const cardHref = href || `/services/${item.category}/${item.slug}`;
 
   return (
@@ -159,7 +174,7 @@ export function StayCard({ item, ctaText = "VIEW STAY", distance, href }) {
         {locationText && <p className="sc-meta">{locationText}</p>}
 
         <span className="sc-cta">
-          {ctaText}
+          {ctaText || t("cards.viewStay")}
           <ArrowRight size={15} strokeWidth={2.2} className="sc-arrow" />
         </span>
       </div>

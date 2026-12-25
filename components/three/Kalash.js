@@ -1,8 +1,8 @@
-'use client';
+"use client";
 
-import { useMemo, useRef } from 'react';
-import { useFrame } from '@react-three/fiber';
-import * as THREE from 'three';
+import { useMemo, useRef } from "react";
+import { useFrame } from "@react-three/fiber";
+import * as THREE from "three";
 
 /**
  * A gold kalash (sacred pot) built from primitives, no model file needed.
@@ -27,10 +27,13 @@ export default function Kalash({ spin = 0.35, scale = 1, ...props }) {
         [0.54, 1.9],
         [0.62, 2.0],
       ].map(([x, y]) => new THREE.Vector2(x, y)),
-    []
+    [],
   );
 
-  const leaves = useMemo(() => Array.from({ length: 9 }, (_, i) => (i / 9) * Math.PI * 2), []);
+  const leaves = useMemo(
+    () => Array.from({ length: 9 }, (_, i) => (i / 9) * Math.PI * 2),
+    [],
+  );
 
   useFrame((_, delta) => {
     if (group.current) group.current.rotation.y += delta * spin;
@@ -67,9 +70,16 @@ export default function Kalash({ spin = 0.35, scale = 1, ...props }) {
       {/* mango leaves */}
       {leaves.map((angle, i) => (
         <group key={i} rotation={[0, angle, 0]} position={[0, 2.0, 0]}>
-          <mesh position={[0.42, 0.28, 0]} rotation={[0, 0, -0.75]} scale={[0.16, 0.62, 0.035]}>
+          <mesh
+            position={[0.42, 0.28, 0]}
+            rotation={[0, 0, -0.75]}
+            scale={[0.16, 0.62, 0.035]}
+          >
             <sphereGeometry args={[1, 18, 18]} />
-            <meshStandardMaterial color={i % 2 ? '#2F7D4F' : '#3E9462'} roughness={0.6} />
+            <meshStandardMaterial
+              color={i % 2 ? "#2F7D4F" : "#3E9462"}
+              roughness={0.6}
+            />
           </mesh>
         </group>
       ))}

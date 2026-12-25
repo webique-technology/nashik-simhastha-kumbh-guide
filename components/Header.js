@@ -1,10 +1,12 @@
 "use client";
 
-import { useEffect, useState, useRef, useCallback } from "react";
+import { useEffect, useState, useRef, useCallback, Fragment } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import Icon from "./Icon";
-import { NAV, SITE, SOCIALS } from "@/lib/site";
+import LanguageSwitcher from "./LanguageSwitcher";
+import { useLanguage } from "./LanguageContext";
+import { getNav, getSite, SOCIALS } from "@/lib/site";
 
 export function BrandMark({ size = 48 }) {
   return (
@@ -49,6 +51,10 @@ export function BrandMark({ size = 48 }) {
 
 export default function Header() {
   const pathname = usePathname();
+  const { locale, t } = useLanguage();
+  const nav = getNav(locale);
+  const site = getSite(locale);
+
   const [open, setOpen] = useState(false);
   const [sub, setSub] = useState(null);
   const [scrolled, setScrolled] = useState(false);
@@ -128,11 +134,11 @@ export default function Header() {
             <span className="topbar__om" aria-hidden="true">
               ॐ
             </span>
-            <a href={`tel:${SITE.phone.replace(/\s/g, "")}`}>
-              <Icon name="phone" size={14} /> {SITE.phone}
+            <a href={`tel:${site.phone.replace(/\s/g, "")}`}>
+              <Icon name="phone" size={14} /> {site.phone}
             </a>
-            <a href={`mailto:${SITE.email}`} className="topbar__mail">
-              <Icon name="mail" size={14} /> {SITE.email}
+            <a href={`mailto:${site.email}`} className="topbar__mail">
+              <Icon name="mail" size={14} /> {site.email}
             </a>
           </div>
           <div className="topbar__right">
@@ -153,7 +159,7 @@ export default function Header() {
               href="/contact?subject=Business%20Listing"
               className="topbar__cta"
             >
-              + List Business
+              {t("header.listBusiness")}
             </Link>
           </div>
         </div>
@@ -163,17 +169,23 @@ export default function Header() {
         className={`site-header ${scrolled ? "is-scrolled" : ""} ${open ? "is-menu-open" : ""}`}
       >
         <div className="container site-header__inner">
-          <Link href="/" className="brand" aria-label={`${SITE.name} home`}>
+          <Link
+            href="/"
+            className="brand"
+            aria-label={t("header.homeAria", { siteName: site.name })}
+          >
             <BrandMark />
             <span className="brand__text">
-              <span className="brand__name">Nashik Kumbh Mela</span>
-              <span className="brand__year">Guide {SITE.year}</span>
+              <span className="brand__name">{t("header.brandName")}</span>
+              <span className="brand__year">
+                {t("header.brandYear", { year: site.year })}
+              </span>
             </span>
           </Link>
 
           <button
             className="menu-btn"
-            aria-label={open ? "Close menu" : "Open menu"}
+            aria-label={open ? t("header.closeMenu") : t("header.openMenu")}
             aria-expanded={open}
             aria-controls="main-nav"
             onClick={handleToggleMenu}
@@ -185,47 +197,53 @@ export default function Header() {
             id="main-nav"
             className={`main-nav ${open ? "is-open" : ""}`}
             style={mobileDrawerStyle}
-            aria-label="Main"
+            aria-label={t("header.mainNavAria")}
           >
-            {NAV.map((item) => (
-              <div
-                className={`main-nav__item ${sub === item.label ? "is-sub-open" : ""}`}
-                key={item.label}
-              >
-                {item.children ? (
-                  <button
-                    type="button"
-                    className={`main-nav__link ${isActive(item) ? "is-active" : ""}`}
-                    aria-expanded={sub === item.label}
-                    onClick={() =>
-                      setSub((s) => (s === item.label ? null : item.label))
-                    }
-                  >
-                    {item.label}
-                    <Icon name="chevron" size={14} />
-                  </button>
-                ) : (
-                  <Link
-                    href={item.href}
-                    className={`main-nav__link ${isActive(item) ? "is-active" : ""}`}
-                  >
-                    {item.label}
-                  </Link>
-                )}
-                {item.children && (
-                  <div className="main-nav__dropdown">
-                    {item.children.map((c) => (
-                      <Link
-                        key={c.href}
-                        href={c.href}
-                        className={pathname === c.href ? "is-current" : ""}
-                      >
-                        {c.label}
-                      </Link>
-                    ))}
+            {nav.map((item) => (
+              <Fragment key={item.key}>
+                {item.key === "contact" && (
+                  <div className="main-nav__item main-nav__item--lang">
+                    <LanguageSwitcher onSelect={() => setOpen(false)} />
                   </div>
                 )}
-              </div>
+                <div
+                  className={`main-nav__item ${sub === item.key ? "is-sub-open" : ""}`}
+                >
+                  {item.children ? (
+                    <button
+                      type="button"
+                      className={`main-nav__link ${isActive(item) ? "is-active" : ""}`}
+                      aria-expanded={sub === item.key}
+                      onClick={() =>
+                        setSub((s) => (s === item.key ? null : item.key))
+                      }
+                    >
+                      {item.label}
+                      <Icon name="chevron" size={14} />
+                    </button>
+                  ) : (
+                    <Link
+                      href={item.href}
+                      className={`main-nav__link ${isActive(item) ? "is-active" : ""}`}
+                    >
+                      {item.label}
+                    </Link>
+                  )}
+                  {item.children && (
+                    <div className="main-nav__dropdown">
+                      {item.children.map((c) => (
+                        <Link
+                          key={c.href}
+                          href={c.href}
+                          className={pathname === c.href ? "is-current" : ""}
+                        >
+                          {c.label}
+                        </Link>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              </Fragment>
             ))}
           </nav>
         </div>

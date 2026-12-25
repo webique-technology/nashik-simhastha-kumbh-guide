@@ -1,4 +1,7 @@
 import { NextResponse } from 'next/server';
+import { createTranslator, getDictionary } from '@/lib/dictionary';
+import { getServerLocale } from '@/lib/i18n-server';
+import { isValidLocale } from '@/lib/i18n';
 
 const ALLOWED = ['name', 'phone', 'email', 'message', 'address', 'members', 'date', 'city', 'subject', 'type', 'listing'];
 
@@ -8,17 +11,21 @@ const ALLOWED = ['name', 'phone', 'email', 'message', 'address', 'members', 'dat
  * Without it the lead is logged on the server so nothing breaks in development.
  */
 export async function POST(request) {
+  let t = createTranslator(getDictionary(getServerLocale()));
   try {
     const body = await request.json();
+    if (isValidLocale(body?.locale)) {
+      t = createTranslator(getDictionary(body.locale));
+    }
 
     // honeypot: bots fill the hidden field, people never see it
     if (body.company) return NextResponse.json({ ok: true });
 
     const name = String(body.name || '').trim();
     const phone = String(body.phone || '').trim();
-    if (name.length < 2) return NextResponse.json({ ok: false, error: 'Please enter your name.' }, { status: 400 });
+    if (name.length < 2) return NextResponse.json({ ok: false, error: t('api.lead.nameRequired') }, { status: 400 });
     if (!/^[0-9+\-\s()]{8,16}$/.test(phone))
-      return NextResponse.json({ ok: false, error: 'Please enter a valid phone number.' }, { status: 400 });
+      return NextResponse.json({ ok: false, error: t('api.lead.phoneInvalid') }, { status: 400 });
 
     const lead = { receivedAt: new Date().toISOString() };
     for (const key of ALLOWED) {
@@ -38,7 +45,7 @@ export async function POST(request) {
     }
 
     return NextResponse.json({ ok: true });
-  } catch (err) {
-    return NextResponse.json({ ok: false, error: 'Could not send your request. Please try again.' }, { status: 500 });
+  } catch {
+    return NextResponse.json({ ok: false, error: t('api.lead.failed') }, { status: 500 });
   }
 }

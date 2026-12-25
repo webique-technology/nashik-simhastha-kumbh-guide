@@ -2,96 +2,83 @@ import PageHero from '@/components/PageHero';
 import LeadForm from '@/components/LeadForm';
 import Icon from '@/components/Icon';
 import { buildMetadata } from '@/lib/seo';
-import { SITE } from '@/lib/site';
+import { getSite } from '@/lib/site';
+import { getServerLocale } from '@/lib/i18n-server';
+import { createTranslator, getDictionary } from '@/lib/dictionary';
 
-export const metadata = buildMetadata({
-  title: 'Contact Us and List Your Business',
-  description:
-    'Contact Nashik Kumbh Mela Guide for trip help, or list your hotel, restaurant, pandit or travel service in our Kumbh Mela 2027 directory.',
-  path: '/contact',
-});
+export async function generateMetadata() {
+  const locale = getServerLocale();
+  const t = createTranslator(getDictionary(locale));
+  return buildMetadata({
+    title: t('pages.contact.metaTitle'),
+    description: t('pages.contact.metaDescription'),
+    path: '/contact',
+    locale,
+  });
+}
 
 export default function ContactPage() {
+  const locale = getServerLocale();
+  const dict = getDictionary(locale);
+  const p = dict.pages.contact;
+  const f = dict.forms;
+  const site = getSite(locale);
+
   return (
     <>
       <PageHero
-        eyebrow="Contact"
-        title="Contact Us and List Your Business"
-        intro="Planning a trip, or want your service listed? Send us a message."
+        eyebrow={p.eyebrow}
+        title={p.title}
+        intro={p.intro}
         image="/images/ghats/goda-park-ghat.jpg"
-        imageAlt="Service and contact information for Nashik Kumbh Mela visitors"
-        crumbs={[{ name: 'Contact', path: '/contact' }]}
+        imageAlt={p.imageAlt}
+        crumbs={[{ name: p.crumb, path: '/contact' }]}
       />
 
       <section className="section section--cream contact-section">
         <div className="container contact-grid">
-          {/* Left Column: Direct Channels */}
           <div className="contact-channels">
-            <span className="contact-badge">Direct Channels</span>
-            <h2 className="contact-heading">Reach us directly</h2>
-            <p className="contact-subtitle">
-              Our local team in Nashik assists pilgrims with accommodation
-              inquiries, travel guidance, and business listings.
-            </p>
+            <span className="contact-badge">{p.directBadge}</span>
+            <h2 className="contact-heading">{p.directHeading}</h2>
+            <p className="contact-subtitle">{p.directSubtitle}</p>
 
             <ul className="contact-card-list">
               <li>
-                <a
-                  href={`tel:${SITE.phone.replace(/\s/g, '')}`}
-                  className="contact-channel-card"
-                >
+                <a href={`tel:${site.phone.replace(/\s/g, '')}`} className="contact-channel-card">
                   <span className="contact-channel-icon" aria-hidden="true">
                     <Icon name="phone" size={20} />
                   </span>
                   <span className="contact-channel-body">
-                    <span className="contact-channel-label">Phone</span>
-                    <span className="contact-channel-value contact-channel-value--mono">
-                      {SITE.phone}
-                    </span>
+                    <span className="contact-channel-label">{p.phoneLabel}</span>
+                    <span className="contact-channel-value contact-channel-value--mono">{site.phone}</span>
                   </span>
-                  <span className="contact-channel-arrow" aria-hidden="true">
-                    →
-                  </span>
+                  <span className="contact-channel-arrow" aria-hidden="true">→</span>
                 </a>
               </li>
 
               <li>
-                <a
-                  href={`mailto:${SITE.email}`}
-                  className="contact-channel-card"
-                >
+                <a href={`mailto:${site.email}`} className="contact-channel-card">
                   <span className="contact-channel-icon" aria-hidden="true">
                     <Icon name="mail" size={20} />
                   </span>
                   <span className="contact-channel-body">
-                    <span className="contact-channel-label">Email</span>
-                    <span className="contact-channel-value">{SITE.email}</span>
+                    <span className="contact-channel-label">{p.emailLabel}</span>
+                    <span className="contact-channel-value">{site.email}</span>
                   </span>
-                  <span className="contact-channel-arrow" aria-hidden="true">
-                    →
-                  </span>
+                  <span className="contact-channel-arrow" aria-hidden="true">→</span>
                 </a>
               </li>
 
               <li>
-                <a
-                  href={`https://wa.me/${SITE.whatsapp}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="contact-channel-card"
-                >
+                <a href={`https://wa.me/${site.whatsapp}`} target="_blank" rel="noopener noreferrer" className="contact-channel-card">
                   <span className="contact-channel-icon" aria-hidden="true">
                     <Icon name="message" size={20} />
                   </span>
                   <span className="contact-channel-body">
-                    <span className="contact-channel-label">WhatsApp</span>
-                    <span className="contact-channel-value">
-                      Chat on WhatsApp
-                    </span>
+                    <span className="contact-channel-label">{p.whatsappLabel}</span>
+                    <span className="contact-channel-value">{p.whatsappValue}</span>
                   </span>
-                  <span className="contact-channel-arrow" aria-hidden="true">
-                    →
-                  </span>
+                  <span className="contact-channel-arrow" aria-hidden="true">→</span>
                 </a>
               </li>
             </ul>
@@ -101,73 +88,32 @@ export default function ContactPage() {
                 <span className="contact-desk-icon" aria-hidden="true">
                   <Icon name="map-pin" size={18} />
                 </span>
-                <h3 className="contact-desk-title">Nashik Pilgrim Desk</h3>
+                <h3 className="contact-desk-title">{p.deskTitle}</h3>
               </div>
-              <p className="contact-desk-text">
-                Panchavati &amp; Ramkund Zone, Nashik, Maharashtra 422003 · Open
-                daily 7:00 AM – 10:00 PM IST
-              </p>
-              <a
-                className="contact-desk-btn"
-                href={`https://wa.me/${SITE.whatsapp}`}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
+              <p className="contact-desk-text">{p.deskText}</p>
+              <a className="contact-desk-btn" href={`https://wa.me/${site.whatsapp}`} target="_blank" rel="noopener noreferrer">
                 <Icon name="headset" size={16} />
-                Message us
+                {p.deskBtn}
               </a>
             </div>
           </div>
 
-          {/* Right Column: Inquiry Form */}
           <aside className="contact-form-card">
-            <span className="contact-badge">Inquiry Form</span>
-            <h2 className="contact-heading">Send a message</h2>
-            <p className="contact-subtitle contact-subtitle--form">
-              Fill out the form below and our team will respond within 24 hours.
-            </p>
+            <span className="contact-badge">{p.formBadge}</span>
+            <h2 className="contact-heading">{p.formHeading}</h2>
+            <p className="contact-subtitle contact-subtitle--form">{p.formSubtitle}</p>
 
             <div className="contact-form-wrapper">
               <LeadForm
                 type="contact"
                 subject="Contact / list business"
-                submitLabel="Send Message"
+                submitLabel={p.submitLabel}
                 fields={[
-                  {
-                    name: 'name',
-                    label: 'Your name',
-                    placeholder: 'e.g. Aarav Deshmukh',
-                    required: true,
-                  },
-                  {
-                    name: 'email',
-                    label: 'Email address',
-                    type: 'email',
-                    placeholder: 'you@example.com',
-                    required: true,
-                  },
-                  {
-                    name: 'phone',
-                    label: 'Phone number',
-                    type: 'tel',
-                    placeholder: '+91 98765 43210',
-                    required: true,
-                  },
-                  {
-                    name: 'subject',
-                    label: 'Subject',
-                    placeholder:
-                      'e.g. Tent accommodation near Tapovan or QR Band inquiry',
-                    required: true,
-                  },
-                  {
-                    name: 'message',
-                    label: 'Message',
-                    type: 'textarea',
-                    placeholder:
-                      'Share your travel dates, group size, or how we can help...',
-                    required: true,
-                  },
+                  { name: 'name', label: f.yourName, placeholder: f.namePlaceholder, required: true },
+                  { name: 'email', label: f.emailAddress, type: 'email', placeholder: f.emailPlaceholder, required: true },
+                  { name: 'phone', label: f.phone, type: 'tel', placeholder: f.phonePlaceholder, required: true },
+                  { name: 'subject', label: f.subject, placeholder: f.subjectPlaceholder, required: true },
+                  { name: 'message', label: f.message, type: 'textarea', placeholder: f.messagePlaceholder, required: true },
                 ]}
               />
             </div>

@@ -1,21 +1,25 @@
-import Link from 'next/link';
-import Icon from './Icon';
-import Reveal from './Reveal';
-import SmartImage from './SmartImage';
-import TiltCard from './TiltCard';
+import Link from "next/link";
+import Icon from "./Icon";
+import Reveal from "./Reveal";
+import SmartImage from "./SmartImage";
+import TiltCard from "./TiltCard";
+import { getServerLocale } from "@/lib/i18n-server";
+import { createTranslator, getDictionary } from "@/lib/dictionary";
 
 /** Two-column article: sticky table of contents on the left, content on the right. */
 export function ArticleLayout({ toc = [], children, aside }) {
+  const locale = getServerLocale();
+  const t = createTranslator(getDictionary(locale));
   return (
     <section className="section section--cream section--tight">
       <div className="container article-layout">
-        <aside className="toc" aria-label="On this page">
+        <aside className="toc" aria-label={t("content.onThisPage")}>
           <div className="toc__card">
-            <p className="toc__title">On this page</p>
+            <p className="toc__title">{t("content.onThisPage")}</p>
             <ol>
-              {toc.map((t) => (
-                <li key={t.id}>
-                  <a href={`#${t.id}`}>{t.label}</a>
+              {toc.map((item) => (
+                <li key={item.id}>
+                  <a href={`#${item.id}`}>{item.label}</a>
                 </li>
               ))}
             </ol>
@@ -28,9 +32,20 @@ export function ArticleLayout({ toc = [], children, aside }) {
   );
 }
 
-export function Block({ id, eyebrow, title, children, image, imageAlt, flip = false }) {
+export function Block({
+  id,
+  eyebrow,
+  title,
+  children,
+  image,
+  imageAlt,
+  flip = false,
+}) {
   return (
-    <Reveal as="section" className={`block ${image ? 'block--media' : ''} ${flip ? 'block--flip' : ''}`}>
+    <Reveal
+      as="section"
+      className={`block ${image ? "block--media" : ""} ${flip ? "block--flip" : ""}`}
+    >
       <div id={id} className="anchor" />
       <div className="block__copy">
         {eyebrow && <p className="eyebrow">{eyebrow}</p>}
@@ -39,7 +54,12 @@ export function Block({ id, eyebrow, title, children, image, imageAlt, flip = fa
       </div>
       {image && (
         <div className="block__media">
-          <SmartImage src={image} alt={imageAlt || title} ratio="4 / 3" sizes="(max-width: 900px) 100vw, 420px" />
+          <SmartImage
+            src={image}
+            alt={imageAlt || title}
+            ratio="4 / 3"
+            sizes="(max-width: 900px) 100vw, 420px"
+          />
         </div>
       )}
     </Reveal>
@@ -52,7 +72,7 @@ export function FactGrid({ items }) {
       {items.map((f) => (
         <div className="fact" key={f.label}>
           <span className="fact__icon">
-            <Icon name={f.icon || 'info'} size={22} />
+            <Icon name={f.icon || "info"} size={22} />
           </span>
           <span className="fact__value">{f.value}</span>
           <span className="fact__label">{f.label}</span>
@@ -65,12 +85,12 @@ export function FactGrid({ items }) {
 export function Timeline({ items }) {
   return (
     <ol className="timeline">
-      {items.map((t) => (
-        <li key={t.title} className="timeline__item">
-          <span className="timeline__when">{t.when}</span>
+      {items.map((tItem) => (
+        <li key={tItem.title} className="timeline__item">
+          <span className="timeline__when">{tItem.when}</span>
           <div className="timeline__body">
-            <h3>{t.title}</h3>
-            <p>{t.text}</p>
+            <h3>{tItem.title}</h3>
+            <p>{tItem.text}</p>
           </div>
         </li>
       ))}
@@ -108,7 +128,7 @@ export function DataTable({ columns, rows, caption }) {
   );
 }
 
-export function Callout({ tone = 'saffron', icon = 'info', title, children }) {
+export function Callout({ tone = "saffron", icon = "info", title, children }) {
   return (
     <div className={`callout callout--${tone}`}>
       <span className="callout__icon">
@@ -122,19 +142,19 @@ export function Callout({ tone = 'saffron', icon = 'info', title, children }) {
   );
 }
 
-export function TipList({ items, icon = 'check' }) {
+export function TipList({ items, icon = "check" }) {
   return (
     <ul className="tips">
-      {items.map((t) => (
-        <li key={typeof t === 'string' ? t : t.title}>
+      {items.map((item) => (
+        <li key={typeof item === "string" ? item : item.title}>
           <span className="tips__icon">
             <Icon name={icon} size={16} sw={2.2} />
           </span>
-          {typeof t === 'string' ? (
-            <span>{t}</span>
+          {typeof item === "string" ? (
+            <span>{item}</span>
           ) : (
             <span>
-              <strong>{t.title}</strong> {t.text}
+              <strong>{item.title}</strong> {item.text}
             </span>
           )}
         </li>
@@ -144,6 +164,8 @@ export function TipList({ items, icon = 'check' }) {
 }
 
 export function LinkCards({ items, cols = 3 }) {
+  const locale = getServerLocale();
+  const t = createTranslator(getDictionary(locale));
   return (
     <div className={`grid grid--${cols}`}>
       {items.map((it, i) => (
@@ -151,7 +173,13 @@ export function LinkCards({ items, cols = 3 }) {
           <TiltCard className="tilt" max={6}>
             <Link href={it.href} className="link-card">
               {it.image && (
-                <SmartImage src={it.image} alt={it.title} ratio="16 / 10" sizes="(max-width: 768px) 100vw, 380px" className="link-card__media" />
+                <SmartImage
+                  src={it.image}
+                  alt={it.title}
+                  ratio="16 / 10"
+                  sizes="(max-width: 768px) 100vw, 380px"
+                  className="link-card__media"
+                />
               )}
               <span className="link-card__body">
                 {it.icon && (
@@ -159,10 +187,14 @@ export function LinkCards({ items, cols = 3 }) {
                     <Icon name={it.icon} size={22} />
                   </span>
                 )}
-                {it.kicker && <span className="link-card__kicker">{it.kicker}</span>}
+                {it.kicker && (
+                  <span className="link-card__kicker">{it.kicker}</span>
+                )}
                 <span className="link-card__title">{it.title}</span>
                 {it.text && <span className="link-card__text">{it.text}</span>}
-                <span className="link-card__more">{it.cta || 'Read more'} →</span>
+                <span className="link-card__more">
+                  {it.cta || t("content.readMore")} →
+                </span>
               </span>
             </Link>
           </TiltCard>
@@ -172,20 +204,36 @@ export function LinkCards({ items, cols = 3 }) {
   );
 }
 
-export function CtaBand({ eyebrow, title, text, actions = [], image = '/images/home/hero-ghat.jpg' }) {
+export function CtaBand({
+  eyebrow,
+  title,
+  text,
+  actions = [],
+  image = "/images/home/hero-ghat.jpg",
+}) {
   return (
     <section className="section section--white section--tight">
       <div className="container">
         <Reveal>
           <div className="cta-band">
-            <SmartImage src={image} alt="" ratio="auto" className="cta-band__bg" sizes="100vw" />
+            <SmartImage
+              src={image}
+              alt=""
+              ratio="auto"
+              className="cta-band__bg"
+              sizes="100vw"
+            />
             <div className="cta-band__content">
               {eyebrow && <p className="eyebrow eyebrow--light">{eyebrow}</p>}
               <h2 className="cta-band__title">{title}</h2>
               {text && <p>{text}</p>}
               <div className="btn-row">
                 {actions.map((a, i) => (
-                  <Link key={a.href} href={a.href} className={`btn ${i === 0 ? 'btn--gold' : 'btn--ghost'}`}>
+                  <Link
+                    key={a.href}
+                    href={a.href}
+                    className={`btn ${i === 0 ? "btn--gold" : "btn--ghost"}`}
+                  >
                     {a.label}
                   </Link>
                 ))}
@@ -198,10 +246,18 @@ export function CtaBand({ eyebrow, title, text, actions = [], image = '/images/h
   );
 }
 
-export function SectionShell({ id, tone = 'white', eyebrow, title, text, children, narrow = false }) {
+export function SectionShell({
+  id,
+  tone = "white",
+  eyebrow,
+  title,
+  text,
+  children,
+  narrow = false,
+}) {
   return (
     <section id={id} className={`section section--${tone}`}>
-      <div className={`container ${narrow ? 'container--narrow' : ''}`}>
+      <div className={`container ${narrow ? "container--narrow" : ""}`}>
         {(eyebrow || title) && (
           <Reveal className="section-heading section-heading--center">
             {eyebrow && <p className="eyebrow">{eyebrow}</p>}
@@ -215,9 +271,15 @@ export function SectionShell({ id, tone = 'white', eyebrow, title, text, childre
   );
 }
 
-export function RelatedPages({ title = 'Continue planning', items }) {
+export function RelatedPages({ title, items }) {
+  const locale = getServerLocale();
+  const t = createTranslator(getDictionary(locale));
   return (
-    <SectionShell tone="peach" eyebrow="Keep exploring" title={title}>
+    <SectionShell
+      tone="peach"
+      eyebrow={t("content.keepExploring")}
+      title={title || t("content.continuePlanning")}
+    >
       <LinkCards items={items} />
     </SectionShell>
   );

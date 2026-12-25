@@ -1,12 +1,14 @@
-'use client';
+"use client";
 
-import { useRouter } from 'next/navigation';
-import { useState } from 'react';
-import Icon from './Icon';
+import { useRouter } from "next/navigation";
+import { useState } from "react";
+import Icon from "./Icon";
+import { useLanguage } from "./LanguageContext";
 
 export default function SearchBar() {
   const router = useRouter();
-  const [q, setQ] = useState('');
+  const { t } = useLanguage();
+  const [q, setQ] = useState("");
 
   const submit = (e) => {
     e.preventDefault();
@@ -17,7 +19,7 @@ export default function SearchBar() {
   return (
     <form className="searchbar" role="search" onSubmit={submit}>
       <label htmlFor="hero-search" className="sr-only">
-        Search hotels, ghats, routes, FAQs
+        {t("searchBar.label")}
       </label>
       <Icon name="search" size={20} className="searchbar__icon" />
       <input
@@ -25,11 +27,11 @@ export default function SearchBar() {
         type="search"
         value={q}
         onChange={(e) => setQ(e.target.value)}
-        placeholder="Search hotels, ghats, routes, FAQs…"
+        placeholder={t("searchBar.placeholder")}
         autoComplete="off"
       />
       <button type="submit" className="btn btn--primary">
-        Search
+        {t("searchBar.button")}
       </button>
     </form>
   );

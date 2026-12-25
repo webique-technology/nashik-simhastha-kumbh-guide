@@ -5,28 +5,41 @@ import { AttractionCard } from '@/components/Cards';
 import { getAttractions } from '@/lib/api';
 import { buildMetadata } from '@/lib/seo';
 import { itemListSchema } from '@/lib/schema';
+import { getServerLocale } from '@/lib/i18n-server';
+import { createTranslator, getDictionary } from '@/lib/dictionary';
 
 export const revalidate = 600;
 
-export const metadata = buildMetadata({
-  title: 'Nashik Attractions: Temples, Treks, Forts & Hill Stations',
-  description:
-    "Explore Nashik's timeless attractions near the Kumbh Mela grounds: Trimbakeshwar, Ramkund, Kalaram Mandir, Tapovan, Kalsubai trek, Bhandardara and more.",
-  path: '/attractions',
-});
+export async function generateMetadata() {
+  const locale = getServerLocale();
+  const t = createTranslator(getDictionary(locale));
+  return buildMetadata({
+    title: t('pages.attractions.metaTitle'),
+    description: t('pages.attractions.metaDescription'),
+    path: '/attractions',
+    locale,
+  });
+}
 
 export default async function AttractionsPage() {
-  const items = await getAttractions();
+  const locale = getServerLocale();
+  const t = createTranslator(getDictionary(locale));
+  const items = await getAttractions(locale);
   return (
     <>
-      <JsonLd data={itemListSchema('Nashik attractions', items.map((a) => ({ name: a.name, path: `/attractions/${a.slug}` })))} />
+      <JsonLd
+        data={itemListSchema(
+          t('pages.attractions.schemaName'),
+          items.map((a) => ({ name: a.name, path: `/attractions/${a.slug}` }))
+        )}
+      />
       <PageHero
-        eyebrow="Beyond the Mela"
-        title="Nashik's Timeless Attractions"
-        intro="Sacred temples, hidden ghats, hill stations and forts, all within a drive of the Mela grounds."
+        eyebrow={t('pages.attractions.eyebrow')}
+        title={t('pages.attractions.title')}
+        intro={t('pages.attractions.intro')}
         image="/images/attractions/trimbakeshwar-temple.jpg"
-        imageAlt="Temple and heritage architecture in Nashik"
-        crumbs={[{ name: 'Attractions', path: '/attractions' }]}
+        imageAlt={t('pages.attractions.imageAlt')}
+        crumbs={[{ name: t('pages.attractions.crumb'), path: '/attractions' }]}
       />
       <section className="section section--cream">
         <div className="container grid grid--3">

@@ -1,0 +1,1244 @@
+[
+  {
+    "id": "hotel-1",
+    "slug": "sample-hotel-1",
+    "category": "hotel",
+    "name": "हॉटेल सेव्हन हेवन",
+    "area": "नाशिक",
+    "summary": "नमुना हॉटेल नोंद. कृपया तुमच्या CMS मधून प्रत्यक्ष व्यवसायाच्या माहितीने ही नोंद बदला.",
+    "description": "गोल्डन ज्युबिली हॉस्पिटॅलिटी प्रायव्हेट लिमिटेडच्या वतीने आम्हाला 'हॉटेल सेव्हन हेवन'ची (आराम आणि लक्झरी यांचा उत्तम संगम) ओळख करून देताना अत्यंत आनंद होत आहे. नाशिकमधील सर्वोत्कृष्ट बुटीक हॉटेल्सपैकी एक म्हणून आम्हाला अभिमान वाटतो. आमचे मुख्य वैशिष्ट्य म्हणजे आमचे शहराशी जवळ असलेले मोक्याचे ठिकाण. आम्ही पांडवलेणीपासून फक्त अर्धा कि.मी., अंबड इंडस्ट्रियल हबपासून 1 कि.मी., पंचवटीपासून 4 कि.मी., नाशिक रेल्वे स्थानकापासून 10 कि.मी. आणि ओझर विमानतळापासून 12 कि.मी. अंतरावर आहोत. आदरातिथ्य हेच आमचे ब्रीदवाक्य असल्याने आम्ही आमच्या पाहुण्यांसाठी अत्याधुनिक सुविधा आणि तंत्रज्ञानाची काळजी घेतो. सेव्हन हेवनच्या आमच्या या सुंदर जगात आम्ही तुम्हा सर्वांचे मनःपूर्वक स्वागत करतो.",
+    "address": "मुंबई रोड, ज्ञानेश्वर नगर, पाथर्डी फाटा, नाशिक, महाराष्ट्र 422009, भारत",
+    "phone": "0123456789",
+    "whatsapp": "0123456789",
+    "priceFrom": null,
+    "tags": [
+      "नमुना",
+      "हॉटेल"
+    ],
+    "amenities": [
+      "वाय-फाय",
+      "एसी",
+      "गरम पाणी",
+      "पार्किंग",
+      "रूम सर्व्हिस"
+    ],
+    "amenityKeys": [
+      "WiFi",
+      "AC",
+      "Hot Water",
+      "Parking",
+      "Room Service"
+    ],
+    "image": [
+      "/images/categories/hotel.jpg",
+      "/images/categories/lodge.jpg",
+      "/images/categories/resort.jpg"
+    ],
+    "isSample": true
+  },
+  {
+    "id": "hotel-2",
+    "slug": "sample-hotel-2",
+    "category": "hotel",
+    "name": "हॉटेल नोंद 2 (नमुना)",
+    "area": "नाशिक",
+    "summary": "नमुना हॉटेल नोंद. कृपया तुमच्या CMS मधून प्रत्यक्ष व्यवसायाच्या माहितीने ही नोंद बदला.",
+    "description": "पानाची रचना समजावी यासाठी ही एक नमुना नोंद आहे. येथे हॉटेलचे प्रत्यक्ष वर्णन, सेवा, वेळा आणि छायाचित्रे जोडा.",
+    "address": "[पत्ता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमुना",
+      "हॉटेल"
+    ],
+    "amenities": [
+      "सुविधा 1 जोडा",
+      "सुविधा 2 जोडा",
+      "सुविधा 3 जोडा"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/hotel.jpg",
+    "isSample": true
+  },
+  {
+    "id": "hotel-3",
+    "slug": "sample-hotel-3",
+    "category": "hotel",
+    "name": "हॉटेल नोंद 3 (नमुना)",
+    "area": "नाशिक",
+    "summary": "नमुना हॉटेल नोंद. कृपया तुमच्या CMS मधून प्रत्यक्ष व्यवसायाच्या माहितीने ही नोंद बदला.",
+    "description": "पानाची रचना समजावी यासाठी ही एक नमुना नोंद आहे. येथे हॉटेलचे प्रत्यक्ष वर्णन, सेवा, वेळा आणि छायाचित्रे जोडा.",
+    "address": "[पत्ता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमुना",
+      "हॉटेल"
+    ],
+    "amenities": [
+      "सुविधा 1 जोडा",
+      "सुविधा 2 जोडा",
+      "सुविधा 3 जोडा"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/hotel.jpg",
+    "isSample": true
+  },
+  {
+    "id": "lodge-1",
+    "slug": "sample-lodge-1",
+    "category": "lodge",
+    "name": "हॉटेल साई यात्री",
+    "area": "नाशिक",
+    "summary": "नमुना लॉज नोंद. कृपया तुमच्या CMS मधून प्रत्यक्ष व्यवसायाच्या माहितीने ही नोंद बदला.",
+    "description": [
+      "हॉटेल साई यात्री – त्र्यंबकेश्वरमधील सर्वोत्तम निवास सेवा",
+      "नाशिक कुंभमेळा 2027 आणि त्र्यंबकेश्वर ज्योतिर्लिंग भेटीचे नियोजन करत आहात का? हॉटेल साई यात्री त्र्यंबकेश्वरमध्ये आरामदायी निवासाची सोय देते, जी यात्रेकरू, भाविक, कुटुंबे आणि प्रवाशांसाठी अत्यंत सोयीची आहे.",
+      "त्र्यंबकेश्वर परिसरात असलेले हॉटेल साई यात्री कुंभमेळा, मंदिर दर्शन, तीर्थयात्रा आणि पर्यटन स्थळांना भेट देण्यासाठी येणाऱ्या पर्यटकांसाठी उपयुक्त आहे. तुमच्या नाशिक कुंभमेळा 2027 यात्रेदरम्यान त्र्यंबकेश्वर आणि जवळील आकर्षणे पाहताना आरामदायी निवासाचा अनुभव घ्या."
+    ],
+    "descriptionList": [
+      "कुंभमेळा यात्रेकरू आणि भाविकांसाठी आदर्श",
+      "त्र्यंबकेश्वरमध्ये आरामदायी निवास व्यवस्था",
+      "त्र्यंबकेश्वर मंदिर दर्शनासाठी सोयीस्कर",
+      "तुमच्या नाशिक–त्र्यंबकेश्वर भेटीसाठी उत्तम निवासाचा पर्याय"
+    ],
+    "address": "[पत्ता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमुना",
+      "लॉज"
+    ],
+    "amenities": [
+      "वाय-फाय",
+      "एसी",
+      "गरम पाणी",
+      "पार्किंग",
+      "जनरेटर",
+      "रूम सर्व्हिस"
+    ],
+    "amenityKeys": [
+      "WiFi",
+      "AC",
+      "Hot Water",
+      "Parking",
+      "Generator",
+      "Room Service"
+    ],
+    "image": "/images/categories/lodge.jpg",
+    "isSample": true
+  },
+  {
+    "id": "lodge-2",
+    "slug": "sample-lodge-2",
+    "category": "lodge",
+    "name": "लॉज नोंद 2 (नमुना)",
+    "area": "नाशिक",
+    "summary": "नमुना लॉज नोंद. कृपया तुमच्या CMS मधून प्रत्यक्ष व्यवसायाच्या माहितीने ही नोंद बदला.",
+    "description": "पानाची रचना समजावी यासाठी ही एक नमुना नोंद आहे. येथे लॉजचे प्रत्यक्ष वर्णन, सेवा, वेळा आणि छायाचित्रे जोडा.",
+    "address": "[पत्ता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमुना",
+      "लॉज"
+    ],
+    "amenities": [
+      "सुविधा 1 जोडा",
+      "सुविधा 2 जोडा",
+      "सुविधा 3 जोडा"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/lodge.jpg",
+    "isSample": true
+  },
+  {
+    "id": "lodge-3",
+    "slug": "sample-lodge-3",
+    "category": "lodge",
+    "name": "लॉज नोंद 3 (नमुना)",
+    "area": "नाशिक",
+    "summary": "नमुना लॉज नोंद. कृपया तुमच्या CMS मधून प्रत्यक्ष व्यवसायाच्या माहितीने ही नोंद बदला.",
+    "description": "पानाची रचना समजावी यासाठी ही एक नमुना नोंद आहे. येथे लॉजचे प्रत्यक्ष वर्णन, सेवा, वेळा आणि छायाचित्रे जोडा.",
+    "address": "[पत्ता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमुना",
+      "लॉज"
+    ],
+    "amenities": [
+      "सुविधा 1 जोडा",
+      "सुविधा 2 जोडा",
+      "सुविधा 3 जोडा"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/lodge.jpg",
+    "isSample": true
+  },
+  {
+    "id": "resort-and-villas-1",
+    "slug": "sample-resort-and-villas-1",
+    "category": "resort-and-villas",
+    "name": "रिसॉर्ट आणि व्हिला नोंद 1 (नमुना)",
+    "area": "नाशिक",
+    "summary": "नमुना रिसॉर्ट आणि व्हिला नोंद. कृपया तुमच्या CMS मधून प्रत्यक्ष व्यवसायाच्या माहितीने ही नोंद बदला.",
+    "description": "पानाची रचना समजावी यासाठी ही एक नमुना नोंद आहे. येथे रिसॉर्ट आणि व्हिलाचे प्रत्यक्ष वर्णन, सेवा, वेळा आणि छायाचित्रे जोडा.",
+    "address": "[पत्ता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमुना",
+      "रिसॉर्ट आणि व्हिला"
+    ],
+    "amenities": [
+      "सुविधा 1 जोडा",
+      "सुविधा 2 जोडा",
+      "सुविधा 3 जोडा"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/resort.jpg",
+    "isSample": true
+  },
+  {
+    "id": "resort-and-villas-2",
+    "slug": "sample-resort-and-villas-2",
+    "category": "resort-and-villas",
+    "name": "रिसॉर्ट आणि व्हिला नोंद 2 (नमुना)",
+    "area": "नाशिक",
+    "summary": "नमुना रिसॉर्ट आणि व्हिला नोंद. कृपया तुमच्या CMS मधून प्रत्यक्ष व्यवसायाच्या माहितीने ही नोंद बदला.",
+    "description": "पानाची रचना समजावी यासाठी ही एक नमुना नोंद आहे. येथे रिसॉर्ट आणि व्हिलाचे प्रत्यक्ष वर्णन, सेवा, वेळा आणि छायाचित्रे जोडा.",
+    "address": "[पत्ता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमुना",
+      "रिसॉर्ट आणि व्हिला"
+    ],
+    "amenities": [
+      "सुविधा 1 जोडा",
+      "सुविधा 2 जोडा",
+      "सुविधा 3 जोडा"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/resort.jpg",
+    "isSample": true
+  },
+  {
+    "id": "resort-and-villas-3",
+    "slug": "sample-resort-and-villas-3",
+    "category": "resort-and-villas",
+    "name": "रिसॉर्ट आणि व्हिला नोंद 3 (नमुना)",
+    "area": "नाशिक",
+    "summary": "नमुना रिसॉर्ट आणि व्हिला नोंद. कृपया तुमच्या CMS मधून प्रत्यक्ष व्यवसायाच्या माहितीने ही नोंद बदला.",
+    "description": "पानाची रचना समजावी यासाठी ही एक नमुना नोंद आहे. येथे रिसॉर्ट आणि व्हिलाचे प्रत्यक्ष वर्णन, सेवा, वेळा आणि छायाचित्रे जोडा.",
+    "address": "[पत्ता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमुना",
+      "रिसॉर्ट आणि व्हिला"
+    ],
+    "amenities": [
+      "सुविधा 1 जोडा",
+      "सुविधा 2 जोडा",
+      "सुविधा 3 जोडा"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/resort.jpg",
+    "isSample": true
+  },
+  {
+    "id": "tent-booking-1",
+    "slug": "sample-tent-booking-1",
+    "category": "tent-booking",
+    "name": "टेंट बुकिंग नोंद 1 (नमुना)",
+    "area": "नाशिक",
+    "summary": "नमुना टेंट बुकिंग नोंद. कृपया तुमच्या CMS मधून प्रत्यक्ष व्यवसायाच्या माहितीने ही नोंद बदला.",
+    "description": "पानाची रचना समजावी यासाठी ही एक नमुना नोंद आहे. येथे टेंट बुकिंगचे प्रत्यक्ष वर्णन, सेवा, वेळा आणि छायाचित्रे जोडा.",
+    "address": "[पत्ता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमुना",
+      "टेंट बुकिंग"
+    ],
+    "amenities": [
+      "सुविधा 1 जोडा",
+      "सुविधा 2 जोडा",
+      "सुविधा 3 जोडा"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/tent.jpg",
+    "isSample": true
+  },
+  {
+    "id": "tent-booking-2",
+    "slug": "sample-tent-booking-2",
+    "category": "tent-booking",
+    "name": "टेंट बुकिंग नोंद 2 (नमुना)",
+    "area": "नाशिक",
+    "summary": "नमुना टेंट बुकिंग नोंद. कृपया तुमच्या CMS मधून प्रत्यक्ष व्यवसायाच्या माहितीने ही नोंद बदला.",
+    "description": "पानाची रचना समजावी यासाठी ही एक नमुना नोंद आहे. येथे टेंट बुकिंगचे प्रत्यक्ष वर्णन, सेवा, वेळा आणि छायाचित्रे जोडा.",
+    "address": "[पत्ता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमुना",
+      "टेंट बुकिंग"
+    ],
+    "amenities": [
+      "सुविधा 1 जोडा",
+      "सुविधा 2 जोडा",
+      "सुविधा 3 जोडा"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/tent.jpg",
+    "isSample": true
+  },
+  {
+    "id": "tent-booking-3",
+    "slug": "sample-tent-booking-3",
+    "category": "tent-booking",
+    "name": "टेंट बुकिंग नोंद 3 (नमुना)",
+    "area": "नाशिक",
+    "summary": "नमुना टेंट बुकिंग नोंद. कृपया तुमच्या CMS मधून प्रत्यक्ष व्यवसायाच्या माहितीने ही नोंद बदला.",
+    "description": "पानाची रचना समजावी यासाठी ही एक नमुना नोंद आहे. येथे टेंट बुकिंगचे प्रत्यक्ष वर्णन, सेवा, वेळा आणि छायाचित्रे जोडा.",
+    "address": "[पत्ता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमुना",
+      "टेंट बुकिंग"
+    ],
+    "amenities": [
+      "सुविधा 1 जोडा",
+      "सुविधा 2 जोडा",
+      "सुविधा 3 जोडा"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/tent.jpg",
+    "isSample": true
+  },
+  {
+    "id": "restaurant-1",
+    "slug": "sample-restaurant-1",
+    "category": "restaurant",
+    "name": "रेस्टॉरंट नोंद 1 (नमुना)",
+    "area": "नाशिक",
+    "summary": "नमुना रेस्टॉरंट नोंद. कृपया तुमच्या CMS मधून प्रत्यक्ष व्यवसायाच्या माहितीने ही नोंद बदला.",
+    "description": "पानाची रचना समजावी यासाठी ही एक नमुना नोंद आहे. येथे रेस्टॉरंटचे प्रत्यक्ष वर्णन, सेवा, वेळा आणि छायाचित्रे जोडा.",
+    "address": "[पत्ता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमुना",
+      "रेस्टॉरंट"
+    ],
+    "amenities": [
+      "सुविधा 1 जोडा",
+      "सुविधा 2 जोडा",
+      "सुविधा 3 जोडा"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/restaurant.jpg",
+    "isSample": true
+  },
+  {
+    "id": "restaurant-2",
+    "slug": "sample-restaurant-2",
+    "category": "restaurant",
+    "name": "रेस्टॉरंट नोंद 2 (नमुना)",
+    "area": "नाशिक",
+    "summary": "नमुना रेस्टॉरंट नोंद. कृपया तुमच्या CMS मधून प्रत्यक्ष व्यवसायाच्या माहितीने ही नोंद बदला.",
+    "description": "पानाची रचना समजावी यासाठी ही एक नमुना नोंद आहे. येथे रेस्टॉरंटचे प्रत्यक्ष वर्णन, सेवा, वेळा आणि छायाचित्रे जोडा.",
+    "address": "[पत्ता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमुना",
+      "रेस्टॉरंट"
+    ],
+    "amenities": [
+      "सुविधा 1 जोडा",
+      "सुविधा 2 जोडा",
+      "सुविधा 3 जोडा"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/restaurant.jpg",
+    "isSample": true
+  },
+  {
+    "id": "restaurant-3",
+    "slug": "sample-restaurant-3",
+    "category": "restaurant",
+    "name": "रेस्टॉरंट नोंद 3 (नमुना)",
+    "area": "नाशिक",
+    "summary": "नमुना रेस्टॉरंट नोंद. कृपया तुमच्या CMS मधून प्रत्यक्ष व्यवसायाच्या माहितीने ही नोंद बदला.",
+    "description": "पानाची रचना समजावी यासाठी ही एक नमुना नोंद आहे. येथे रेस्टॉरंटचे प्रत्यक्ष वर्णन, सेवा, वेळा आणि छायाचित्रे जोडा.",
+    "address": "[पत्ता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमुना",
+      "रेस्टॉरंट"
+    ],
+    "amenities": [
+      "सुविधा 1 जोडा",
+      "सुविधा 2 जोडा",
+      "सुविधा 3 जोडा"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/restaurant.jpg",
+    "isSample": true
+  },
+  {
+    "id": "entertainment-in-nashik-1",
+    "slug": "sample-entertainment-in-nashik-1",
+    "category": "entertainment-in-nashik",
+    "name": "नाशिकमधील मनोरंजन नोंद 1 (नमुना)",
+    "area": "नाशिक",
+    "summary": "नाशिकमधील मनोरंजनाची नमुना नोंद. कृपया तुमच्या CMS मधून प्रत्यक्ष व्यवसायाच्या माहितीने ही नोंद बदला.",
+    "description": "पानाची रचना समजावी यासाठी ही एक नमुना नोंद आहे. येथे नाशिकमधील मनोरंजन सेवेचे प्रत्यक्ष वर्णन, सेवा, वेळा आणि छायाचित्रे जोडा.",
+    "address": "[पत्ता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमुना",
+      "नाशिकमधील मनोरंजन"
+    ],
+    "amenities": [
+      "सुविधा 1 जोडा",
+      "सुविधा 2 जोडा",
+      "सुविधा 3 जोडा"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/entertainment.jpg",
+    "isSample": true
+  },
+  {
+    "id": "entertainment-in-nashik-2",
+    "slug": "sample-entertainment-in-nashik-2",
+    "category": "entertainment-in-nashik",
+    "name": "नाशिकमधील मनोरंजन नोंद 2 (नमुना)",
+    "area": "नाशिक",
+    "summary": "नाशिकमधील मनोरंजनाची नमुना नोंद. कृपया तुमच्या CMS मधून प्रत्यक्ष व्यवसायाच्या माहितीने ही नोंद बदला.",
+    "description": "पानाची रचना समजावी यासाठी ही एक नमुना नोंद आहे. येथे नाशिकमधील मनोरंजन सेवेचे प्रत्यक्ष वर्णन, सेवा, वेळा आणि छायाचित्रे जोडा.",
+    "address": "[पत्ता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमुना",
+      "नाशिकमधील मनोरंजन"
+    ],
+    "amenities": [
+      "सुविधा 1 जोडा",
+      "सुविधा 2 जोडा",
+      "सुविधा 3 जोडा"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/entertainment.jpg",
+    "isSample": true
+  },
+  {
+    "id": "entertainment-in-nashik-3",
+    "slug": "sample-entertainment-in-nashik-3",
+    "category": "entertainment-in-nashik",
+    "name": "नाशिकमधील मनोरंजन नोंद 3 (नमुना)",
+    "area": "नाशिक",
+    "summary": "नाशिकमधील मनोरंजनाची नमुना नोंद. कृपया तुमच्या CMS मधून प्रत्यक्ष व्यवसायाच्या माहितीने ही नोंद बदला.",
+    "description": "पानाची रचना समजावी यासाठी ही एक नमुना नोंद आहे. येथे नाशिकमधील मनोरंजन सेवेचे प्रत्यक्ष वर्णन, सेवा, वेळा आणि छायाचित्रे जोडा.",
+    "address": "[पत्ता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमुना",
+      "नाशिकमधील मनोरंजन"
+    ],
+    "amenities": [
+      "सुविधा 1 जोडा",
+      "सुविधा 2 जोडा",
+      "सुविधा 3 जोडा"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/entertainment.jpg",
+    "isSample": true
+  },
+  {
+    "id": "pandit-in-nashik-1",
+    "slug": "sample-pandit-in-nashik-1",
+    "category": "pandit-in-nashik",
+    "name": "नाशिकमधील पुरोहित नोंद 1 (नमुना)",
+    "area": "नाशिक",
+    "summary": "नाशिकमधील पुरोहितांची नमुना नोंद. कृपया तुमच्या CMS मधून प्रत्यक्ष व्यवसायाच्या माहितीने ही नोंद बदला.",
+    "description": "पानाची रचना समजावी यासाठी ही एक नमुना नोंद आहे. येथे नाशिकमधील पुरोहितांचे प्रत्यक्ष वर्णन, सेवा, वेळा आणि छायाचित्रे जोडा.",
+    "address": "[पत्ता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमुना",
+      "नाशिकमधील पुरोहित"
+    ],
+    "amenities": [
+      "सुविधा 1 जोडा",
+      "सुविधा 2 जोडा",
+      "सुविधा 3 जोडा"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/pandit.jpg",
+    "isSample": true
+  },
+  {
+    "id": "pandit-in-nashik-2",
+    "slug": "sample-pandit-in-nashik-2",
+    "category": "pandit-in-nashik",
+    "name": "नाशिकमधील पुरोहित नोंद 2 (नमुना)",
+    "area": "नाशिक",
+    "summary": "नाशिकमधील पुरोहितांची नमुना नोंद. कृपया तुमच्या CMS मधून प्रत्यक्ष व्यवसायाच्या माहितीने ही नोंद बदला.",
+    "description": "पानाची रचना समजावी यासाठी ही एक नमुना नोंद आहे. येथे नाशिकमधील पुरोहितांचे प्रत्यक्ष वर्णन, सेवा, वेळा आणि छायाचित्रे जोडा.",
+    "address": "[पत्ता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमुना",
+      "नाशिकमधील पुरोहित"
+    ],
+    "amenities": [
+      "सुविधा 1 जोडा",
+      "सुविधा 2 जोडा",
+      "सुविधा 3 जोडा"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/pandit.jpg",
+    "isSample": true
+  },
+  {
+    "id": "pandit-in-nashik-3",
+    "slug": "sample-pandit-in-nashik-3",
+    "category": "pandit-in-nashik",
+    "name": "नाशिकमधील पुरोहित नोंद 3 (नमुना)",
+    "area": "नाशिक",
+    "summary": "नाशिकमधील पुरोहितांची नमुना नोंद. कृपया तुमच्या CMS मधून प्रत्यक्ष व्यवसायाच्या माहितीने ही नोंद बदला.",
+    "description": "पानाची रचना समजावी यासाठी ही एक नमुना नोंद आहे. येथे नाशिकमधील पुरोहितांचे प्रत्यक्ष वर्णन, सेवा, वेळा आणि छायाचित्रे जोडा.",
+    "address": "[पत्ता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमुना",
+      "नाशिकमधील पुरोहित"
+    ],
+    "amenities": [
+      "सुविधा 1 जोडा",
+      "सुविधा 2 जोडा",
+      "सुविधा 3 जोडा"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/pandit.jpg",
+    "isSample": true
+  },
+  {
+    "id": "pandit-in-trimbakeshwar-1",
+    "slug": "sample-pandit-in-trimbakeshwar-1",
+    "category": "pandit-in-trimbakeshwar",
+    "name": "त्र्यंबकेश्वरमधील पुरोहित नोंद 1 (नमुना)",
+    "area": "त्र्यंबकेश्वर",
+    "summary": "त्र्यंबकेश्वरमधील पुरोहितांची नमुना नोंद. कृपया तुमच्या CMS मधून प्रत्यक्ष व्यवसायाच्या माहितीने ही नोंद बदला.",
+    "description": "पानाची रचना समजावी यासाठी ही एक नमुना नोंद आहे. येथे त्र्यंबकेश्वरमधील पुरोहितांचे प्रत्यक्ष वर्णन, सेवा, वेळा आणि छायाचित्रे जोडा.",
+    "address": "[पत्ता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमुना",
+      "त्र्यंबकेश्वरमधील पुरोहित"
+    ],
+    "amenities": [
+      "सुविधा 1 जोडा",
+      "सुविधा 2 जोडा",
+      "सुविधा 3 जोडा"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/trimbak-pandit.jpg",
+    "isSample": true
+  },
+  {
+    "id": "pandit-in-trimbakeshwar-2",
+    "slug": "sample-pandit-in-trimbakeshwar-2",
+    "category": "pandit-in-trimbakeshwar",
+    "name": "त्र्यंबकेश्वरमधील पुरोहित नोंद 2 (नमुना)",
+    "area": "त्र्यंबकेश्वर",
+    "summary": "त्र्यंबकेश्वरमधील पुरोहितांची नमुना नोंद. कृपया तुमच्या CMS मधून प्रत्यक्ष व्यवसायाच्या माहितीने ही नोंद बदला.",
+    "description": "पानाची रचना समजावी यासाठी ही एक नमुना नोंद आहे. येथे त्र्यंबकेश्वरमधील पुरोहितांचे प्रत्यक्ष वर्णन, सेवा, वेळा आणि छायाचित्रे जोडा.",
+    "address": "[पत्ता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमुना",
+      "त्र्यंबकेश्वरमधील पुरोहित"
+    ],
+    "amenities": [
+      "सुविधा 1 जोडा",
+      "सुविधा 2 जोडा",
+      "सुविधा 3 जोडा"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/trimbak-pandit.jpg",
+    "isSample": true
+  },
+  {
+    "id": "pandit-in-trimbakeshwar-3",
+    "slug": "sample-pandit-in-trimbakeshwar-3",
+    "category": "pandit-in-trimbakeshwar",
+    "name": "त्र्यंबकेश्वरमधील पुरोहित नोंद 3 (नमुना)",
+    "area": "त्र्यंबकेश्वर",
+    "summary": "त्र्यंबकेश्वरमधील पुरोहितांची नमुना नोंद. कृपया तुमच्या CMS मधून प्रत्यक्ष व्यवसायाच्या माहितीने ही नोंद बदला.",
+    "description": "पानाची रचना समजावी यासाठी ही एक नमुना नोंद आहे. येथे त्र्यंबकेश्वरमधील पुरोहितांचे प्रत्यक्ष वर्णन, सेवा, वेळा आणि छायाचित्रे जोडा.",
+    "address": "[पत्ता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमुना",
+      "त्र्यंबकेश्वरमधील पुरोहित"
+    ],
+    "amenities": [
+      "सुविधा 1 जोडा",
+      "सुविधा 2 जोडा",
+      "सुविधा 3 जोडा"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/trimbak-pandit.jpg",
+    "isSample": true
+  },
+  {
+    "id": "astrologer-1",
+    "slug": "sample-astrologer-1",
+    "category": "astrologer",
+    "name": "ज्योतिषी नोंद 1 (नमुना)",
+    "area": "नाशिक",
+    "summary": "नमुना ज्योतिषी नोंद. कृपया तुमच्या CMS मधून प्रत्यक्ष व्यवसायाच्या माहितीने ही नोंद बदला.",
+    "description": "पानाची रचना समजावी यासाठी ही एक नमुना नोंद आहे. येथे ज्योतिषांचे प्रत्यक्ष वर्णन, सेवा, वेळा आणि छायाचित्रे जोडा.",
+    "address": "[पत्ता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमुना",
+      "ज्योतिषी"
+    ],
+    "amenities": [
+      "सुविधा 1 जोडा",
+      "सुविधा 2 जोडा",
+      "सुविधा 3 जोडा"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/astrologer.jpg",
+    "isSample": true
+  },
+  {
+    "id": "astrologer-2",
+    "slug": "sample-astrologer-2",
+    "category": "astrologer",
+    "name": "ज्योतिषी नोंद 2 (नमुना)",
+    "area": "नाशिक",
+    "summary": "नमुना ज्योतिषी नोंद. कृपया तुमच्या CMS मधून प्रत्यक्ष व्यवसायाच्या माहितीने ही नोंद बदला.",
+    "description": "पानाची रचना समजावी यासाठी ही एक नमुना नोंद आहे. येथे ज्योतिषांचे प्रत्यक्ष वर्णन, सेवा, वेळा आणि छायाचित्रे जोडा.",
+    "address": "[पत्ता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमुना",
+      "ज्योतिषी"
+    ],
+    "amenities": [
+      "सुविधा 1 जोडा",
+      "सुविधा 2 जोडा",
+      "सुविधा 3 जोडा"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/astrologer.jpg",
+    "isSample": true
+  },
+  {
+    "id": "astrologer-3",
+    "slug": "sample-astrologer-3",
+    "category": "astrologer",
+    "name": "ज्योतिषी नोंद 3 (नमुना)",
+    "area": "नाशिक",
+    "summary": "नमुना ज्योतिषी नोंद. कृपया तुमच्या CMS मधून प्रत्यक्ष व्यवसायाच्या माहितीने ही नोंद बदला.",
+    "description": "पानाची रचना समजावी यासाठी ही एक नमुना नोंद आहे. येथे ज्योतिषांचे प्रत्यक्ष वर्णन, सेवा, वेळा आणि छायाचित्रे जोडा.",
+    "address": "[पत्ता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमुना",
+      "ज्योतिषी"
+    ],
+    "amenities": [
+      "सुविधा 1 जोडा",
+      "सुविधा 2 जोडा",
+      "सुविधा 3 जोडा"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/astrologer.jpg",
+    "isSample": true
+  },
+  {
+    "id": "nashik-famous-places-1",
+    "slug": "sample-nashik-famous-places-1",
+    "category": "nashik-famous-places",
+    "name": "नाशिकची प्रसिद्ध ठिकाणे नोंद 1 (नमुना)",
+    "area": "नाशिक",
+    "summary": "नाशिकच्या प्रसिद्ध ठिकाणाची नमुना नोंद. कृपया तुमच्या CMS मधून प्रत्यक्ष व्यवसायाच्या माहितीने ही नोंद बदला.",
+    "description": "पानाची रचना समजावी यासाठी ही एक नमुना नोंद आहे. येथे नाशिकच्या प्रसिद्ध ठिकाणाचे प्रत्यक्ष वर्णन, सेवा, वेळा आणि छायाचित्रे जोडा.",
+    "address": "[पत्ता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमुना",
+      "नाशिकची प्रसिद्ध ठिकाणे"
+    ],
+    "amenities": [
+      "सुविधा 1 जोडा",
+      "सुविधा 2 जोडा",
+      "सुविधा 3 जोडा"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/places.jpg",
+    "isSample": true
+  },
+  {
+    "id": "nashik-famous-places-2",
+    "slug": "sample-nashik-famous-places-2",
+    "category": "nashik-famous-places",
+    "name": "नाशिकची प्रसिद्ध ठिकाणे नोंद 2 (नमुना)",
+    "area": "नाशिक",
+    "summary": "नाशिकच्या प्रसिद्ध ठिकाणाची नमुना नोंद. कृपया तुमच्या CMS मधून प्रत्यक्ष व्यवसायाच्या माहितीने ही नोंद बदला.",
+    "description": "पानाची रचना समजावी यासाठी ही एक नमुना नोंद आहे. येथे नाशिकच्या प्रसिद्ध ठिकाणाचे प्रत्यक्ष वर्णन, सेवा, वेळा आणि छायाचित्रे जोडा.",
+    "address": "[पत्ता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमुना",
+      "नाशिकची प्रसिद्ध ठिकाणे"
+    ],
+    "amenities": [
+      "सुविधा 1 जोडा",
+      "सुविधा 2 जोडा",
+      "सुविधा 3 जोडा"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/places.jpg",
+    "isSample": true
+  },
+  {
+    "id": "nashik-famous-places-3",
+    "slug": "sample-nashik-famous-places-3",
+    "category": "nashik-famous-places",
+    "name": "नाशिकची प्रसिद्ध ठिकाणे नोंद 3 (नमुना)",
+    "area": "नाशिक",
+    "summary": "नाशिकच्या प्रसिद्ध ठिकाणाची नमुना नोंद. कृपया तुमच्या CMS मधून प्रत्यक्ष व्यवसायाच्या माहितीने ही नोंद बदला.",
+    "description": "पानाची रचना समजावी यासाठी ही एक नमुना नोंद आहे. येथे नाशिकच्या प्रसिद्ध ठिकाणाचे प्रत्यक्ष वर्णन, सेवा, वेळा आणि छायाचित्रे जोडा.",
+    "address": "[पत्ता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमुना",
+      "नाशिकची प्रसिद्ध ठिकाणे"
+    ],
+    "amenities": [
+      "सुविधा 1 जोडा",
+      "सुविधा 2 जोडा",
+      "सुविधा 3 जोडा"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/places.jpg",
+    "isSample": true
+  },
+  {
+    "id": "tour-and-travels-1",
+    "slug": "sample-tour-and-travels-1",
+    "category": "tour-and-travels",
+    "name": "टूर आणि ट्रॅव्हल्स नोंद 1 (नमुना)",
+    "area": "नाशिक",
+    "summary": "नमुना टूर आणि ट्रॅव्हल्स नोंद. कृपया तुमच्या CMS मधून प्रत्यक्ष व्यवसायाच्या माहितीने ही नोंद बदला.",
+    "description": "पानाची रचना समजावी यासाठी ही एक नमुना नोंद आहे. येथे टूर आणि ट्रॅव्हल्सचे प्रत्यक्ष वर्णन, सेवा, वेळा आणि छायाचित्रे जोडा.",
+    "address": "[पत्ता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमुना",
+      "टूर आणि ट्रॅव्हल्स"
+    ],
+    "amenities": [
+      "सुविधा 1 जोडा",
+      "सुविधा 2 जोडा",
+      "सुविधा 3 जोडा"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/tour.jpg",
+    "isSample": true
+  },
+  {
+    "id": "tour-and-travels-2",
+    "slug": "sample-tour-and-travels-2",
+    "category": "tour-and-travels",
+    "name": "टूर आणि ट्रॅव्हल्स नोंद 2 (नमुना)",
+    "area": "नाशिक",
+    "summary": "नमुना टूर आणि ट्रॅव्हल्स नोंद. कृपया तुमच्या CMS मधून प्रत्यक्ष व्यवसायाच्या माहितीने ही नोंद बदला.",
+    "description": "पानाची रचना समजावी यासाठी ही एक नमुना नोंद आहे. येथे टूर आणि ट्रॅव्हल्सचे प्रत्यक्ष वर्णन, सेवा, वेळा आणि छायाचित्रे जोडा.",
+    "address": "[पत्ता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमुना",
+      "टूर आणि ट्रॅव्हल्स"
+    ],
+    "amenities": [
+      "सुविधा 1 जोडा",
+      "सुविधा 2 जोडा",
+      "सुविधा 3 जोडा"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/tour.jpg",
+    "isSample": true
+  },
+  {
+    "id": "tour-and-travels-3",
+    "slug": "sample-tour-and-travels-3",
+    "category": "tour-and-travels",
+    "name": "टूर आणि ट्रॅव्हल्स नोंद 3 (नमुना)",
+    "area": "नाशिक",
+    "summary": "नमुना टूर आणि ट्रॅव्हल्स नोंद. कृपया तुमच्या CMS मधून प्रत्यक्ष व्यवसायाच्या माहितीने ही नोंद बदला.",
+    "description": "पानाची रचना समजावी यासाठी ही एक नमुना नोंद आहे. येथे टूर आणि ट्रॅव्हल्सचे प्रत्यक्ष वर्णन, सेवा, वेळा आणि छायाचित्रे जोडा.",
+    "address": "[पत्ता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमुना",
+      "टूर आणि ट्रॅव्हल्स"
+    ],
+    "amenities": [
+      "सुविधा 1 जोडा",
+      "सुविधा 2 जोडा",
+      "सुविधा 3 जोडा"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/tour.jpg",
+    "isSample": true
+  },
+  {
+    "id": "car-rental-1",
+    "slug": "sample-car-rental-1",
+    "category": "car-rental",
+    "name": "कार रेंटल नोंद 1 (नमुना)",
+    "area": "नाशिक",
+    "summary": "नमुना कार रेंटल नोंद. कृपया तुमच्या CMS मधून प्रत्यक्ष व्यवसायाच्या माहितीने ही नोंद बदला.",
+    "description": "पानाची रचना समजावी यासाठी ही एक नमुना नोंद आहे. येथे कार रेंटल सेवेचे प्रत्यक्ष वर्णन, सेवा, वेळा आणि छायाचित्रे जोडा.",
+    "address": "[पत्ता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमुना",
+      "कार रेंटल"
+    ],
+    "amenities": [
+      "सुविधा 1 जोडा",
+      "सुविधा 2 जोडा",
+      "सुविधा 3 जोडा"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/car.jpg",
+    "isSample": true
+  },
+  {
+    "id": "car-rental-2",
+    "slug": "sample-car-rental-2",
+    "category": "car-rental",
+    "name": "कार रेंटल नोंद 2 (नमुना)",
+    "area": "नाशिक",
+    "summary": "नमुना कार रेंटल नोंद. कृपया तुमच्या CMS मधून प्रत्यक्ष व्यवसायाच्या माहितीने ही नोंद बदला.",
+    "description": "पानाची रचना समजावी यासाठी ही एक नमुना नोंद आहे. येथे कार रेंटल सेवेचे प्रत्यक्ष वर्णन, सेवा, वेळा आणि छायाचित्रे जोडा.",
+    "address": "[पत्ता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमुना",
+      "कार रेंटल"
+    ],
+    "amenities": [
+      "सुविधा 1 जोडा",
+      "सुविधा 2 जोडा",
+      "सुविधा 3 जोडा"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/car.jpg",
+    "isSample": true
+  },
+  {
+    "id": "car-rental-3",
+    "slug": "sample-car-rental-3",
+    "category": "car-rental",
+    "name": "कार रेंटल नोंद 3 (नमुना)",
+    "area": "नाशिक",
+    "summary": "नमुना कार रेंटल नोंद. कृपया तुमच्या CMS मधून प्रत्यक्ष व्यवसायाच्या माहितीने ही नोंद बदला.",
+    "description": "पानाची रचना समजावी यासाठी ही एक नमुना नोंद आहे. येथे कार रेंटल सेवेचे प्रत्यक्ष वर्णन, सेवा, वेळा आणि छायाचित्रे जोडा.",
+    "address": "[पत्ता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमुना",
+      "कार रेंटल"
+    ],
+    "amenities": [
+      "सुविधा 1 जोडा",
+      "सुविधा 2 जोडा",
+      "सुविधा 3 जोडा"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/car.jpg",
+    "isSample": true
+  },
+  {
+    "id": "bike-rental-1",
+    "slug": "sample-bike-rental-1",
+    "category": "bike-rental",
+    "name": "बाईक रेंटल नोंद 1 (नमुना)",
+    "area": "नाशिक",
+    "summary": "नमुना बाईक रेंटल नोंद. कृपया तुमच्या CMS मधून प्रत्यक्ष व्यवसायाच्या माहितीने ही नोंद बदला.",
+    "description": "पानाची रचना समजावी यासाठी ही एक नमुना नोंद आहे. येथे बाईक रेंटल सेवेचे प्रत्यक्ष वर्णन, सेवा, वेळा आणि छायाचित्रे जोडा.",
+    "address": "[पत्ता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमुना",
+      "बाईक रेंटल"
+    ],
+    "amenities": [
+      "सुविधा 1 जोडा",
+      "सुविधा 2 जोडा",
+      "सुविधा 3 जोडा"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/bike.jpg",
+    "isSample": true
+  },
+  {
+    "id": "bike-rental-2",
+    "slug": "sample-bike-rental-2",
+    "category": "bike-rental",
+    "name": "बाईक रेंटल नोंद 2 (नमुना)",
+    "area": "नाशिक",
+    "summary": "नमुना बाईक रेंटल नोंद. कृपया तुमच्या CMS मधून प्रत्यक्ष व्यवसायाच्या माहितीने ही नोंद बदला.",
+    "description": "पानाची रचना समजावी यासाठी ही एक नमुना नोंद आहे. येथे बाईक रेंटल सेवेचे प्रत्यक्ष वर्णन, सेवा, वेळा आणि छायाचित्रे जोडा.",
+    "address": "[पत्ता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमुना",
+      "बाईक रेंटल"
+    ],
+    "amenities": [
+      "सुविधा 1 जोडा",
+      "सुविधा 2 जोडा",
+      "सुविधा 3 जोडा"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/bike.jpg",
+    "isSample": true
+  },
+  {
+    "id": "bike-rental-3",
+    "slug": "sample-bike-rental-3",
+    "category": "bike-rental",
+    "name": "बाईक रेंटल नोंद 3 (नमुना)",
+    "area": "नाशिक",
+    "summary": "नमुना बाईक रेंटल नोंद. कृपया तुमच्या CMS मधून प्रत्यक्ष व्यवसायाच्या माहितीने ही नोंद बदला.",
+    "description": "पानाची रचना समजावी यासाठी ही एक नमुना नोंद आहे. येथे बाईक रेंटल सेवेचे प्रत्यक्ष वर्णन, सेवा, वेळा आणि छायाचित्रे जोडा.",
+    "address": "[पत्ता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमुना",
+      "बाईक रेंटल"
+    ],
+    "amenities": [
+      "सुविधा 1 जोडा",
+      "सुविधा 2 जोडा",
+      "सुविधा 3 जोडा"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/bike.jpg",
+    "isSample": true
+  },
+  {
+    "id": "hospital-1",
+    "slug": "sample-hospital-1",
+    "category": "hospital",
+    "name": "रुग्णालय नोंद 1 (नमुना)",
+    "area": "नाशिक",
+    "summary": "नमुना रुग्णालय नोंद. कृपया तुमच्या CMS मधून प्रत्यक्ष व्यवसायाच्या माहितीने ही नोंद बदला.",
+    "description": "पानाची रचना समजावी यासाठी ही एक नमुना नोंद आहे. येथे रुग्णालयाचे प्रत्यक्ष वर्णन, सेवा, वेळा आणि छायाचित्रे जोडा.",
+    "address": "[पत्ता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमुना",
+      "रुग्णालय"
+    ],
+    "amenities": [
+      "सुविधा 1 जोडा",
+      "सुविधा 2 जोडा",
+      "सुविधा 3 जोडा"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/hospital.jpg",
+    "isSample": true
+  },
+  {
+    "id": "hospital-2",
+    "slug": "sample-hospital-2",
+    "category": "hospital",
+    "name": "रुग्णालय नोंद 2 (नमुना)",
+    "area": "नाशिक",
+    "summary": "नमुना रुग्णालय नोंद. कृपया तुमच्या CMS मधून प्रत्यक्ष व्यवसायाच्या माहितीने ही नोंद बदला.",
+    "description": "पानाची रचना समजावी यासाठी ही एक नमुना नोंद आहे. येथे रुग्णालयाचे प्रत्यक्ष वर्णन, सेवा, वेळा आणि छायाचित्रे जोडा.",
+    "address": "[पत्ता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमुना",
+      "रुग्णालय"
+    ],
+    "amenities": [
+      "सुविधा 1 जोडा",
+      "सुविधा 2 जोडा",
+      "सुविधा 3 जोडा"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/hospital.jpg",
+    "isSample": true
+  },
+  {
+    "id": "hospital-3",
+    "slug": "sample-hospital-3",
+    "category": "hospital",
+    "name": "रुग्णालय नोंद 3 (नमुना)",
+    "area": "नाशिक",
+    "summary": "नमुना रुग्णालय नोंद. कृपया तुमच्या CMS मधून प्रत्यक्ष व्यवसायाच्या माहितीने ही नोंद बदला.",
+    "description": "पानाची रचना समजावी यासाठी ही एक नमुना नोंद आहे. येथे रुग्णालयाचे प्रत्यक्ष वर्णन, सेवा, वेळा आणि छायाचित्रे जोडा.",
+    "address": "[पत्ता]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "नमुना",
+      "रुग्णालय"
+    ],
+    "amenities": [
+      "सुविधा 1 जोडा",
+      "सुविधा 2 जोडा",
+      "सुविधा 3 जोडा"
+    ],
+    "amenityKeys": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/hospital.jpg",
+    "isSample": true
+  }
+]

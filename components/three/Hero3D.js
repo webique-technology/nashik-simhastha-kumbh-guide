@@ -1,9 +1,9 @@
-'use client';
+"use client";
 
-import { useEffect, useMemo, useRef, useState } from 'react';
-import { Canvas, useFrame, useThree } from '@react-three/fiber';
-import * as THREE from 'three';
-import Kalash from './Kalash';
+import { useEffect, useMemo, useRef, useState } from "react";
+import { Canvas, useFrame, useThree } from "@react-three/fiber";
+import * as THREE from "three";
+import Kalash from "./Kalash";
 
 /* ---------- floating diya (lamp) on the river ---------- */
 function Diya({ position, phase }) {
@@ -49,7 +49,13 @@ function Ripples() {
       {[0, 1, 2].map((i) => (
         <mesh key={i} ref={(el) => (rings.current[i] = el)}>
           <ringGeometry args={[1.0, 1.04, 96]} />
-          <meshBasicMaterial color="#FFF3DE" transparent opacity={0.4} side={THREE.DoubleSide} depthWrite={false} />
+          <meshBasicMaterial
+            color="#FFF3DE"
+            transparent
+            opacity={0.4}
+            side={THREE.DoubleSide}
+            depthWrite={false}
+          />
         </mesh>
       ))}
     </group>
@@ -113,9 +119,21 @@ function Embers({ count }) {
   return (
     <points ref={ref}>
       <bufferGeometry>
-        <bufferAttribute attach="attributes-position" count={count} array={data.pos} itemSize={3} />
+        <bufferAttribute
+          attach="attributes-position"
+          count={count}
+          array={data.pos}
+          itemSize={3}
+        />
       </bufferGeometry>
-      <pointsMaterial color="#F29A38" size={0.07} transparent opacity={0.9} sizeAttenuation depthWrite={false} />
+      <pointsMaterial
+        color="#F29A38"
+        size={0.07}
+        transparent
+        opacity={0.9}
+        sizeAttenuation
+        depthWrite={false}
+      />
     </points>
   );
 }
@@ -131,8 +149,8 @@ function Rig({ children }) {
       mouse.current.x = (e.clientX / window.innerWidth) * 2 - 1;
       mouse.current.y = (e.clientY / window.innerHeight) * 2 - 1;
     };
-    window.addEventListener('pointermove', onMove, { passive: true });
-    return () => window.removeEventListener('pointermove', onMove);
+    window.addEventListener("pointermove", onMove, { passive: true });
+    return () => window.removeEventListener("pointermove", onMove);
   }, []);
 
   useFrame((_, delta) => {
@@ -140,7 +158,7 @@ function Rig({ children }) {
     if (!g) return;
     const wide = viewport.width > 9;
     const targetX = wide ? viewport.width * 0.2 : 0;
-    const scrollY = typeof window !== 'undefined' ? window.scrollY : 0;
+    const scrollY = typeof window !== "undefined" ? window.scrollY : 0;
     const ease = 1 - Math.pow(0.001, delta);
     g.position.x += (targetX - g.position.x) * ease;
     g.position.y += (-1.1 - scrollY * 0.0025 - g.position.y) * ease;
@@ -161,19 +179,23 @@ export default function Hero3D() {
 
   useEffect(() => {
     try {
-      const c = document.createElement('canvas');
-      setSupported(!!(c.getContext('webgl2') || c.getContext('webgl')));
+      const c = document.createElement("canvas");
+      setSupported(!!(c.getContext("webgl2") || c.getContext("webgl")));
     } catch {
       setSupported(false);
     }
     setSmall(window.innerWidth < 768);
-    const io = new IntersectionObserver(([entry]) => setVisible(entry.isIntersecting), { threshold: 0 });
+    const io = new IntersectionObserver(
+      ([entry]) => setVisible(entry.isIntersecting),
+      { threshold: 0 },
+    );
     if (wrap.current) io.observe(wrap.current);
     return () => io.disconnect();
   }, []);
 
   const reduced =
-    typeof window !== 'undefined' && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+    typeof window !== "undefined" &&
+    window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
 
   if (!supported) return null;
 
@@ -182,11 +204,19 @@ export default function Hero3D() {
       <Canvas
         camera={{ position: [0, 0.6, 8.5], fov: 38 }}
         dpr={[1, small ? 1.25 : 1.75]}
-        frameloop={visible && !reduced ? 'always' : 'demand'}
-        gl={{ antialias: true, alpha: true, powerPreference: 'high-performance' }}
+        frameloop={visible && !reduced ? "always" : "demand"}
+        gl={{
+          antialias: true,
+          alpha: true,
+          powerPreference: "high-performance",
+        }}
       >
         <ambientLight intensity={0.95} />
-        <directionalLight position={[4, 6, 5]} intensity={2.4} color="#FFE2B0" />
+        <directionalLight
+          position={[4, 6, 5]}
+          intensity={2.4}
+          color="#FFE2B0"
+        />
         <pointLight position={[-4, 1, 3]} intensity={25} color="#FF9F43" />
         <pointLight position={[2, 3, -2]} intensity={15} color="#FFD08F" />
 

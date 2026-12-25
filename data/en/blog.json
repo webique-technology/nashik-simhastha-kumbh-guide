@@ -1,0 +1,733 @@
+[
+  {
+    "slug": "nashik-kumbh-2027-first-timer-guide",
+    "title": "Nashik Kumbh 2027: The Complete First-Timer's Guide",
+    "excerpt": "Everything a first-time pilgrim needs to know: when to go, where to stay, how to reach the ghats and how to stay safe.",
+    "category": "Planning",
+    "date": "2026-11-10",
+    "readMins": 7,
+    "image": "/images/pages/kumbh-crowd.jpg",
+    "tocTitle": "Guide Sections",
+    "metrics": [
+      {
+        "label": "Amrit Snan Dates",
+        "value": "3 Major Days",
+        "subtext": "Aug - Sep 2027",
+        "icon": "calendar"
+      },
+      {
+        "label": "Sacred Ghats",
+        "value": "14 Ghats",
+        "subtext": "Nashik & Trimbak",
+        "icon": "mapPin"
+      },
+      {
+        "label": "Peak Daily Footfall",
+        "value": "85+ Lakh",
+        "subtext": "On Amrit Snan",
+        "icon": "users"
+      },
+      {
+        "label": "Shuttle Zones",
+        "value": "12 Hubs",
+        "subtext": "1.5 - 4 km walk",
+        "icon": "bus"
+      }
+    ],
+    "callout": {
+      "icon": "lightbulb",
+      "title": "First-timer tip",
+      "description": "The three Amrit Snan days are the most crowded. If travelling with children or elders, consider a parvakal bathing day or a weekday in between for calmer ghats."
+    },
+    "sections": [
+      {
+        "id": "snan-dates",
+        "number": "01",
+        "type": "table",
+        "title": "Sacred Snan Dates & Crowd Forecast",
+        "description": "Filter by bathing category to compare dates, auspicious windows, and crowd density.",
+        "filters": [
+          {
+            "label": "All (6)",
+            "value": "all"
+          },
+          {
+            "label": "Amrit Snan (3)",
+            "value": "amrit"
+          },
+          {
+            "label": "Parvakal (3)",
+            "value": "parvakal"
+          }
+        ],
+        "columns": [
+          "Date",
+          "Snan Occasion",
+          "Public Window",
+          "Crowd Level",
+          "Primary Ghat"
+        ],
+        "rows": [
+          {
+            "category": "amrit",
+            "col1": "02 Aug 2027",
+            "col2Title": "First Amrit Snan",
+            "col2Sub": "Shravan Somvar",
+            "col3": "06:00 - 22:00",
+            "col4": "Peak",
+            "statusVariant": "peak",
+            "col5": "Ramkund & Kushavarta"
+          },
+          {
+            "category": "parvakal",
+            "col1": "17 Aug 2027",
+            "col2Title": "Shravan Purnima",
+            "col2Sub": "Parvakal Bath",
+            "col3": "05:00 - 20:00",
+            "col4": "Moderate",
+            "statusVariant": "moderate",
+            "col5": "Goda Park & Tapovan"
+          },
+          {
+            "category": "amrit",
+            "col1": "31 Aug 2027",
+            "col2Title": "Second Amrit Snan",
+            "col2Sub": "Shravan Amavasya",
+            "col3": "07:00 - 22:00",
+            "col4": "Peak",
+            "statusVariant": "peak",
+            "col5": "Ramkund & Kushavarta"
+          },
+          {
+            "category": "parvakal",
+            "col1": "05 Sep 2027",
+            "col2Title": "Rishi Panchami",
+            "col2Sub": "Parvakal Bath",
+            "col3": "05:00 - 20:00",
+            "col4": "Moderate",
+            "statusVariant": "moderate",
+            "col5": "Tapovan & Kapila Ghat"
+          },
+          {
+            "category": "amrit",
+            "col1": "11 Sep 2027",
+            "col2Title": "Third Amrit Snan",
+            "col2Sub": "Vaman Dwadashi",
+            "col3": "06:00 - 21:30",
+            "col4": "Peak",
+            "statusVariant": "peak",
+            "col5": "Ramkund & Kushavarta"
+          },
+          {
+            "category": "parvakal",
+            "col1": "15 Sep 2027",
+            "col2Title": "Anant Chaturdashi",
+            "col2Sub": "Closing Parvakal",
+            "col3": "05:00 - 20:00",
+            "col4": "Moderate",
+            "statusVariant": "moderate",
+            "col5": "All Nashik Ghats"
+          }
+        ],
+        "note": "On Amrit Snan mornings, main ghats are reserved for Akhada processions. Families seeking calm waters should bathe on Parvakal days or after midday."
+      },
+      {
+        "id": "major-ghats",
+        "number": "02",
+        "type": "list-cards",
+        "title": "Major Ghats: Capacity & Pilgrim Facilities",
+        "description": "Overview of primary bathing zones, hourly capacity, and on-site amenities.",
+        "items": [
+          {
+            "title": "Ramkund & Panchavati Ghat",
+            "badge": "Central Nashik",
+            "description": "Primary heritage bathing tank with highest footfall during Vaishnava processions.",
+            "primaryStat": "1.2 Lakh / hr",
+            "secondaryStat": "3.0 km from Tapovan Hub",
+            "tags": [
+              "Changing Rooms",
+              "Medical Aid Post",
+              "Lost & Found Desk"
+            ]
+          },
+          {
+            "title": "Goda Park & Sadhugram Ghat",
+            "badge": "Wide Steps",
+            "description": "Broad concrete steps ideal for elderly pilgrims and families with children.",
+            "primaryStat": "95,000 / hr",
+            "secondaryStat": "1.8 km from Panchavati Depot",
+            "tags": [
+              "Wheelchair Ramps",
+              "Drinking Water",
+              "Cloakroom"
+            ]
+          },
+          {
+            "title": "Tapovan & Kapila Sangam",
+            "badge": "East Bank",
+            "description": "Adjacent to akhada camps with shaded waiting pavilions and steady water flow.",
+            "primaryStat": "70,000 / hr",
+            "secondaryStat": "1.2 km from Tapovan Camp",
+            "tags": [
+              "Shaded Shelters",
+              "Mobile Toilets",
+              "Charging Kiosks"
+            ]
+          },
+          {
+            "title": "Kushavarta Kund",
+            "badge": "Trimbakeshwar",
+            "description": "Sacred source tank 30 km west of Nashik, primary bathing site for Shaiva Akhadas.",
+            "primaryStat": "60,000 / hr",
+            "secondaryStat": "2.4 km from Trimbak Stand",
+            "tags": [
+              "Queue Barriers",
+              "Ambulance Bay"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "snan-protocol",
+        "number": "03",
+        "type": "comparison",
+        "columns": [
+          {
+            "variant": "positive",
+            "title": "Recommended Snan Protocol",
+            "items": [
+              "Arrive at shuttle drop-off at least 90 minutes before your target bathing slot.",
+              "Keep elders and children wearing QR safety wristbands with an offline contact card.",
+              "Use designated one-way entry and exit bridges marked by colour flags.",
+              "Carry a waterproof pouch for ID, phone, and small-denomination cash.",
+              "Pre-set a family meeting landmark outside the ghat perimeter."
+            ]
+          },
+          {
+            "variant": "negative",
+            "title": "Restricted at Ghats",
+            "items": [
+              "Single-use plastic bags, soap bars, and shampoo sachets inside the river zone.",
+              "Heavy suitcases or wheeled trolleys inside pedestrian-only ghat corridors.",
+              "Private four-wheelers within the inner 3 km cordon on Amrit Snan days.",
+              "Drones, tripods, and bulky camera rigs without prior police clearance.",
+              "Gold jewellery or excess cash; leave valuables locked at your hotel."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "shuttle-hubs",
+        "number": "04",
+        "type": "route-grid",
+        "title": "Shuttle Hubs & Walking Corridors",
+        "description": "Expected pedestrian distances from outer shuttle drop-off points to each main ghat.",
+        "items": [
+          {
+            "title": "Tapovan Hub → Ramkund",
+            "subtitle": "Via Panchavati Karanja",
+            "distance": "3.0 km",
+            "duration": "~38 min walk"
+          },
+          {
+            "title": "Panchavati Depot → Goda Ghat",
+            "subtitle": "Via Gadge Maharaj Bridge",
+            "distance": "1.8 km",
+            "duration": "~22 min walk"
+          },
+          {
+            "title": "Trimbak Stand → Kushavarta",
+            "subtitle": "Via Main Temple Road",
+            "distance": "2.4 km",
+            "duration": "~30 min walk"
+          },
+          {
+            "title": "Dwarka Circle → Kapila Ghat",
+            "subtitle": "Via East Ring Corridor",
+            "distance": "3.2 km",
+            "duration": "~40 min walk"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "Nashik Kumbh 2027",
+      "First Timer",
+      "Pilgrim Guide"
+    ],
+    "quickRefTitle": "Quick Reference",
+    "quickRef": [
+      {
+        "label": "Peak Season",
+        "value": "Aug - Sep 2027"
+      },
+      {
+        "label": "Best Snan Time",
+        "value": "06:00 - 09:00"
+      },
+      {
+        "label": "Avg Walk",
+        "value": "2.5 - 4.0 km"
+      },
+      {
+        "label": "Emergency",
+        "value": "112 / 108"
+      }
+    ],
+    "promoCard": {
+      "eyebrow": "Safety Essential",
+      "title": "Family QR Safety Band",
+      "description": "Keep elders and children traceable across crowded ghat sectors with a waterproof QR wristband.",
+      "buttonText": "Request QR Band",
+      "buttonHref": "/contact"
+    },
+    "supportCard": {
+      "title": "Need help planning?",
+      "description": "Message our Nashik desk on WhatsApp for stays, transport, or ghat guidance.",
+      "buttonText": "Chat on WhatsApp",
+      "buttonHref": "https://wa.me/910000000000"
+    }
+  },
+  {
+    "slug": "what-to-pack-for-kumbh-mela",
+    "title": "What to Pack for the Kumbh Mela: A Practical Checklist",
+    "excerpt": "Monsoon season, long walks and huge crowds. Here is a tested packing list for the Nashik Simhastha.",
+    "category": "Tips",
+    "date": "2026-11-05",
+    "readMins": 5,
+    "image": "/images/ghats/goda-park-ghat.jpg",
+    "tocTitle": "In This Checklist",
+    "heroImage": {
+      "src": "/images/ghats/goda-park-ghat.jpg",
+      "alt": "Pilgrims preparing for the monsoon Kumbh Mela at Nashik ghats",
+      "caption": "Preparing for rain showers and 2-4 km walks between shuttle hubs and the sacred ghats."
+    },
+    "callout": {
+      "icon": "lightbulb",
+      "title": "Before you zip your bag",
+      "description": "Carry only what fits in a lightweight, water-resistant daypack. On Amrit Snan days, vehicle restrictions mean you may walk several kilometres on foot."
+    },
+    "sections": [
+      {
+        "id": "documents-money",
+        "number": "01",
+        "type": "checklist",
+        "icon": "fileText",
+        "title": "Documents and money",
+        "description": "Original photo ID plus a photocopy, booking confirmations (offline copies), a small amount of cash in small notes, and UPI apps set up on your phone.",
+        "items": [
+          "Original photo ID & photocopy",
+          "Offline hotel & train confirmations",
+          "Small denomination cash notes",
+          "UPI app tested & active"
+        ]
+      },
+      {
+        "id": "holy-dip",
+        "number": "02",
+        "type": "checklist",
+        "icon": "droplets",
+        "title": "For the holy dip",
+        "description": "Modest clothes that are comfortable to bathe in, a quick-dry towel, a dry change of clothes in a plastic bag, and slip-resistant sandals.",
+        "items": [
+          "Modest quick-dry bathing clothes",
+          "Microfiber quick-dry towel",
+          "Dry change of clothes + wet pouch",
+          "Slip-resistant river sandals"
+        ]
+      },
+      {
+        "id": "monsoon-essentials",
+        "number": "03",
+        "type": "checklist",
+        "icon": "cloudRain",
+        "title": "Monsoon essentials",
+        "description": "The 2027 Amrit Snans fall in the monsoon. Carry a compact umbrella or poncho, a waterproof phone pouch and a spare pair of socks.",
+        "items": [
+          "Compact umbrella or rain poncho",
+          "Waterproof phone pouch",
+          "Spare pair of quick-dry socks"
+        ]
+      },
+      {
+        "id": "health-kit",
+        "number": "04",
+        "type": "checklist",
+        "icon": "medical",
+        "title": "Health kit",
+        "description": "Your regular medicines with prescriptions, ORS sachets, a basic first-aid kit, hand sanitiser, masks for crowded areas and mosquito repellent.",
+        "items": [
+          "Regular medicines & prescriptions",
+          "ORS sachets & basic first-aid",
+          "Hand sanitiser & crowd masks",
+          "Mosquito repellent cream"
+        ]
+      },
+      {
+        "id": "safety-items",
+        "number": "05",
+        "type": "checklist",
+        "icon": "shield",
+        "title": "Safety",
+        "description": "A fully charged phone, a power bank, an emergency contact card in each pocket, and QR safety bands for children and elders.",
+        "items": [
+          "Fully charged phone & power bank",
+          "Emergency contact card in pockets",
+          "QR safety bands for children & elders"
+        ]
+      }
+    ],
+    "tags": [
+      "Packing",
+      "Monsoon Kumbh",
+      "Safety"
+    ],
+    "promoCard": {
+      "eyebrow": "Pilgrim Safety",
+      "title": "Travelling with elders or children?",
+      "description": "Order waterproof QR safety bands linked to your emergency contact number before arriving at the ghats.",
+      "buttonText": "Request a QR Band",
+      "buttonHref": "/contact"
+    },
+    "supportCard": {
+      "title": "Need help planning?",
+      "description": "Message our Nashik desk on WhatsApp for stays, transport, or ghat guidance.",
+      "buttonText": "Chat on WhatsApp",
+      "buttonHref": "https://wa.me/910000000000"
+    }
+  },
+  {
+    "slug": "trimbakeshwar-darshan-guide",
+    "title": "Trimbakeshwar Darshan Guide: Jyotirlinga, Kushavarta and Pujas",
+    "excerpt": "How to plan darshan at Trimbakeshwar Jyotirlinga during the Simhastha, and which pujas pilgrims perform there.",
+    "category": "Temples",
+    "date": "2026-10-28",
+    "readMins": 6,
+    "image": "/images/attractions/trimbakeshwar-temple.jpg",
+    "tocTitle": "Darshan Guide",
+    "metrics": [
+      {
+        "label": "From Nashik",
+        "value": "28 km",
+        "subtext": "~50 min drive",
+        "icon": "mapPin"
+      },
+      {
+        "label": "Temple Opens",
+        "value": "05:30 AM",
+        "subtext": "Till 09:00 PM",
+        "icon": "clock"
+      },
+      {
+        "label": "Shaiva Amrit Snan",
+        "value": "12 Sep 2027",
+        "subtext": "Kushavarta Tirtha",
+        "icon": "calendar"
+      },
+      {
+        "label": "Recommended Time",
+        "value": "3 - 4 hrs",
+        "subtext": "Darshan + Tank",
+        "icon": "footprints"
+      }
+    ],
+    "callout": {
+      "icon": "lightbulb",
+      "title": "Dress code & timing note",
+      "description": "Traditional Indian attire is required for Garbhagriha entry. On the Shaiva Amrit Snan day (12 September 2027), Kushavarta access is reserved for akhadas first."
+    },
+    "sections": [
+      {
+        "id": "temple-highlights",
+        "number": "01",
+        "type": "list-cards",
+        "title": "Key Sacred Sites at Trimbakeshwar",
+        "description": "Important stops to include in your Trimbakeshwar pilgrimage itinerary.",
+        "items": [
+          {
+            "title": "Trimbakeshwar Jyotirlinga",
+            "badge": "Main Temple",
+            "description": "One of the twelve Jyotirlingas of Lord Shiva, featuring a unique three-faced lingam representing Brahma, Vishnu, and Mahesh.",
+            "primaryStat": "2 - 5 hrs",
+            "secondaryStat": "Peak queue wait",
+            "tags": [
+              "Traditional Attire",
+              "No Phones Inside",
+              "Paid Darshan Pass"
+            ]
+          },
+          {
+            "title": "Kushavarta Tirtha",
+            "badge": "Sacred Tank",
+            "description": "The sacred stone tank where the Godavari is believed to re-emerge. Pilgrims take a holy dip here before temple darshan.",
+            "primaryStat": "500 m",
+            "secondaryStat": "From main temple",
+            "tags": [
+              "Shaiva Akhada Site",
+              "Changing Cabins",
+              "Morning Dip"
+            ]
+          },
+          {
+            "title": "Brahmagiri Hill",
+            "badge": "Godavari Origin",
+            "description": "Sacred hill rising behind the town where the Godavari originates, accessible via stone steps.",
+            "primaryStat": "750 Steps",
+            "secondaryStat": "Approx 1.5 hr climb",
+            "tags": [
+              "Scenic View",
+              "Early Morning",
+              "Carry Water"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "puja-details",
+        "number": "02",
+        "type": "category-grid",
+        "title": "Traditional Pujas Performed Here",
+        "description": "Book authorized local pandits in advance and confirm dakshina beforehand.",
+        "groups": [
+          {
+            "icon": "droplets",
+            "title": "Narayan Nagbali",
+            "items": [
+              "3-day traditional ritual",
+              "Performed inside temple town",
+              "Advance booking required",
+              "New white/traditional clothes"
+            ]
+          },
+          {
+            "icon": "shield",
+            "title": "Kaal Sarp Dosh",
+            "items": [
+              "2 - 3 hour morning puja",
+              "Performed by Vedic pandits",
+              "Requires early morning fast",
+              "All puja samagri provided"
+            ]
+          },
+          {
+            "icon": "fileText",
+            "title": "Tripindi Shraddha",
+            "items": [
+              "Ancestral peace ritual",
+              "Typically 2 hours duration",
+              "Performed near Kushavarta",
+              "Confirm dates with pandit"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "darshan-dos-donts",
+        "number": "03",
+        "type": "comparison",
+        "columns": [
+          {
+            "variant": "positive",
+            "title": "Darshan Do's",
+            "items": [
+              "Arrive before 06:00 AM for shorter morning queues.",
+              "Check the temple trust notice board for paid VIP darshan timings.",
+              "Store phones, wallets, and leather belts in authorised lockers."
+            ]
+          },
+          {
+            "variant": "negative",
+            "title": "Darshan Don'ts",
+            "items": [
+              "Do not carry cameras or mobile phones inside the inner courtyard.",
+              "Do not pay unverified touts promising instant entry.",
+              "Do not enter Kushavarta during reserved Akhada snan windows."
+            ]
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "Trimbakeshwar",
+      "Jyotirlinga",
+      "Kushavarta",
+      "Pujas"
+    ],
+    "quickRefTitle": "Temple Info",
+    "quickRef": [
+      {
+        "label": "Timings",
+        "value": "05:30 - 21:00"
+      },
+      {
+        "label": "Distance",
+        "value": "28 km from Nashik"
+      },
+      {
+        "label": "Main Tank",
+        "value": "Kushavarta Tirtha"
+      }
+    ],
+    "promoCard": {
+      "eyebrow": "Travel Desk",
+      "title": "Need a Nashik to Trimbak Cab?",
+      "description": "Pre-book verified local drivers with early-morning temple pickup and return.",
+      "buttonText": "Book Transport",
+      "buttonHref": "/contact"
+    },
+    "supportCard": {
+      "title": "Need puja guidance?",
+      "description": "Message our desk on WhatsApp for temple timings and verified travel info.",
+      "buttonText": "Chat on WhatsApp",
+      "buttonHref": "https://wa.me/910000000000"
+    }
+  },
+  {
+    "slug": "best-time-to-visit-nashik-during-simhastha",
+    "title": "Best Time to Visit Nashik During the Simhastha",
+    "excerpt": "Amrit Snan days, quieter parvakal days, or the weeks in between? How to choose the right time for your family.",
+    "category": "Planning",
+    "date": "2026-10-20",
+    "readMins": 4,
+    "image": "/images/ghats/ganga-ghat.jpg",
+    "tocTitle": "In This Guide",
+    "metrics": [
+      {
+        "label": "Main Window",
+        "value": "Aug - Sep",
+        "subtext": "Monsoon 2027",
+        "icon": "calendar"
+      },
+      {
+        "label": "Avg Temp",
+        "value": "22° - 28°C",
+        "subtext": "Pleasant & humid",
+        "icon": "thermometer"
+      },
+      {
+        "label": "Calmest Days",
+        "value": "Tue - Thu",
+        "subtext": "Non-snan weekdays",
+        "icon": "clock"
+      },
+      {
+        "label": "Extra Days",
+        "value": "2 - 3 Days",
+        "subtext": "For sightseeing",
+        "icon": "mapPin"
+      }
+    ],
+    "callout": {
+      "icon": "lightbulb",
+      "title": "Choose based on your group",
+      "description": "Solo travellers and photographers love the energy of Amrit Snan days, while families with seniors and young children usually prefer calmer parvakal weekdays."
+    },
+    "sections": [
+      {
+        "id": "window-comparison",
+        "number": "01",
+        "type": "category-grid",
+        "title": "Three Ways to Time Your Visit",
+        "description": "Pick the travel window that best matches your comfort and spiritual goals.",
+        "groups": [
+          {
+            "icon": "users",
+            "title": "For Full Experience",
+            "items": [
+              "Target Amrit Snan dates",
+              "Witness Akhada processions",
+              "Arrive a full day early",
+              "Prepare for heavy crowds"
+            ]
+          },
+          {
+            "icon": "shield",
+            "title": "For Families & Elders",
+            "items": [
+              "Choose Parvakal bathing days",
+              "Or pick mid-week dates",
+              "Calmer, safer ghat access",
+              "Easier local transport"
+            ]
+          },
+          {
+            "icon": "mapPin",
+            "title": "For Sightseeing",
+            "items": [
+              "Add 2 - 3 extra days",
+              "Visit Panchavati & Pandavleni",
+              "Explore Anjaneri & vineyards",
+              "Schedule away from snan days"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sightseeing-distances",
+        "number": "02",
+        "type": "route-grid",
+        "title": "Popular Nearby Add-On Trips",
+        "description": "Estimated driving distances from central Nashik for post-snan sightseeing.",
+        "items": [
+          {
+            "title": "Nashik → Trimbakeshwar",
+            "subtitle": "Jyotirlinga Temple",
+            "distance": "28 km",
+            "duration": "~50 min drive"
+          },
+          {
+            "title": "Nashik → Pandavleni Caves",
+            "subtitle": "Ancient Rock-Cut Caves",
+            "distance": "8 km",
+            "duration": "~20 min drive"
+          },
+          {
+            "title": "Nashik → Anjaneri Hill",
+            "subtitle": "Birthplace of Lord Hanuman",
+            "distance": "20 km",
+            "duration": "~40 min drive"
+          },
+          {
+            "title": "Nashik → Sula Vineyards",
+            "subtitle": "Lakeside & Tasting",
+            "distance": "12 km",
+            "duration": "~25 min drive"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "Simhastha 2027",
+      "Best Time",
+      "Family Travel"
+    ],
+    "quickRefTitle": "Season Snapshot",
+    "quickRef": [
+      {
+        "label": "Weather",
+        "value": "Monsoon showers"
+      },
+      {
+        "label": "Pack",
+        "value": "Poncho & spare shoes"
+      },
+      {
+        "label": "Booking Lead",
+        "value": "3 - 6 months prior"
+      }
+    ],
+    "promoCard": {
+      "eyebrow": "Plan Ahead",
+      "title": "Need a Custom Family Itinerary?",
+      "description": "Get a day-by-day plan tailored for elders, kids, and preferred bathing dates.",
+      "buttonText": "Get Itinerary Help",
+      "buttonHref": "/contact"
+    },
+    "supportCard": {
+      "title": "Need help planning?",
+      "description": "Message our Nashik desk on WhatsApp for stays, transport, or route advice.",
+      "buttonText": "Chat on WhatsApp",
+      "buttonHref": "https://wa.me/910000000000"
+    }
+  }
+]

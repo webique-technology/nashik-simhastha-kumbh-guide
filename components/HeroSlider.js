@@ -1,55 +1,35 @@
-'use client';
+"use client";
 
-import { useEffect, useState } from 'react';
-import SmartImage from './SmartImage';
+import { useEffect, useState } from "react";
+import SmartImage from "./SmartImage";
+import { useLanguage } from "./LanguageContext";
 
-const slides = [
-  {
-    src: '/images/ghats/ramkund.jpg',
-    alt: 'Evening Goda Aarti at Ramkund on the Godavari, Nashik',
-    label: 'Ramkund, Nashik',
-  },
-  {
-    src: '/images/attractions/trimbakeshwar-temple.jpg',
-    alt: 'Trimbakeshwar Jyotirlinga temple',
-    label: 'Trimbakeshwar',
-  },
-  {
-    src: '/images/pages/kumbh-crowd.jpg',
-    alt: 'Akhada procession crossing a pontoon bridge at the Kumbh Mela',
-    label: 'Kumbh procession',
-  },
-  {
-    src: '/images/home/hero-ghat.jpg',
-    alt: 'Pilgrims beside a sacred river ghat',
-    label: 'Sacred ghats',
-  },
-  {
-    src: '/images/home/temple.jpg',
-    alt: 'A historic temple near Nashik',
-    label: 'Divine darshan',
-  },
-  {
-    src: '/images/home/ghat.jpg',
-    alt: 'Godavari river and pilgrimage destination',
-    label: 'Holy Godavari',
-  },
-  {
-    src: '/images/home/hill.jpg',
-    alt: 'Scenic Sahyadri hills near Nashik',
-    label: 'Sacred landscapes',
-  },
+const SLIDE_SRCS = [
+  "/images/ghats/ramkund.jpg",
+  "/images/attractions/trimbakeshwar-temple.jpg",
+  "/images/pages/kumbh-crowd.jpg",
+  "/images/home/hero-ghat.jpg",
+  "/images/home/temple.jpg",
+  "/images/home/ghat.jpg",
+  "/images/home/hill.jpg",
 ];
 
 export default function HeroSlider() {
+  const { t } = useLanguage();
   const [active, setActive] = useState(0);
+
+  const slides = SLIDE_SRCS.map((src, i) => ({
+    src,
+    alt: t(`heroSlider.slides.${i}.alt`),
+    label: t(`heroSlider.slides.${i}.label`),
+  }));
 
   useEffect(() => {
     const timer = window.setInterval(() => {
       setActive((current) => (current + 1) % slides.length);
     }, 5000);
     return () => window.clearInterval(timer);
-  }, []);
+  }, [slides.length]);
 
   const showPrevious = () => {
     setActive((current) => (current - 1 + slides.length) % slides.length);
@@ -60,12 +40,16 @@ export default function HeroSlider() {
   };
 
   return (
-    <div className="hero-slider" aria-roledescription="carousel" aria-label="Nashik pilgrimage highlights">
+    <div
+      className="hero-slider"
+      aria-roledescription="carousel"
+      aria-label={t("heroSlider.aria")}
+    >
       <div className="hero__photo-main">
         {slides.map((slide, index) => (
           <div
             key={slide.src}
-            className={`hero-slider__slide ${index === active ? 'is-active' : ''}`}
+            className={`hero-slider__slide ${index === active ? "is-active" : ""}`}
             aria-hidden={index !== active}
           >
             <SmartImage
@@ -87,22 +71,35 @@ export default function HeroSlider() {
       </div>
 
       <div className="hero-slider__controls">
-        <button type="button" className="hero-slider__arrow" onClick={showPrevious} aria-label="Previous banner">
+        <button
+          type="button"
+          className="hero-slider__arrow"
+          onClick={showPrevious}
+          aria-label={t("heroSlider.prev")}
+        >
           ←
         </button>
-        <div className="hero-slider__dots" aria-label="Choose a banner">
+        <div className="hero-slider__dots" aria-label={t("heroSlider.choose")}>
           {slides.map((slide, index) => (
             <button
               type="button"
               key={slide.src}
-              className={index === active ? 'is-active' : ''}
+              className={index === active ? "is-active" : ""}
               onClick={() => setActive(index)}
-              aria-label={`Show banner ${index + 1}: ${slide.label}`}
-              aria-current={index === active ? 'true' : undefined}
+              aria-label={t("heroSlider.showBanner", {
+                index: index + 1,
+                label: slide.label,
+              })}
+              aria-current={index === active ? "true" : undefined}
             />
           ))}
         </div>
-        <button type="button" className="hero-slider__arrow" onClick={showNext} aria-label="Next banner">
+        <button
+          type="button"
+          className="hero-slider__arrow"
+          onClick={showNext}
+          aria-label={t("heroSlider.next")}
+        >
           →
         </button>
       </div>

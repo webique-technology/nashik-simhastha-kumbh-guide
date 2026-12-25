@@ -1,44 +1,54 @@
-'use client';
+"use client";
 
-import { useState } from 'react';
+import { useState } from "react";
+import { useLanguage } from "./LanguageContext";
 
 /**
  * Generic enquiry form. Posts to /api/lead.
  * fields: [{ name, label, type?, required?, options?, placeholder? }]
  */
-export default function LeadForm({ type, subject, fields, submitLabel = 'Send Enquiry', successText }) {
-  const [status, setStatus] = useState('idle'); // idle | sending | done | error
-  const [error, setError] = useState('');
+export default function LeadForm({
+  type,
+  subject,
+  fields,
+  submitLabel,
+  successText,
+}) {
+  const { locale, t } = useLanguage();
+  const [status, setStatus] = useState("idle"); // idle | sending | done | error
+  const [error, setError] = useState("");
 
   const onSubmit = async (e) => {
     e.preventDefault();
-    setStatus('sending');
-    setError('');
+    setStatus("sending");
+    setError("");
     const form = new FormData(e.currentTarget);
     const body = Object.fromEntries(form.entries());
     body.type = type;
-    body.subject = subject || '';
+    body.subject = subject || "";
+    body.locale = locale;
     try {
-      const res = await fetch('/api/lead', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+      const res = await fetch("/api/lead", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
         body: JSON.stringify(body),
       });
       const json = await res.json();
-      if (!res.ok || !json.ok) throw new Error(json.error || 'Something went wrong');
-      setStatus('done');
+      if (!res.ok || !json.ok)
+        throw new Error(json.error || t("leadForm.errorGeneric"));
+      setStatus("done");
       e.currentTarget.reset();
     } catch (err) {
-      setError(err.message || 'Something went wrong');
-      setStatus('error');
+      setError(err.message || t("leadForm.errorGeneric"));
+      setStatus("error");
     }
   };
 
-  if (status === 'done') {
+  if (status === "done") {
     return (
       <div className="form-success" role="status">
-        <strong>Thank you!</strong>
-        <p>{successText || 'We have received your request and will contact you shortly.'}</p>
+        <strong>{t("leadForm.thankYou")}</strong>
+        <p>{successText || t("leadForm.defaultSuccess")}</p>
       </div>
     );
   }
@@ -59,12 +69,23 @@ export default function LeadForm({ type, subject, fields, submitLabel = 'Send En
             {f.label}
             {f.required && <span aria-hidden="true"> *</span>}
           </label>
-          {f.type === 'textarea' ? (
-            <textarea id={`f-${type}-${f.name}`} name={f.name} rows={4} required={f.required} placeholder={f.placeholder} />
-          ) : f.type === 'select' ? (
-            <select id={`f-${type}-${f.name}`} name={f.name} required={f.required} defaultValue="">
+          {f.type === "textarea" ? (
+            <textarea
+              id={`f-${type}-${f.name}`}
+              name={f.name}
+              rows={4}
+              required={f.required}
+              placeholder={f.placeholder}
+            />
+          ) : f.type === "select" ? (
+            <select
+              id={`f-${type}-${f.name}`}
+              name={f.name}
+              required={f.required}
+              defaultValue=""
+            >
               <option value="" disabled>
-                Select
+                {t("leadForm.selectPlaceholder")}
               </option>
               {f.options.map((o) => (
                 <option key={o} value={o}>
@@ -76,22 +97,28 @@ export default function LeadForm({ type, subject, fields, submitLabel = 'Send En
             <input
               id={`f-${type}-${f.name}`}
               name={f.name}
-              type={f.type || 'text'}
+              type={f.type || "text"}
               required={f.required}
               placeholder={f.placeholder}
-              inputMode={f.type === 'tel' ? 'tel' : undefined}
+              inputMode={f.type === "tel" ? "tel" : undefined}
             />
           )}
         </div>
       ))}
 
-      {status === 'error' && (
+      {status === "error" && (
         <p className="form-error" role="alert">
           {error}
         </p>
       )}
-      <button type="submit" className="btn btn--primary btn--block" disabled={status === 'sending'}>
-        {status === 'sending' ? 'Sending…' : submitLabel}
+      <button
+        type="submit"
+        className="btn btn--primary btn--block"
+        disabled={status === "sending"}
+      >
+        {status === "sending"
+          ? t("leadForm.sending")
+          : submitLabel || t("leadForm.defaultSubmit")}
       </button>
     </form>
   );

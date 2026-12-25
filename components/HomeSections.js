@@ -13,7 +13,7 @@ import HeroSlider from "./HeroSlider";
 import { AttractionCard, GhatCard } from "./Cards";
 import PostCard from "./PostCard";
 import { Counter } from "./ui/counter";
-import { AnimatedActionBtn } from "./ui/Buttons";
+import { useLanguage } from "./LanguageContext";
 
 /* ---------------- HERO ---------------- */
 function HeroBackdrop() {
@@ -58,14 +58,7 @@ function HeroBackdrop() {
 }
 
 export function HeroSection({ sponsors = [] }) {
-  const chips = [
-    ["Amrit Snan Dates", "/kumbh-mela-dates"],
-    ["Hotels", "/services/hotel"],
-    ["Pandit", "/services/pandit-in-nashik"],
-    ["Pooja Ghats", "/ghats"],
-    ["How to Reach", "/how-to-reach"],
-    ["FAQs", "/faq"],
-  ];
+  const { t } = useLanguage();
   return (
     <section className="hero" id="top">
       <HeroBackdrop />
@@ -73,52 +66,37 @@ export function HeroSection({ sponsors = [] }) {
       <div className="container hero__inner">
         <div className="hero__content">
           <Reveal y={16}>
-            <span className="badge">
-              Simhastha Kumbh · Amrit Snan: August – September 2027
-            </span>
+            <span className="badge">{t("hero.badge")}</span>
           </Reveal>
           <Reveal y={16} delay={0.08}>
             <p className="hero__deva" lang="mr">
-              नाशिक कुंभमेळा २०२७
+              {t("hero.deva")}
             </p>
           </Reveal>
           <Reveal y={24} delay={0.14}>
-            <h1 className="hero__title">Nashik Kumbh Mela 2027</h1>
+            <h1 className="hero__title">{t("hero.title")}</h1>
           </Reveal>
           <Reveal y={24} delay={0.22}>
-            <p className="hero__lead">
-              A once-in-twelve-years confluence of faith, fire and the sacred
-              Godavari. Plan your pilgrimage with verified stays, trusted guides
-              and the city&apos;s most complete spiritual directory.
-            </p>
+            <p className="hero__lead">{t("hero.lead")}</p>
           </Reveal>
           <Reveal y={24} delay={0.3}>
             <SearchBar />
-            {/* <div className="chips">
-              {chips.map(([label, href]) => (
-                <Link key={label} href={href} className="chip">
-                  {label}
-                </Link>
-              ))}
-            </div> */}
           </Reveal>
         </div>
-        {/* <Reveal className="hero__photo" y={18} delay={0.24}>
-          <HeroSlider />
-        </Reveal> */}
       </div>
     </section>
   );
 }
 
-/* ---------------- SPONSORS (looping strip, like the reference) ---------------- */
+/* ---------------- SPONSORS ---------------- */
 export function SponsorStrip({ sponsors = [] }) {
+  const { t } = useLanguage();
   if (!sponsors.length) return null;
   const loop = [...sponsors, ...sponsors, ...sponsors, ...sponsors];
   return (
-    <div className="sponsor-strip" aria-label="Sponsors">
+    <div className="sponsor-strip" aria-label={t("home.sponsorsAria")}>
       <div className="container sponsor-strip__inner">
-        <span className="sponsor-strip__label">Sponsored by</span>
+        <span className="sponsor-strip__label">{t("home.sponsoredBy")}</span>
         <div className="sponsor-strip__track">
           <div className="sponsor-strip__move">
             {loop.map((s, i) => (
@@ -139,20 +117,21 @@ export function SponsorStrip({ sponsors = [] }) {
 
 /* ---------------- QUICK NAV + TICKER ---------------- */
 export function QuickNav() {
+  const { t } = useLanguage();
   const items = [
-    ["Services", "#categories"],
-    ["Amrit Snan Dates", "#snan"],
-    ["About Kumbh", "#about"],
-    ["Attractions", "#attractions"],
-    ["Pooja Ghats", "#ghats"],
-    ["Plan Your Visit", "#plan"],
-    ["QR Safety Band", "#qr"],
-    ["FAQ", "#faq"],
+    [t("home.quickNav.services"), "#categories"],
+    [t("home.quickNav.snan"), "#snan"],
+    [t("home.quickNav.about"), "#about"],
+    [t("home.quickNav.attractions"), "#attractions"],
+    [t("home.quickNav.ghats"), "#ghats"],
+    [t("home.quickNav.plan"), "#plan"],
+    [t("home.quickNav.qr"), "#qr"],
+    [t("home.quickNav.faq"), "#faq"],
   ];
   return (
-    <nav className="quicknav" aria-label="Jump to section">
+    <nav className="quicknav" aria-label={t("home.quickNavAria")}>
       <div className="container quicknav__inner">
-        <span className="quicknav__label">Jump to</span>
+        <span className="quicknav__label">{t("home.jumpTo")}</span>
         {items.map(([label, href]) => (
           <a key={href} href={href}>
             {label}
@@ -164,31 +143,27 @@ export function QuickNav() {
 }
 
 export function Ticker({ snan }) {
+  const { t } = useLanguage();
   const dates = snan
     .map((s) => `${s.display} ${s.month.split(" ")[0].slice(0, 3)}`)
     .join(", ");
-  const items = [
-    "Simhastha Kumbh Mela 2027 at Nashik & Trimbakeshwar",
-    `Amrit Snan dates: ${dates} 2027`,
-    "Sacred ghats: Ramkund, Kapila, Ram Ghat, Tapovan, Goda Park and more",
-    "Free QR safety wristbands for every family member",
-    "Emergency 112 · Ambulance 108 · Tourist Helpline 1363",
-    "Trimbakeshwar Jyotirlinga · Panchavati · Kalaram Mandir",
-    "Verified hotels, pandits and travel services listed on this portal",
-  ];
+  const rawItems = t("home.tickerItems");
+  const items = Array.isArray(rawItems)
+    ? rawItems.map((line) => line.replace("{dates}", dates))
+    : [];
   const line = (
     <span>
-      {items.map((t, i) => (
+      {items.map((text, i) => (
         <span key={i}>
-          {t}
+          {text}
           <em aria-hidden="true">✦</em>
         </span>
       ))}
     </span>
   );
   return (
-    <div className="ticker" role="region" aria-label="Updates">
-      <span className="ticker__tag">UPDATES</span>
+    <div className="ticker" role="region" aria-label={t("home.updatesAria")}>
+      <span className="ticker__tag">{t("home.updatesTag")}</span>
       <div className="ticker__track">
         <div className="ticker__move">
           {line}
@@ -199,16 +174,17 @@ export function Ticker({ snan }) {
   );
 }
 
-/* ---------------- 01 LISTING CATEGORIES (flat photo tiles, like the reference) ---------------- */
+/* ---------------- 01 LISTING CATEGORIES ---------------- */
 export function CategoryGroups({ groups }) {
+  const { t } = useLanguage();
   const categories = groups.flatMap((g) => g.categories);
   return (
     <section id="categories" className="section section--cream">
       <div className="container">
         <SectionHeading
-          eyebrow="01 · Plan Every Detail"
-          title="Explore Listing Categories"
-          text="From luxury hotels to humble dharamshalas, certified pandits to medical aid: every service a pilgrim needs, verified and in one place."
+          eyebrow={t("home.categories.eyebrow")}
+          title={t("home.categories.title")}
+          text={t("home.categories.text")}
         />
         <div className="cat-grid">
           {categories.map((c, i) => (
@@ -217,23 +193,31 @@ export function CategoryGroups({ groups }) {
                 <Link
                   href={`/services/${c.slug}`}
                   className="cat-tile"
-                  aria-label={`${c.name}: browse listings`}
+                  aria-label={t("home.categories.tileAria", { name: c.name })}
                 >
                   <SmartImage
                     src={c.image}
-                    alt={`${c.name} for Nashik Kumbh Mela`}
+                    alt={t("home.categories.tileAlt", { name: c.name })}
                     fallback="/images/home/service.jpg"
                     ratio="auto"
                     sizes="(max-width: 768px) 50vw, 240px"
                   />
-                  <span className="cat-tile__icon icon-absolute" aria-hidden="true">
+                  <span
+                    className="cat-tile__icon icon-absolute"
+                    aria-hidden="true"
+                  >
                     <Icon name={c.icon} size={24} />
                   </span>
                   <span className="cat-tile__text">
                     <span className="cat-tile__name">{c.name}</span>
                     <span className="cat-tile__bi">
-                      <span className="cat-tile__more">Browse listings →</span>
-                      <span className="cat-tile__icon icon-relative" aria-hidden="true">
+                      <span className="cat-tile__more">
+                        {t("home.categories.browse")}
+                      </span>
+                      <span
+                        className="cat-tile__icon icon-relative"
+                        aria-hidden="true"
+                      >
                         <Icon name={c.icon} size={24} />
                       </span>
                     </span>
@@ -244,9 +228,9 @@ export function CategoryGroups({ groups }) {
           ))}
         </div>
         <p className="center muted-p">
-          Do not see your service?{" "}
+          {t("home.categories.missingPrefix")}{" "}
           <Link href="/contact?subject=Business%20Listing">
-            List your business
+            {t("home.categories.missingLink")}
           </Link>
         </p>
       </div>
@@ -256,15 +240,16 @@ export function CategoryGroups({ groups }) {
 
 /* ---------------- 02 AMRIT SNAN ---------------- */
 export function SnanSection({ snan }) {
+  const { t } = useLanguage();
   return (
     <section id="snan" className="section section--cream">
       <div className="container">
         <SectionHeading
-          eyebrow="02 · Amrit Snan 2027"
-          title="Three Sacred Dates. Two Holy Cities."
+          eyebrow={t("home.snan.eyebrow")}
+          title={t("home.snan.title")}
         />
         <div className="countdown-wrap">
-          <p className="countdown-label">Countdown to the first Amrit Snan</p>
+          <p className="countdown-label">{t("home.snan.countdownLabel")}</p>
           <Countdown target={`${snan[0].start}T00:00:00+05:30`} />
         </div>
         <div className="grid grid--3">
@@ -280,7 +265,7 @@ export function SnanSection({ snan }) {
                           ? "/images/home/temple.jpg"
                           : "/images/home/hero-ghat.jpg"
                     }
-                    alt={`${s.label} Amrit Snan at Nashik Kumbh Mela 2027`}
+                    alt={t("home.snan.imgAlt", { label: s.label })}
                     fallback="/images/placeholders/ghat.svg"
                     ratio="16 / 7"
                     sizes="(max-width: 768px) 100vw, 380px"
@@ -298,8 +283,8 @@ export function SnanSection({ snan }) {
           ))}
         </div>
         <p className="center muted-p">
-          Always confirm dates with the official Kumbh authority before
-          travelling. <Link href="/amrit-snan">Full schedule and tips</Link>
+          {t("home.snan.confirmNote")}{" "}
+          <Link href="/amrit-snan">{t("home.snan.fullSchedule")}</Link>
         </p>
       </div>
     </section>
@@ -308,54 +293,33 @@ export function SnanSection({ snan }) {
 
 /* ---------------- 03 ABOUT ---------------- */
 export function AboutSection() {
+  const { t } = useLanguage();
   return (
     <section id="about" className="section section--peach">
       <div className="container about">
         <Reveal className="about__text">
-          <p className="eyebrow">03 · Your Local Guide to Kumbh 2027</p>
-          <h2 className="h2">Where Heaven Touches the Godavari</h2>
-          <p>
-            The Nashik Kumbh Mela 2027, known as <em>Simhastha</em> because
-            Jupiter enters the Leo (Simha) zodiac, is one of the four great
-            Kumbh gatherings of India. Held once every twelve years on the banks
-            of the holy Godavari, it turns Nashik and Trimbakeshwar into a
-            glowing constellation of saffron, sacred fire and ancient chants.
-          </p>
-          <p>
-            According to scripture, when the celestial pot of <em>Amrit</em> was
-            carried across the heavens, four drops fell to earth: Prayagraj,
-            Haridwar, Ujjain and Nashik. Bathing in the Godavari during this
-            auspicious window is believed to liberate the soul from the cycle of
-            birth and death.
-          </p>
+          <p className="eyebrow">{t("home.about.eyebrow")}</p>
+          <h2 className="h2">{t("home.about.title")}</h2>
+          <p>{t("home.about.p1")}</p>
+          <p>{t("home.about.p2")}</p>
           <Link href="/about-kumbh" className="btn btn--primary">
-            Read More
+            {t("home.about.readMore")}
           </Link>
-          {/* <AnimatedActionBtn
-            as={Link}
-            href="/about-kumbh"
-            BtnTitle="Read More"
-          /> */}
         </Reveal>
         <Reveal className="about__visual" delay={0.1}>
-          {/* <div className="about__arch">
-            <KalashViewerLoader />
-          </div> */}
           <div className="about-sec-card-grid">
-            {/* Card 1: Image Card */}
             <div className="about-sec-card image-card">
               <img
                 src="/images/home/ram-kunda.webp"
-                alt="Ramkund Ghat during Nashik Kumbh Mela"
+                alt={t("home.about.card1Alt")}
                 className="card-bg-img"
               />
               <div className="image-card-overlay">
                 <span className="overlay-dot" aria-hidden="true" />
-                <span>Ramkund · Holy Godavari</span>
+                <span>{t("home.about.card1Label")}</span>
               </div>
             </div>
 
-            {/* Card 2: Orange / Saffron Highlight Card */}
             <div className="about-sec-card accent-card">
               <div className="card-header">
                 <div className="card-icon">
@@ -369,31 +333,27 @@ export function AboutSection() {
                   </svg>
                 </div>
                 <div className="card-header-text">
-                  <h4 className="card-title">Once Every 12 Years</h4>
-                  <span className="card-subtitle">Simhastha Alignment</span>
+                  <h4 className="card-title">{t("home.about.card2Title")}</h4>
+                  <span className="card-subtitle">
+                    {t("home.about.card2Sub")}
+                  </span>
                 </div>
               </div>
-
-              <p className="card-desc">
-                Held when Jupiter enters Leo (Simha), uniting Nashik and
-                Trimbakeshwar in sacred devotion.
-              </p>
-
+              <p className="card-desc">{t("home.about.card2Desc")}</p>
               <div className="card-footer">
                 <a href="#about" className="card-pill-btn">
-                  Learn More
+                  {t("home.about.card2Btn")}
                 </a>
                 <a
                   href="#about"
                   className="card-circle-btn"
-                  aria-label="Learn more about Simhastha"
+                  aria-label={t("home.about.card2Aria")}
                 >
                   →
                 </a>
               </div>
             </div>
 
-            {/* Card 3: White Card */}
             <div className="about-sec-card light-card">
               <div className="card-header">
                 <div className="card-icon">
@@ -407,40 +367,36 @@ export function AboutSection() {
                   </svg>
                 </div>
                 <div className="card-header-text">
-                  <h4 className="card-title">The Sacred Amrit Drop</h4>
-                  <span className="card-subtitle">Four Blessed Sites</span>
+                  <h4 className="card-title">{t("home.about.card3Title")}</h4>
+                  <span className="card-subtitle">
+                    {t("home.about.card3Sub")}
+                  </span>
                 </div>
               </div>
-
-              <p className="card-desc">
-                One of four blessed earthly sites where a celestial drop of
-                Amrit fell.
-              </p>
-
+              <p className="card-desc">{t("home.about.card3Desc")}</p>
               <div className="card-footer">
                 <a href="/akhadas" className="card-pill-btn">
-                  Explore Sites
+                  {t("home.about.card3Btn")}
                 </a>
                 <a
                   href="/akhadas"
                   className="card-circle-btn"
-                  aria-label="Explore sacred sites"
+                  aria-label={t("home.about.card3Aria")}
                 >
                   →
                 </a>
               </div>
             </div>
 
-            {/* Card 4: Image Card */}
             <div className="about-sec-card image-card">
               <img
                 src="/images/home/Trimbakeshwar-Jyotirlinga.webp"
-                alt="Trimbakeshwar Temple and devotees"
+                alt={t("home.about.card4Alt")}
                 className="card-bg-img"
               />
               <div className="image-card-overlay">
                 <span className="overlay-dot" aria-hidden="true" />
-                <span>Trimbakeshwar · Jyotirlinga</span>
+                <span>{t("home.about.card4Label")}</span>
               </div>
             </div>
           </div>
@@ -452,40 +408,41 @@ export function AboutSection() {
 
 /* ---------------- 04 STORY ---------------- */
 export function StorySection() {
+  const { t } = useLanguage();
   const items = [
     {
       icon: "clock",
       image: "/images/pages/sadhus.jpg",
-      title: "What is Kumbh Mela?",
+      title: t("home.story.items.0.title"),
       href: "/what-is-kumbh-mela",
-      text: "The largest peaceful gathering on Earth: a confluence of faith, fire and the sacred rivers of Bharat.",
+      text: t("home.story.items.0.text"),
     },
     {
       icon: "book",
       image: "/images/pages/kumbh-crowd.jpg",
-      title: "The History of Kumbh Mela",
+      title: t("home.story.items.1.title"),
       href: "/history",
-      text: "A pilgrimage older than written memory, born of myth, carried by sadhus and renewed every twelve years.",
+      text: t("home.story.items.1.text"),
     },
     {
       icon: "waves",
       image: "/images/ghats/ramkund.jpg",
-      title: "Amrit Snan: Dates and Full Schedule",
+      title: t("home.story.items.2.title"),
       href: "/amrit-snan",
-      text: "The royal nectar bath. The precise celestial moments when bathing in the Godavari grants moksha. Three main dates, two sacred sites.",
+      text: t("home.story.items.2.text"),
     },
   ];
   return (
     <section id="story" className="section section--cream">
       <div className="container">
         <SectionHeading
-          eyebrow="04 · Understand the Kumbh"
-          title="Begin With the Story"
-          text="Before you plan the journey, know what you are walking into: what the Kumbh is, where it comes from, and the exact moments the river turns sacred."
+          eyebrow={t("home.story.eyebrow")}
+          title={t("home.story.title")}
+          text={t("home.story.text")}
         />
         <div className="grid grid--3">
           {items.map((it, i) => (
-            <Reveal key={it.title} delay={i * 0.1}>
+            <Reveal key={it.href} delay={i * 0.1}>
               <TiltCard className="tilt">
                 <Link href={it.href} className="story-card">
                   <SmartImage
@@ -502,7 +459,9 @@ export function StorySection() {
                     </span>
                     <h3>{it.title}</h3>
                     <p className="line-clamp-3">{it.text}</p>
-                    <span className="link-strong">Read more →</span>
+                    <span className="link-strong">
+                      {t("home.story.readMore")}
+                    </span>
                   </div>
                 </Link>
               </TiltCard>
@@ -516,13 +475,14 @@ export function StorySection() {
 
 /* ---------------- 05 ATTRACTIONS ---------------- */
 export function AttractionsSection({ items }) {
+  const { t } = useLanguage();
   return (
     <section id="attractions" className="section section--white">
       <div className="container">
         <SectionHeading
-          eyebrow="05 · Beyond the Mela"
-          title="Nashik's Timeless Attractions"
-          text="Sacred temples, hidden ghats, sun-drenched vineyards and Hanuman's birthplace, all within a short drive of the Mela grounds."
+          eyebrow={t("home.attractions.eyebrow")}
+          title={t("home.attractions.title")}
+          text={t("home.attractions.text")}
         />
         <div className="grid grid--3">
           {items.slice(0, 6).map((a, i) => (
@@ -533,7 +493,7 @@ export function AttractionsSection({ items }) {
         </div>
         <div className="center">
           <Link href="/attractions" className="btn btn--outline">
-            View All Attractions
+            {t("home.attractions.viewAll")}
           </Link>
         </div>
       </div>
@@ -543,13 +503,14 @@ export function AttractionsSection({ items }) {
 
 /* ---------------- 06 GHATS ---------------- */
 export function GhatsSection({ items }) {
+  const { t } = useLanguage();
   return (
     <section id="ghats" className="section section--cream">
       <div className="container">
         <SectionHeading
-          eyebrow="06 · Sacred Bathing Destinations"
-          title="Pooja Ghats at Nashik Kumbh Mela"
-          text="Discover the holiest ghats of the Godavari where pilgrims gather for sacred snan, rituals, deep daan and spiritual ceremonies during the divine Simhastha Kumbh Mela."
+          eyebrow={t("home.ghats.eyebrow")}
+          title={t("home.ghats.title")}
+          text={t("home.ghats.text")}
         />
         <div className="grid grid--2">
           {items.slice(0, 6).map((g, i) => (
@@ -560,7 +521,7 @@ export function GhatsSection({ items }) {
         </div>
         <div className="center">
           <Link href="/ghats" className="btn btn--outline">
-            View All Sacred Ghats
+            {t("home.ghats.viewAll")}
           </Link>
         </div>
       </div>
@@ -570,12 +531,9 @@ export function GhatsSection({ items }) {
 
 /* ---------------- 07 QR BAND ---------------- */
 export function QrSection() {
-  const tags = [
-    "Easy Identification",
-    "Family Safety",
-    "Emergency Support",
-    "100% Free",
-  ];
+  const { t } = useLanguage();
+  const rawTags = t("home.qr.tags");
+  const tags = Array.isArray(rawTags) ? rawTags : [];
   return (
     <section id="qr" className="section section--white">
       <div className="container">
@@ -613,20 +571,13 @@ export function QrSection() {
               />
             </svg>
             <div className="qr__content">
-              <span className="badge badge--light">
-                07 · Pilgrim Safety Initiative
-              </span>
-              <h2 className="h2">Get Free QR Safety Bands Before You Travel</h2>
-              <p>
-                Request free official QR wristbands for every member of your
-                family, delivered to your home. Designed to help families stay
-                connected, safe and easily traceable during the massive crowds
-                of Nashik Kumbh Mela 2027.
-              </p>
+              <span className="badge badge--light">{t("home.qr.badge")}</span>
+              <h2 className="h2">{t("home.qr.title")}</h2>
+              <p>{t("home.qr.text")}</p>
               <ul className="qr__tags">
-                {tags.map((t) => (
-                  <li key={t}>
-                    <Icon name="check" size={16} /> {t}
+                {tags.map((tag) => (
+                  <li key={tag}>
+                    <Icon name="check" size={16} /> {tag}
                   </li>
                 ))}
               </ul>
@@ -634,7 +585,7 @@ export function QrSection() {
                 href="/request-qr-band"
                 className="btn btn--primary btn--large"
               >
-                Request a QR Band
+                {t("home.qr.cta")}
               </Link>
             </div>
           </div>
@@ -646,12 +597,13 @@ export function QrSection() {
 
 /* ---------------- FAQ ---------------- */
 export function FaqSection({ faqs }) {
+  const { t } = useLanguage();
   return (
     <section id="faq" className="section section--cream">
       <div className="container container--narrow">
         <SectionHeading
-          eyebrow="08 · Good to Know"
-          title="Frequently Asked Questions"
+          eyebrow={t("home.faq.eyebrow")}
+          title={t("home.faq.title")}
         />
         <div className="faq">
           {faqs.map((f) => (
@@ -663,7 +615,7 @@ export function FaqSection({ faqs }) {
         </div>
         <div className="center">
           <Link href="/faq" className="btn btn--outline">
-            View All FAQs
+            {t("home.faq.viewAll")}
           </Link>
         </div>
       </div>
@@ -673,18 +625,19 @@ export function FaqSection({ faqs }) {
 
 /* ---------------- STATS BAND ---------------- */
 export function StatsBand() {
+  const { t } = useLanguage();
   const stats = [
-    [12, "Years between each Simhastha"],
-    [3, "Amrit Snan dates in 2027"],
-    [13, "Akhadas lead the processions"],
-    [12, "Sacred ghats on the Godavari"],
+    [12, t("home.stats.years")],
+    [3, t("home.stats.snan")],
+    [13, t("home.stats.akhadas")],
+    [12, t("home.stats.ghats")],
   ];
 
   return (
-    <section className="stats-band" aria-label="Kumbh at a glance">
+    <section className="stats-band" aria-label={t("home.stats.aria")}>
       <div className="container stats">
         {stats.map(([n, l], i) => (
-          <Reveal key={l} delay={i * 0.08} className="stat">
+          <Reveal key={i} delay={i * 0.08} className="stat">
             <span className="stat__num">
               <Counter to={n} />
               {i === 3 && n === 12 && "+"}
@@ -699,63 +652,24 @@ export function StatsBand() {
 
 /* ---------------- PLAN YOUR VISIT ---------------- */
 export function PlanSection() {
+  const { t } = useLanguage();
   const items = [
-    {
-      icon: "calendar",
-      title: "Kumbh Mela Dates",
-      text: "Amrit Snan schedule and calendar",
-      href: "/kumbh-mela-dates",
-    },
-    {
-      icon: "map",
-      title: "How to Reach",
-      text: "Train, flight, road and bus routes",
-      href: "/how-to-reach",
-    },
-    {
-      icon: "hotel",
-      title: "Where to Stay",
-      text: "Hotels, lodges and tent camps",
-      href: "/where-to-stay",
-    },
-    {
-      icon: "parking",
-      title: "Kumbh Parking",
-      text: "Parking hubs and shuttle buses",
-      href: "/kumbh-parking",
-    },
-    {
-      icon: "flag",
-      title: "The Akhadas",
-      text: "Saints who lead the royal bath",
-      href: "/akhadas",
-    },
-    {
-      icon: "pandit",
-      title: "Local Services",
-      text: "Pandits, cabs, food and hospitals",
-      href: "/local-services",
-    },
-    {
-      icon: "shield",
-      title: "Safety & Emergency",
-      text: "Helplines and crowd safety tips",
-      href: "/emergency",
-    },
-    {
-      icon: "book",
-      title: "Quick Guide",
-      text: "Your step-by-step planner",
-      href: "/quick-guide",
-    },
+    { icon: "calendar", key: "dates", href: "/kumbh-mela-dates" },
+    { icon: "map", key: "reach", href: "/how-to-reach" },
+    { icon: "hotel", key: "stay", href: "/where-to-stay" },
+    { icon: "parking", key: "parking", href: "/kumbh-parking" },
+    { icon: "flag", key: "akhadas", href: "/akhadas" },
+    { icon: "pandit", key: "services", href: "/local-services" },
+    { icon: "shield", key: "emergency", href: "/emergency" },
+    { icon: "book", key: "quickGuide", href: "/quick-guide" },
   ];
   return (
     <section id="plan" className="section section--peach">
       <div className="container">
         <SectionHeading
-          eyebrow="Plan Your Visit"
-          title="Everything You Need, One Tap Away"
-          text="Routes, stays, parking, safety and rituals: practical guides written by our local team in Nashik."
+          eyebrow={t("home.plan.eyebrow")}
+          title={t("home.plan.title")}
+          text={t("home.plan.text")}
         />
         <div className="plan-grid">
           {items.map((it, i) => (
@@ -765,8 +679,8 @@ export function PlanSection() {
                   <Icon name={it.icon} size={24} />
                 </span>
                 <span>
-                  <strong>{it.title}</strong>
-                  <span>{it.text}</span>
+                  <strong>{t(`home.plan.items.${it.key}.title`)}</strong>
+                  <span>{t(`home.plan.items.${it.key}.text`)}</span>
                 </span>
               </Link>
             </Reveal>
@@ -779,14 +693,15 @@ export function PlanSection() {
 
 /* ---------------- BLOG ---------------- */
 export function BlogSection({ posts = [] }) {
+  const { t } = useLanguage();
   if (!posts.length) return null;
   return (
     <section id="blog" className="section section--white">
       <div className="container">
         <SectionHeading
-          eyebrow="From the Blog"
-          title="Guides for Pilgrims"
-          text="Packing lists, darshan tips and planning advice for the Simhastha."
+          eyebrow={t("home.blog.eyebrow")}
+          title={t("home.blog.title")}
+          text={t("home.blog.text")}
         />
         <div className="grid grid--3">
           {posts.slice(0, 3).map((p, i) => (
@@ -797,7 +712,7 @@ export function BlogSection({ posts = [] }) {
         </div>
         <div className="center">
           <Link href="/blog" className="btn btn--outline">
-            Read the Blog
+            {t("home.blog.readBlog")}
           </Link>
         </div>
       </div>

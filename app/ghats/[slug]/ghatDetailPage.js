@@ -18,6 +18,7 @@ import {
   ArrowRight,
   Compass,
 } from "lucide-react";
+import { useLanguage } from "@/components/LanguageContext";
 import "../../../styles/GhatPages.scss";
 
 const ICON_MAP = {
@@ -40,11 +41,8 @@ const renderIcon = (name, className = "gd-icon", size = 18) => {
   return <IconComp className={className} size={size} />;
 };
 
-export default function GhatDetailPage({
-  ghat,
-  otherGhats = [],
-  totalGhats = 12,
-}) {
+export default function GhatDetailPage({ ghat, otherGhats = [], totalGhats = 12 }) {
+  const { t } = useLanguage();
   if (!ghat) return null;
 
   const mapsUrl = ghat.mapsQuery
@@ -54,9 +52,8 @@ export default function GhatDetailPage({
   return (
     <div className="gd-page">
       <div className="gd-container">
-        {/* Top Metrics Strip */}
         {ghat.metrics && ghat.metrics.length > 0 && (
-          <section className="gd-metrics-grid" aria-label="Ghat Quick Facts">
+          <section className="gd-metrics-grid" aria-label={t("ghatDetail.quickFactsAria")}>
             {ghat.metrics.map((metric, idx) => (
               <div key={idx} className="gd-metric-card">
                 <div className="gd-metric-content">
@@ -72,26 +69,19 @@ export default function GhatDetailPage({
           </section>
         )}
 
-        {/* Main 2-Column Layout */}
         <div className="gd-layout-grid">
-          {/* LEFT: Main Content Column */}
           <main className="gd-main-column">
-            {/* Overview / Heritage Section */}
             <section className="gd-card">
               <div className="gd-card-header">
                 <h2 className="gd-card-title">
-                  {ghat.overviewTitle || `About ${ghat.name}`}
+                  {ghat.overviewTitle || t("ghatDetail.aboutName", { name: ghat.name })}
                 </h2>
-                {ghat.badge && (
-                  <span className="gd-pill-badge">{ghat.badge}</span>
-                )}
+                {ghat.badge && <span className="gd-pill-badge">{ghat.badge}</span>}
               </div>
 
               <div className="gd-prose">
                 {Array.isArray(ghat.body) && ghat.body.length > 0 ? (
-                  ghat.body.map((paragraph, idx) => (
-                    <p key={idx}>{paragraph}</p>
-                  ))
+                  ghat.body.map((paragraph, idx) => <p key={idx}>{paragraph}</p>)
                 ) : (
                   <p>{ghat.summary}</p>
                 )}
@@ -105,47 +95,33 @@ export default function GhatDetailPage({
                   className="gd-btn gd-btn-primary"
                 >
                   <Navigation size={15} />
-                  <span>Get Directions</span>
+                  <span>{t("cards.getDirections")}</span>
                 </a>
                 <Link href="/amrit-snan" className="gd-btn gd-btn-outline">
-                  Amrit Snan dates
+                  {t("ghatDetail.amritSnanDates")}
                 </Link>
               </div>
             </section>
 
-            {/* Dynamic Sections */}
             {ghat.sections?.map((section, sIdx) => {
               const sectionKey = section.id || `section-${sIdx}`;
 
-              /* 1. Schedule / Order List (e.g. Amrit Snan Order & Sacred Rituals) */
               if (section.type === "schedule-list") {
                 return (
                   <section key={sectionKey} className="gd-card">
                     <div className="gd-card-header gd-card-header-stack">
                       <h2 className="gd-card-title">{section.title}</h2>
-                      {section.description && (
-                        <p className="gd-card-desc">{section.description}</p>
-                      )}
+                      {section.description && <p className="gd-card-desc">{section.description}</p>}
                     </div>
 
                     <div className="gd-schedule-list">
                       {section.items?.map((item, idx) => (
                         <div key={idx} className="gd-schedule-item">
                           <div className="gd-schedule-info">
-                            <strong className="gd-schedule-title">
-                              {item.title}
-                            </strong>
-                            {item.subtitle && (
-                              <span className="gd-schedule-sub">
-                                {item.subtitle}
-                              </span>
-                            )}
+                            <strong className="gd-schedule-title">{item.title}</strong>
+                            {item.subtitle && <span className="gd-schedule-sub">{item.subtitle}</span>}
                           </div>
-                          {item.time && (
-                            <span className="gd-schedule-time">
-                              {item.time}
-                            </span>
-                          )}
+                          {item.time && <span className="gd-schedule-time">{item.time}</span>}
                         </div>
                       ))}
                     </div>
@@ -153,35 +129,22 @@ export default function GhatDetailPage({
                 );
               }
 
-              /* 2. Nearby Places Grid (e.g. Panchavati Temple Circuit) */
               if (section.type === "nearby-grid") {
                 return (
                   <section key={sectionKey} className="gd-card">
                     <div className="gd-card-header gd-card-header-stack">
                       <h2 className="gd-card-title">{section.title}</h2>
-                      {section.description && (
-                        <p className="gd-card-desc">{section.description}</p>
-                      )}
+                      {section.description && <p className="gd-card-desc">{section.description}</p>}
                     </div>
 
                     <div className="gd-nearby-grid">
                       {section.items?.map((item, idx) => (
                         <div key={idx} className="gd-nearby-card">
                           <div className="gd-nearby-content">
-                            <strong className="gd-nearby-title">
-                              {item.title}
-                            </strong>
-                            {item.subtitle && (
-                              <span className="gd-nearby-sub">
-                                {item.subtitle}
-                              </span>
-                            )}
+                            <strong className="gd-nearby-title">{item.title}</strong>
+                            {item.subtitle && <span className="gd-nearby-sub">{item.subtitle}</span>}
                           </div>
-                          {item.distance && (
-                            <span className="gd-nearby-distance">
-                              {item.distance}
-                            </span>
-                          )}
+                          {item.distance && <span className="gd-nearby-distance">{item.distance}</span>}
                         </div>
                       ))}
                     </div>
@@ -189,15 +152,12 @@ export default function GhatDetailPage({
                 );
               }
 
-              /* 3. Amenities Grid (e.g. Accessibility & Family Amenities) */
               if (section.type === "amenity-grid") {
                 return (
                   <section key={sectionKey} className="gd-card">
                     <div className="gd-card-header gd-card-header-stack">
                       <h2 className="gd-card-title">{section.title}</h2>
-                      {section.description && (
-                        <p className="gd-card-desc">{section.description}</p>
-                      )}
+                      {section.description && <p className="gd-card-desc">{section.description}</p>}
                     </div>
 
                     <div className="gd-amenity-grid">
@@ -205,15 +165,9 @@ export default function GhatDetailPage({
                         <div key={idx} className="gd-amenity-card">
                           <div className="gd-amenity-head">
                             {renderIcon(item.icon, "gd-amenity-icon", 16)}
-                            <strong className="gd-amenity-title">
-                              {item.title}
-                            </strong>
+                            <strong className="gd-amenity-title">{item.title}</strong>
                           </div>
-                          {item.description && (
-                            <p className="gd-amenity-desc">
-                              {item.description}
-                            </p>
-                          )}
+                          {item.description && <p className="gd-amenity-desc">{item.description}</p>}
                         </div>
                       ))}
                     </div>
@@ -221,15 +175,12 @@ export default function GhatDetailPage({
                 );
               }
 
-              /* 4. Visiting Windows & Crowd Levels Table */
               if (section.type === "crowd-table") {
                 return (
                   <section key={sectionKey} className="gd-card">
                     <div className="gd-card-header gd-card-header-stack">
                       <h2 className="gd-card-title">{section.title}</h2>
-                      {section.description && (
-                        <p className="gd-card-desc">{section.description}</p>
-                      )}
+                      {section.description && <p className="gd-card-desc">{section.description}</p>}
                     </div>
 
                     <div className="gd-table-wrap">
@@ -238,9 +189,9 @@ export default function GhatDetailPage({
                           <tr>
                             {(
                               section.columns || [
-                                "Time / Day",
-                                "Window",
-                                "Crowd Level",
+                                t("ghatDetail.colTimeDay"),
+                                t("ghatDetail.colWindow"),
+                                t("ghatDetail.colCrowdLevel"),
                               ]
                             ).map((col, cIdx) => (
                               <th key={cIdx}>{col}</th>
@@ -253,11 +204,7 @@ export default function GhatDetailPage({
                               <td className="gd-td-strong">{row.label}</td>
                               <td className="gd-td-mono">{row.window}</td>
                               <td>
-                                <span
-                                  className={`gd-crowd-badge gd-crowd-${
-                                    row.variant || "calm"
-                                  }`}
-                                >
+                                <span className={`gd-crowd-badge gd-crowd-${row.variant || "calm"}`}>
                                   {row.level}
                                 </span>
                               </td>
@@ -274,14 +221,12 @@ export default function GhatDetailPage({
             })}
           </main>
 
-          {/* RIGHT: Sticky Sidebar */}
           <aside className="gd-sidebar">
             <div className="gd-sidebar-sticky">
-              {/* How to Reach Widget */}
               <div className="gd-widget gd-reach-widget">
                 <h3 className="gd-reach-title">
                   {renderIcon("train", "gd-reach-icon", 17)}
-                  <span>{ghat.reachTitle || `How to Reach ${ghat.name}`}</span>
+                  <span>{ghat.reachTitle || t("ghatDetail.howToReach", { name: ghat.name })}</span>
                 </h3>
 
                 {ghat.reachInfo && ghat.reachInfo.length > 0 && (
@@ -295,21 +240,15 @@ export default function GhatDetailPage({
                   </dl>
                 )}
 
-                <Link
-                  href="/ghats"
-                  className="gd-btn gd-btn-primary gd-btn-full"
-                >
-                  Explore Other Ghats
+                <Link href="/ghats" className="gd-btn gd-btn-primary gd-btn-full">
+                  {t("ghatDetail.exploreOtherGhats")}
                 </Link>
               </div>
 
-              {/* Highlight Tip / Desk Dark Card */}
               {ghat.tipCard && (
                 <div className="gd-widget gd-tip-card">
                   {ghat.tipCard.eyebrow && (
-                    <span className="gd-tip-eyebrow">
-                      {ghat.tipCard.eyebrow}
-                    </span>
+                    <span className="gd-tip-eyebrow">{ghat.tipCard.eyebrow}</span>
                   )}
                   <h3 className="gd-tip-title">{ghat.tipCard.title}</h3>
                   <p className="gd-tip-text">{ghat.tipCard.description}</p>
@@ -319,16 +258,12 @@ export default function GhatDetailPage({
           </aside>
         </div>
 
-        {/* Bottom Section: Other Sacred Ghats */}
         {otherGhats.length > 0 && (
-          <section
-            className="gd-related-section"
-            aria-label="Other sacred ghats"
-          >
+          <section className="gd-related-section" aria-label={t("ghatDetail.otherSacredGhats")}>
             <div className="gd-related-header">
-              <h2 className="gd-related-title">Other sacred ghats</h2>
+              <h2 className="gd-related-title">{t("ghatDetail.otherSacredGhats")}</h2>
               <Link href="/ghats" className="gd-related-link">
-                <span>View all {totalGhats} ghats</span>
+                <span>{t("ghatDetail.viewAllGhats", { count: totalGhats })}</span>
                 <ArrowRight size={15} />
               </Link>
             </div>
@@ -336,20 +271,14 @@ export default function GhatDetailPage({
             <div className="gd-related-grid">
               {otherGhats.map((item) => {
                 const itemMapsUrl = item.mapsQuery
-                  ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
-                      item.mapsQuery,
-                    )}`
+                  ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(item.mapsQuery)}`
                   : `/ghats/${item.slug}`;
 
                 return (
                   <article key={item.slug} className="gd-related-card">
                     <div className="gd-related-media">
-                      <img
-                        src={item.image}
-                        alt={item.name}
-                        className="gd-related-img"
-                      />
-                      <span className="gd-related-badge">Sacred Ghat</span>
+                      <img src={item.image} alt={item.name} className="gd-related-img" />
+                      <span className="gd-related-badge">{t("cards.sacredGhat")}</span>
                     </div>
                     <div className="gd-related-body">
                       <h3 className="gd-related-name">
@@ -362,7 +291,7 @@ export default function GhatDetailPage({
                         rel={item.mapsQuery ? "noopener noreferrer" : undefined}
                         className="gd-btn gd-btn-primary gd-btn-sm"
                       >
-                        Get Directions
+                        {t("cards.getDirections")}
                       </a>
                     </div>
                   </article>

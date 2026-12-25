@@ -1,0 +1,1870 @@
+[
+  {
+    "slug": "trimbakeshwar-temple",
+    "name": "Trimbakeshwar Temple",
+    "category": "temple",
+    "distanceKm": 30,
+    "badge": "~30 km from Nashik",
+    "overviewTitle": "Sacred Heritage & Temple Architecture",
+    "summary": "One of the twelve Jyotirlingas and the source region of the Godavari river.",
+    "body": [
+      "Trimbakeshwar is one of the twelve Jyotirlinga shrines and a central site of the Nashik Simhastha Kumbh. Pilgrims come here for darshan and for pujas performed by local pandits.",
+      "Rebuilt in classic Hemadpanti black basalt stone during the 18th century, its unique three-faced lingam represents Brahma, Vishnu, and Shiva within a single depression.",
+      "Timings, entry rules and crowd levels change during the Kumbh. Check local notices before you travel."
+    ],
+    "image": "/images/attractions/trimbakeshwar-temple.jpg",
+    "mapsQuery": "Trimbakeshwar Temple, Nashik",
+    "ctaText": "Book a tour",
+    "ctaHref": "/services/tour-and-travels",
+    "metrics": [
+      {
+        "label": "Distance",
+        "value": "~30 km West",
+        "subtext": "45–60 min from Nashik",
+        "icon": "mapPin"
+      },
+      {
+        "label": "Darshan Hours",
+        "value": "~05:30 - 21:00",
+        "subtext": "Daily temple timings",
+        "icon": "clock"
+      },
+      {
+        "label": "Sacred Tank",
+        "value": "Kushavarta",
+        "subtext": "~350 m from east gate",
+        "icon": "droplets"
+      },
+      {
+        "label": "Avg. Queue",
+        "value": "1 - 3 Hours",
+        "subtext": "Longer on Mondays",
+        "icon": "users"
+      }
+    ],
+    "logisticsTitle": "Visitor Logistics",
+    "logistics": [
+      {
+        "label": "Trimbak Bus Stand",
+        "value": "~400 m"
+      },
+      {
+        "label": "Nashik CBS Stand",
+        "value": "~28 km"
+      },
+      {
+        "label": "Nashik Road Rly",
+        "value": "~38 km"
+      },
+      {
+        "label": "Entry Fee",
+        "value": "Free (General)"
+      }
+    ],
+    "nearbyTitle": "Nearby Trimbak Circuit",
+    "nearby": [
+      {
+        "label": "Kushavarta Kund",
+        "value": "~350 m"
+      },
+      {
+        "label": "Brahmagiri Hill Base",
+        "value": "~2.2 km"
+      },
+      {
+        "label": "Anjaneri Hill",
+        "value": "~7.5 km"
+      }
+    ],
+    "promoCard": {
+      "eyebrow": "Guided Visit",
+      "title": "Need a Local Pandit or Cab?",
+      "description": "Book round-trip transport from Nashik or verify authorized temple pandits before you travel.",
+      "buttonText": "Book a Tour",
+      "buttonHref": "/services/tour-and-travels"
+    },
+    "sections": [
+      {
+        "id": "timings",
+        "type": "timings-table",
+        "title": "Darshan & Puja Timings",
+        "description": "Indicative daily temple schedule, abhishek slots, and evening aarti hours.",
+        "columns": [
+          "Ritual / Darshan",
+          "Timings",
+          "Notes"
+        ],
+        "rows": [
+          {
+            "label": "Kakad Aarti & Opening",
+            "timing": "~05:30 - 06:30",
+            "notes": "Early morning lamps & chant"
+          },
+          {
+            "label": "General & VIP Darshan",
+            "timing": "~06:30 - 20:30",
+            "notes": "Continuous queue entry"
+          },
+          {
+            "label": "Maha Abhishek & Rudra",
+            "timing": "~07:00 - 12:00",
+            "notes": "Traditional dhoti required"
+          },
+          {
+            "label": "Shej Aarti & Closing",
+            "timing": "~20:30 - 21:00",
+            "notes": "Final evening darshan"
+          }
+        ]
+      },
+      {
+        "id": "pujas-etiquette",
+        "type": "two-col-info",
+        "cards": [
+          {
+            "variant": "light",
+            "icon": "sparkles",
+            "title": "Traditional Pujas",
+            "items": [
+              {
+                "label": "Narayan Nagbali",
+                "text": "3-day ancestral & peace ritual conducted outside the inner sanctum."
+              },
+              {
+                "label": "Kalsarpa Shanti",
+                "text": "Morning sankalp puja led by hereditary Trimbak pandits."
+              },
+              {
+                "label": "Tripindi Shraddha",
+                "text": "Performed near Kushavarta Kund after morning bath."
+              }
+            ]
+          },
+          {
+            "variant": "peach",
+            "icon": "etiquette",
+            "title": "Temple Etiquette",
+            "items": [
+              "Modest attire is required; inner sanctum abhishek requires unstitched dhoti/silk.",
+              "Phones, cameras, and leather belts must be deposited at the gate cloakroom.",
+              "Footwear counters operate outside both North and East temple gates."
+            ]
+          }
+        ]
+      }
+    ],
+    "planner": {
+      "title": "Plan Your Trimbakeshwar Visit",
+      "tabs": [
+        {
+          "label": "How to Reach",
+          "left": {
+            "title": "Transit Distances",
+            "items": [
+              {
+                "label": "From Nashik CBS",
+                "value": "~28 km"
+              },
+              {
+                "label": "From Nashik Road Stn",
+                "value": "~38 km"
+              },
+              {
+                "label": "From Trimbak Bus Stand",
+                "value": "~400 m"
+              }
+            ]
+          },
+          "right": {
+            "title": "Transport Tips",
+            "items": [
+              "Regular MSRTC buses run frequently from Nashik CBS.",
+              "Pre-book return cabs if visiting early morning for Kakad Aarti."
+            ]
+          }
+        },
+        {
+          "label": "Brahmagiri & Kund",
+          "left": {
+            "title": "Key Distances",
+            "items": [
+              {
+                "label": "Kushavarta Kund",
+                "value": "~350 m"
+              },
+              {
+                "label": "Brahmagiri Hill Base",
+                "value": "~2.2 km"
+              }
+            ]
+          },
+          "right": {
+            "title": "Circuit Advice",
+            "items": [
+              "Take a morning dip at Kushavarta Kund before entering the temple.",
+              "Carry water and wear sturdy shoes if climbing Brahmagiri steps."
+            ]
+          }
+        }
+      ]
+    },
+    "highlights": [
+      {
+        "variant": "light",
+        "icon": "landmark",
+        "title": "Three-Faced Jyotirlinga",
+        "description": "Unlike other Jyotirlingas, the sanctum houses three small lingams symbolizing Brahma, Vishnu, and Mahesh."
+      },
+      {
+        "variant": "peach",
+        "icon": "droplets",
+        "title": "Kushavarta Snan",
+        "description": "Pilgrims traditionally bathe at Kushavarta Kund before entering the temple for darshan."
+      },
+      {
+        "variant": "dark",
+        "icon": "mountain",
+        "title": "Brahmagiri Backdrop",
+        "description": "Monsoon mist and waterfalls frame the temple complex between July and September."
+      }
+    ]
+  },
+  {
+    "slug": "ramkund",
+    "name": "Ramkund",
+    "category": "ghat",
+    "distanceKm": 2,
+    "badge": "~2 km from Nashik",
+    "overviewTitle": "The Heart of Nashik Pilgrimage",
+    "summary": "The heart of Nashik pilgrimage, where devotees take the holy dip in the Godavari.",
+    "body": [
+      "Ramkund in Panchavati is the best-known bathing spot on the Godavari in Nashik and the focus of many rituals during the Kumbh.",
+      "Timings, entry rules and crowd levels change during the Kumbh. Check local notices before you travel."
+    ],
+    "image": "/images/attractions/ramkund.jpg",
+    "mapsQuery": "Ramkund, Nashik",
+    "ctaText": "Book a tour",
+    "ctaHref": "/services/tour-and-travels",
+    "metrics": [
+      {
+        "label": "Distance",
+        "value": "~2 km",
+        "subtext": "Central Panchavati",
+        "icon": "mapPin"
+      },
+      {
+        "label": "Daily Aarti",
+        "value": "~05:30 & 19:15",
+        "subtext": "Morning & Evening",
+        "icon": "clock"
+      },
+      {
+        "label": "Significance",
+        "value": "Main Kund",
+        "subtext": "Vaishnav Amrit Snan",
+        "icon": "droplets"
+      },
+      {
+        "label": "Crowd Level",
+        "value": "Peak",
+        "subtext": "High on Snan days",
+        "icon": "users"
+      }
+    ],
+    "logisticsTitle": "Visitor Logistics",
+    "logistics": [
+      {
+        "label": "Nashik CBS Stand",
+        "value": "~2.5 km"
+      },
+      {
+        "label": "Nashik Road Rly",
+        "value": "~10.2 km"
+      },
+      {
+        "label": "Entry Fee",
+        "value": "Free"
+      }
+    ],
+    "nearbyTitle": "Nearby Panchavati",
+    "nearby": [
+      {
+        "label": "Kapaleshwar Mandir",
+        "value": "~150 m"
+      },
+      {
+        "label": "Kalaram Mandir",
+        "value": "~250 m"
+      },
+      {
+        "label": "Sita Gufa",
+        "value": "~300 m"
+      }
+    ],
+    "promoCard": {
+      "eyebrow": "Local Guide",
+      "title": "Plan Your Panchavati Walk",
+      "description": "Pair Ramkund snan with Kalaram Mandir, Sita Gufa, and evening Goda Aarti.",
+      "buttonText": "Book a Tour",
+      "buttonHref": "/services/tour-and-travels"
+    },
+    "sections": [
+      {
+        "id": "ramkund-timings",
+        "type": "timings-table",
+        "title": "Ritual & Aarti Schedule",
+        "description": "Daily bathing and ritual windows at Ramkund.",
+        "columns": [
+          "Ritual",
+          "Timings",
+          "Notes"
+        ],
+        "rows": [
+          {
+            "label": "Morning Snan & Prayers",
+            "timing": "~05:00 - 09:00",
+            "notes": "Calmest hours on regular days"
+          },
+          {
+            "label": "Asthi Visarjan & Pind Daan",
+            "timing": "~07:00 - 17:00",
+            "notes": "Use registered pandit desk"
+          },
+          {
+            "label": "Evening Goda Aarti",
+            "timing": "~19:15 - 20:00",
+            "notes": "Daily riverfront lamps"
+          }
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "variant": "light",
+        "icon": "droplets",
+        "title": "Sacred Tank",
+        "description": "Considered the holiest bathing point on the Godavari in Nashik."
+      },
+      {
+        "variant": "peach",
+        "icon": "landmark",
+        "title": "Temple Ring",
+        "description": "Surrounded by historic Maratha-era shrines and ghats."
+      },
+      {
+        "variant": "dark",
+        "icon": "users",
+        "title": "Kumbh Focal Point",
+        "description": "Hosts the primary Vaishnav Akhada royal bath during Simhastha."
+      }
+    ]
+  },
+  {
+    "slug": "kalaram-mandir",
+    "name": "Kalaram Mandir",
+    "category": "temple",
+    "distanceKm": 2,
+    "badge": "Panchavati Heritage",
+    "overviewTitle": "Black-Stone Rama Temple of Panchavati",
+    "summary": "A grand black-stone temple dedicated to Lord Rama, in Panchavati.",
+    "body": [
+      "Kalaram Mandir is one of the most visited temples in Nashik, set in the Panchavati area near the Godavari.",
+      "Built in striking black basalt stone, the temple features a spacious courtyard and houses idols of Lord Rama, Sita, and Lakshman.",
+      "Timings, entry rules and crowd levels change during the Kumbh. Check local notices before you travel."
+    ],
+    "image": "/images/attractions/kalaram-mandir.jpg",
+    "mapsQuery": "Kalaram Mandir, Nashik",
+    "ctaText": "Book a tour",
+    "ctaHref": "/services/tour-and-travels",
+    "metrics": [
+      {
+        "label": "Distance",
+        "value": "~2 km",
+        "subtext": "In Panchavati",
+        "icon": "mapPin"
+      },
+      {
+        "label": "Darshan Hours",
+        "value": "~05:30 - 21:00",
+        "subtext": "Daily schedule",
+        "icon": "clock"
+      },
+      {
+        "label": "Stonework",
+        "value": "Black Basalt",
+        "subtext": "18th-century build",
+        "icon": "landmark"
+      },
+      {
+        "label": "From Ramkund",
+        "value": "~250 m",
+        "subtext": "4 min walk",
+        "icon": "compass"
+      }
+    ],
+    "logisticsTitle": "Visitor Logistics",
+    "logistics": [
+      {
+        "label": "Ramkund",
+        "value": "~250 m"
+      },
+      {
+        "label": "Nashik CBS",
+        "value": "~2.6 km"
+      },
+      {
+        "label": "Entry Fee",
+        "value": "Free"
+      }
+    ],
+    "nearbyTitle": "Walking Circuit",
+    "nearby": [
+      {
+        "label": "Sita Gufa",
+        "value": "~150 m"
+      },
+      {
+        "label": "Ramkund",
+        "value": "~250 m"
+      },
+      {
+        "label": "Ganga Ghat",
+        "value": "~600 m"
+      }
+    ],
+    "promoCard": {
+      "eyebrow": "Panchavati Tour",
+      "title": "Explore Ramayana Heritage",
+      "description": "Book a guided local cab covering Kalaram Mandir, Sita Gufa, and Tapovan.",
+      "buttonText": "Book a Tour",
+      "buttonHref": "/services/tour-and-travels"
+    },
+    "sections": [
+      {
+        "id": "kalaram-info",
+        "type": "two-col-info",
+        "cards": [
+          {
+            "variant": "light",
+            "icon": "landmark",
+            "title": "Architecture Highlights",
+            "items": [
+              "Constructed using locally quarried black basalt stone.",
+              "Features a 14-pillar Sabhamandap and wide stone courtyard.",
+              "Known for its deep historical significance in Maharashtra."
+            ]
+          },
+          {
+            "variant": "peach",
+            "icon": "etiquette",
+            "title": "Visitor Notes",
+            "items": [
+              "Footwear stands are located outside the main gate.",
+              "Morning hours before 08:00 are calmer for photography and darshan.",
+              "Expect heavy crowds during Ram Navami and Simhastha."
+            ]
+          }
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "variant": "light",
+        "icon": "landmark",
+        "title": "Iconic Black Stone",
+        "description": "Named after the striking black idols and basalt stonework."
+      },
+      {
+        "variant": "peach",
+        "icon": "compass",
+        "title": "Prime Location",
+        "description": "Easy walking distance from Ramkund and Sita Gufa."
+      },
+      {
+        "variant": "dark",
+        "icon": "clock",
+        "title": "Evening Aarti",
+        "description": "Peaceful chanting and lit courtyard after dusk."
+      }
+    ]
+  },
+  {
+    "slug": "kalsubai-trek",
+    "name": "Kalsubai Trek",
+    "category": "trek",
+    "distanceKm": 60,
+    "badge": "Highest Peak in MH",
+    "overviewTitle": "Summit Trek in the Sahyadri Range",
+    "summary": "Conquer the highest peak of Maharashtra, with sweeping views over the Sahyadri range.",
+    "body": [
+      "Kalsubai is the highest peak in Maharashtra and a popular day trek. Start early, carry water and check the weather before you go.",
+      "Timings, entry rules and crowd levels change during the Kumbh. Check local notices before you travel."
+    ],
+    "image": "/images/attractions/kalsubai-trek.jpg",
+    "mapsQuery": "Kalsubai Trek, Nashik",
+    "ctaText": "Book a cab",
+    "ctaHref": "/services/tour-and-travels",
+    "metrics": [
+      {
+        "label": "Distance",
+        "value": "~60 km",
+        "subtext": "From Nashik city",
+        "icon": "mapPin"
+      },
+      {
+        "label": "Elevation",
+        "value": "1,646 m",
+        "subtext": "Highest in MH",
+        "icon": "mountain"
+      },
+      {
+        "label": "Trek Duration",
+        "value": "3 - 4 hrs",
+        "subtext": "One-way ascent",
+        "icon": "clock"
+      },
+      {
+        "label": "Difficulty",
+        "value": "Moderate",
+        "subtext": "Iron ladders on trail",
+        "icon": "compass"
+      }
+    ],
+    "logisticsTitle": "Trek Logistics",
+    "logistics": [
+      {
+        "label": "Base Village",
+        "value": "Bari Village"
+      },
+      {
+        "label": "Best Start Time",
+        "value": "05:30 - 06:30"
+      },
+      {
+        "label": "From Igatpuri",
+        "value": "~35 km"
+      }
+    ],
+    "nearbyTitle": "Nearby Spots",
+    "nearby": [
+      {
+        "label": "Bhandardara Lake",
+        "value": "~20 km"
+      },
+      {
+        "label": "Randha Falls",
+        "value": "~15 km"
+      }
+    ],
+    "promoCard": {
+      "eyebrow": "Day Trip Cab",
+      "title": "Early-Morning Pickup from Nashik",
+      "description": "Reach Bari Village before sunrise with a dedicated round-trip cab.",
+      "buttonText": "Book Transport",
+      "buttonHref": "/services/tour-and-travels"
+    },
+    "sections": [
+      {
+        "id": "kalsubai-gear",
+        "type": "two-col-info",
+        "cards": [
+          {
+            "variant": "light",
+            "icon": "mountain",
+            "title": "What to Carry",
+            "items": [
+              "High-grip trekking shoes for slippery monsoon rock steps.",
+              "At least 2 litres of water and ORS/energy snacks.",
+              "Lightweight rain poncho and a small dry pouch."
+            ]
+          },
+          {
+            "variant": "peach",
+            "icon": "etiquette",
+            "title": "Safety Guidelines",
+            "items": [
+              "Start early to descend before dark.",
+              "Use caution on the vertical iron ladders during heavy fog.",
+              "Avoid leaving plastic waste on the mountain trail."
+            ]
+          }
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "variant": "light",
+        "icon": "mountain",
+        "title": "Panoramic Views",
+        "description": "Sweeping vistas of Arthur Lake and Sahyadri forts."
+      },
+      {
+        "variant": "peach",
+        "icon": "landmark",
+        "title": "Summit Shrine",
+        "description": "A small temple dedicated to Goddess Kalsubai stands at the top."
+      },
+      {
+        "variant": "dark",
+        "icon": "clock",
+        "title": "Sunrise Reward",
+        "description": "Best experienced between post-monsoon September and February."
+      }
+    ]
+  },
+  {
+    "slug": "bhandardara-hill-station",
+    "name": "Bhandardara Hill Station",
+    "category": "nature",
+    "distanceKm": 70,
+    "badge": "Sahyadri Retreat",
+    "overviewTitle": "Lakes, Waterfalls & Mountain Calm",
+    "summary": "A serene hill retreat in the Sahyadris, known for its lake and waterfalls.",
+    "body": [
+      "Bhandardara is a quiet hill retreat in the Sahyadri mountains, a good break after the crowds of the Mela.",
+      "Timings, entry rules and crowd levels change during the Kumbh. Check local notices before you travel."
+    ],
+    "image": "/images/attractions/bhandardara-hill-station.jpg",
+    "mapsQuery": "Bhandardara Hill Station, Nashik",
+    "ctaText": "Book a tour",
+    "ctaHref": "/services/tour-and-travels",
+    "metrics": [
+      {
+        "label": "Distance",
+        "value": "~70 km",
+        "subtext": "~2 hr drive",
+        "icon": "mapPin"
+      },
+      {
+        "label": "Best Season",
+        "value": "Jul - Feb",
+        "subtext": "Monsoon & winter",
+        "icon": "calendar"
+      },
+      {
+        "label": "Ideal Stay",
+        "value": "1 - 2 Days",
+        "subtext": "Lakeside escape",
+        "icon": "clock"
+      },
+      {
+        "label": "Highlight",
+        "value": "Arthur Lake",
+        "subtext": "& Umbrella Falls",
+        "icon": "droplets"
+      }
+    ],
+    "logisticsTitle": "Visitor Logistics",
+    "logistics": [
+      {
+        "label": "From Nashik",
+        "value": "~70 km"
+      },
+      {
+        "label": "From Igatpuri",
+        "value": "~40 km"
+      },
+      {
+        "label": "Nearest Rail",
+        "value": "Igatpuri Stn"
+      }
+    ],
+    "nearbyTitle": "Scenic Circuit",
+    "nearby": [
+      {
+        "label": "Wilson Dam",
+        "value": "~1 km"
+      },
+      {
+        "label": "Randha Falls",
+        "value": "~10 km"
+      },
+      {
+        "label": "Kalsubai Base",
+        "value": "~20 km"
+      }
+    ],
+    "promoCard": {
+      "eyebrow": "Post-Kumbh Escape",
+      "title": "Plan a Quiet Hill Drive",
+      "description": "Hire a private AC cab from Nashik for a relaxing day trip to Bhandardara.",
+      "buttonText": "Book a Tour",
+      "buttonHref": "/services/tour-and-travels"
+    },
+    "sections": [
+      {
+        "id": "bhandardara-spots",
+        "type": "timings-table",
+        "title": "Key Sightseeing Stops",
+        "description": "Suggested stops for a full-day Bhandardara itinerary.",
+        "columns": [
+          "Spot",
+          "Best Time",
+          "Notes"
+        ],
+        "rows": [
+          {
+            "label": "Arthur Lake",
+            "timing": "Morning",
+            "notes": "Calm lakeside views & boating"
+          },
+          {
+            "label": "Umbrella & Randha Falls",
+            "timing": "Midday",
+            "notes": "Full flow during monsoon"
+          },
+          {
+            "label": "Wilson Dam",
+            "timing": "Late Afternoon",
+            "notes": "Scenic sunset overlook"
+          }
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "variant": "light",
+        "icon": "droplets",
+        "title": "Monsoon Cascades",
+        "description": "Umbrella and Randha Falls roar to life during July–September."
+      },
+      {
+        "variant": "peach",
+        "icon": "mountain",
+        "title": "Cool Air",
+        "description": "Misty green valleys offer a peaceful contrast to city crowds."
+      },
+      {
+        "variant": "dark",
+        "icon": "compass",
+        "title": "Lakeside Drives",
+        "description": "Winding roads circle Arthur Lake with scenic viewpoints."
+      }
+    ]
+  },
+  {
+    "slug": "kevdiban-mhasoba-maharaj-temple",
+    "name": "Kevdiban Mhasoba Maharaj Temple",
+    "category": "temple",
+    "distanceKm": 5,
+    "badge": "Peaceful Shrine",
+    "overviewTitle": "A Calm Local Spiritual Retreat",
+    "summary": "A peaceful spiritual destination close to the city.",
+    "body": [
+      "A calm temple destination near Nashik, a short drive from the city centre.",
+      "Timings, entry rules and crowd levels change during the Kumbh. Check local notices before you travel."
+    ],
+    "image": "/images/attractions/kevdiban-mhasoba-maharaj-temple.jpg",
+    "mapsQuery": "Kevdiban Mhasoba Maharaj Temple, Nashik",
+    "ctaText": "Book a tour",
+    "ctaHref": "/services/tour-and-travels",
+    "metrics": [
+      {
+        "label": "Distance",
+        "value": "~5 km",
+        "subtext": "Short city drive",
+        "icon": "mapPin"
+      },
+      {
+        "label": "Atmosphere",
+        "value": "Calm",
+        "subtext": "Less crowded",
+        "icon": "sparkles"
+      },
+      {
+        "label": "Best Time",
+        "value": "Morning",
+        "subtext": "06:30 - 10:00",
+        "icon": "clock"
+      },
+      {
+        "label": "Ideal Visit",
+        "value": "45 - 60 min",
+        "subtext": "Quiet darshan",
+        "icon": "compass"
+      }
+    ],
+    "logisticsTitle": "Visitor Logistics",
+    "logistics": [
+      {
+        "label": "From Nashik City",
+        "value": "~5 km"
+      },
+      {
+        "label": "Transport",
+        "value": "Auto / Cab"
+      },
+      {
+        "label": "Entry Fee",
+        "value": "Free"
+      }
+    ],
+    "promoCard": {
+      "eyebrow": "Local Darshan",
+      "title": "Include in Your City Route",
+      "description": "Easy add-on stop when travelling between central Nashik shrines.",
+      "buttonText": "Book a Tour",
+      "buttonHref": "/services/tour-and-travels"
+    },
+    "highlights": [
+      {
+        "variant": "light",
+        "icon": "sparkles",
+        "title": "Quiet Surroundings",
+        "description": "Offers a peaceful break away from the heaviest pilgrimage queues."
+      },
+      {
+        "variant": "peach",
+        "icon": "compass",
+        "title": "Easy Access",
+        "description": "Quick drive from central Nashik."
+      },
+      {
+        "variant": "dark",
+        "icon": "clock",
+        "title": "Short Visit",
+        "description": "Easily fits into a morning or evening itinerary."
+      }
+    ]
+  },
+  {
+    "slug": "tapovan",
+    "name": "Tapovan",
+    "category": "nature",
+    "distanceKm": 7,
+    "badge": "Sacred Forest",
+    "overviewTitle": "Forest of Meditation & Heritage",
+    "summary": "The sacred forest of meditation and spiritual heritage near the Godavari.",
+    "body": [
+      "Tapovan is a sacred wooded area on the Godavari, long associated with sages and meditation.",
+      "Timings, entry rules and crowd levels change during the Kumbh. Check local notices before you travel."
+    ],
+    "image": "/images/attractions/tapovan.jpg",
+    "mapsQuery": "Tapovan, Nashik",
+    "ctaText": "Book a tour",
+    "ctaHref": "/services/tour-and-travels",
+    "metrics": [
+      {
+        "label": "Distance",
+        "value": "~7 km",
+        "subtext": "East Bank Godavari",
+        "icon": "mapPin"
+      },
+      {
+        "label": "Significance",
+        "value": "Sadhugram",
+        "subtext": "Vaishnav camps",
+        "icon": "landmark"
+      },
+      {
+        "label": "Atmosphere",
+        "value": "Wooded",
+        "subtext": "Ashrams & temples",
+        "icon": "mountain"
+      },
+      {
+        "label": "Best Time",
+        "value": "Dawn",
+        "subtext": "06:00 - 09:00",
+        "icon": "clock"
+      }
+    ],
+    "logisticsTitle": "Visitor Logistics",
+    "logistics": [
+      {
+        "label": "From Ramkund",
+        "value": "~2.8 km"
+      },
+      {
+        "label": "From Nashik CBS",
+        "value": "~6 km"
+      },
+      {
+        "label": "Entry Fee",
+        "value": "Free"
+      }
+    ],
+    "nearbyTitle": "Nearby Spots",
+    "nearby": [
+      {
+        "label": "Kapila Sangam",
+        "value": "~500 m"
+      },
+      {
+        "label": "Tapovan Ghat",
+        "value": "~300 m"
+      }
+    ],
+    "promoCard": {
+      "eyebrow": "Simhastha Hub",
+      "title": "Visit the Ashram Zone",
+      "description": "Experience the spiritual heart of the Kumbh where Vaishnav sadhus reside.",
+      "buttonText": "Book a Tour",
+      "buttonHref": "/services/tour-and-travels"
+    },
+    "highlights": [
+      {
+        "variant": "light",
+        "icon": "landmark",
+        "title": "Epic Connection",
+        "description": "Traditionally associated with Lord Lakshman during the exile."
+      },
+      {
+        "variant": "peach",
+        "icon": "users",
+        "title": "Sadhugram Camps",
+        "description": "Hosts thousands of visiting saints during the Simhastha Kumbh."
+      },
+      {
+        "variant": "dark",
+        "icon": "droplets",
+        "title": "Riverside Calm",
+        "description": "Sits peacefully along the Godavari and Kapila banks."
+      }
+    ]
+  },
+  {
+    "slug": "brahmagiri-hill",
+    "name": "Brahmagiri Hill, Trimbakeshwar",
+    "category": "nature",
+    "distanceKm": 31,
+    "badge": "Godavari Origin",
+    "overviewTitle": "Sacred Source of the Godavari",
+    "summary": "The sacred source of the Godavari river, near Trimbakeshwar.",
+    "body": [
+      "Brahmagiri is the hill near Trimbakeshwar from which the Godavari is believed to originate.",
+      "Timings, entry rules and crowd levels change during the Kumbh. Check local notices before you travel."
+    ],
+    "image": "/images/attractions/brahmagiri-hill.jpg",
+    "mapsQuery": "Brahmagiri Hill, Trimbakeshwar, Nashik",
+    "ctaText": "Book a tour",
+    "ctaHref": "/services/tour-and-travels",
+    "metrics": [
+      {
+        "label": "Distance",
+        "value": "~31 km",
+        "subtext": "Behind Trimbak",
+        "icon": "mapPin"
+      },
+      {
+        "label": "Steps",
+        "value": "~750",
+        "subtext": "Stone stairway",
+        "icon": "mountain"
+      },
+      {
+        "label": "Climb Time",
+        "value": "1.5 - 2 hrs",
+        "subtext": "One-way ascent",
+        "icon": "clock"
+      },
+      {
+        "label": "Best Season",
+        "value": "Monsoon",
+        "subtext": "Lush green mist",
+        "icon": "droplets"
+      }
+    ],
+    "logisticsTitle": "Visitor Logistics",
+    "logistics": [
+      {
+        "label": "From Trimbak Temple",
+        "value": "~2.2 km"
+      },
+      {
+        "label": "From Nashik",
+        "value": "~31 km"
+      },
+      {
+        "label": "Terrain",
+        "value": "Stone steps"
+      }
+    ],
+    "promoCard": {
+      "eyebrow": "Trimbak Circuit",
+      "title": "Pair with Jyotirlinga Darshan",
+      "description": "Visit Trimbakeshwar in the morning and climb Brahmagiri right after.",
+      "buttonText": "Book a Tour",
+      "buttonHref": "/services/tour-and-travels"
+    },
+    "highlights": [
+      {
+        "variant": "light",
+        "icon": "droplets",
+        "title": "River Source",
+        "description": "Sacred origin point of the mighty Godavari river."
+      },
+      {
+        "variant": "peach",
+        "icon": "mountain",
+        "title": "Scenic Steps",
+        "description": "Sweeping views over the Trimbak valley and Sahyadris."
+      },
+      {
+        "variant": "dark",
+        "icon": "compass",
+        "title": "Early Start",
+        "description": "Climb before 09:00 for cooler weather and clear skies."
+      }
+    ]
+  },
+  {
+    "slug": "tringalwadi-fort",
+    "name": "Tringalwadi Fort, Igatpuri",
+    "category": "fort",
+    "distanceKm": 55,
+    "badge": "Hill Fort",
+    "overviewTitle": "Historic Fort Above a Calm Lake",
+    "summary": "A historic fort in the Sahyadri mountains with a calm lake below.",
+    "body": [
+      "Tringalwadi Fort near Igatpuri is a historic hill fort with views over a calm lake.",
+      "Timings, entry rules and crowd levels change during the Kumbh. Check local notices before you travel."
+    ],
+    "image": "/images/attractions/tringalwadi-fort.jpg",
+    "mapsQuery": "Tringalwadi Fort, Igatpuri, Nashik",
+    "ctaText": "Book a cab",
+    "ctaHref": "/services/tour-and-travels",
+    "metrics": [
+      {
+        "label": "Distance",
+        "value": "~55 km",
+        "subtext": "Near Igatpuri",
+        "icon": "mapPin"
+      },
+      {
+        "label": "Category",
+        "value": "Hill Fort",
+        "subtext": "Historic ruins",
+        "icon": "fort"
+      },
+      {
+        "label": "Difficulty",
+        "value": "Easy–Mod",
+        "subtext": "Beginner friendly",
+        "icon": "mountain"
+      },
+      {
+        "label": "Duration",
+        "value": "2 - 3 hrs",
+        "subtext": "Round trip",
+        "icon": "clock"
+      }
+    ],
+    "logisticsTitle": "Fort Logistics",
+    "logistics": [
+      {
+        "label": "From Igatpuri",
+        "value": "~10 km"
+      },
+      {
+        "label": "From Nashik",
+        "value": "~55 km"
+      },
+      {
+        "label": "Best Time",
+        "value": "Morning"
+      }
+    ],
+    "promoCard": {
+      "eyebrow": "Fort Day Trip",
+      "title": "Drive to Igatpuri & Tringalwadi",
+      "description": "Enjoy a scenic drive through the Sahyadris with a private cab from Nashik.",
+      "buttonText": "Book Transport",
+      "buttonHref": "/services/tour-and-travels"
+    },
+    "highlights": [
+      {
+        "variant": "light",
+        "icon": "fort",
+        "title": "Historic Bastions",
+        "description": "Old fortification walls and a small hilltop temple."
+      },
+      {
+        "variant": "peach",
+        "icon": "droplets",
+        "title": "Lake Views",
+        "description": "Overlooks the tranquil Tringalwadi lake at the base."
+      },
+      {
+        "variant": "dark",
+        "icon": "mountain",
+        "title": "Easy Trek",
+        "description": "A great option for families and casual hikers."
+      }
+    ]
+  },
+  {
+    "slug": "pandavleni-caves",
+    "name": "Pandavleni Caves",
+    "category": "heritage",
+    "distanceKm": 8,
+    "badge": "Ancient Heritage",
+    "overviewTitle": "Buddhist Rock-Cut Caves on Trirashmi Hill",
+    "summary": "A group of ancient Buddhist rock-cut caves on Trirashmi hill, carved between the 2nd century BCE and 2nd century CE.",
+    "body": [
+      "A group of ancient Buddhist rock-cut caves on Trirashmi hill, carved between the 2nd century BCE and 2nd century CE.",
+      "The 24 caves hold viharas, a chaitya hall and inscriptions. The climb is short and the views over Nashik are wide. Go early morning or late afternoon.",
+      "Timings and access can change during the Kumbh. Check local notices before you travel."
+    ],
+    "image": "/images/attractions/pandavleni-caves.jpg",
+    "mapsQuery": "Pandavleni Caves, Nashik",
+    "ctaText": "Book a tour",
+    "ctaHref": "/services/tour-and-travels",
+    "metrics": [
+      {
+        "label": "Distance",
+        "value": "~8 km",
+        "subtext": "Mumbai–Agra Rd",
+        "icon": "mapPin"
+      },
+      {
+        "label": "Caves",
+        "value": "24 Caves",
+        "subtext": "Viharas & Chaitya",
+        "icon": "landmark"
+      },
+      {
+        "label": "Era",
+        "value": "2nd C. BCE",
+        "subtext": "Hinayana period",
+        "icon": "calendar"
+      },
+      {
+        "label": "Climb",
+        "value": "20 - 30 min",
+        "subtext": "Stone steps",
+        "icon": "clock"
+      }
+    ],
+    "logisticsTitle": "Visitor Logistics",
+    "logistics": [
+      {
+        "label": "Timings",
+        "value": "~08:00 - 18:00"
+      },
+      {
+        "label": "From Nashik CBS",
+        "value": "~8 km"
+      },
+      {
+        "label": "Entry Fee",
+        "value": "Nominal ASI ticket"
+      }
+    ],
+    "promoCard": {
+      "eyebrow": "Heritage Stop",
+      "title": "Add to Your Nashik Sightseeing",
+      "description": "Conveniently located on the main highway, ideal for a 2-hour morning visit.",
+      "buttonText": "Book a Tour",
+      "buttonHref": "/services/tour-and-travels"
+    },
+    "highlights": [
+      {
+        "variant": "light",
+        "icon": "landmark",
+        "title": "2,000-Year History",
+        "description": "Finely carved pillars, inscriptions, and ancient prayer halls."
+      },
+      {
+        "variant": "peach",
+        "icon": "mountain",
+        "title": "City Views",
+        "description": "Wide panoramic views over Nashik from the cave terrace."
+      },
+      {
+        "variant": "dark",
+        "icon": "clock",
+        "title": "Quick Climb",
+        "description": "Easily manageable for most age groups in cooler hours."
+      }
+    ]
+  },
+  {
+    "slug": "sita-gufa",
+    "name": "Sita Gufa",
+    "category": "temple",
+    "distanceKm": 2,
+    "badge": "Panchavati Cave Shrine",
+    "overviewTitle": "Historic Cave Shrine in Panchavati",
+    "summary": "A narrow cave in Panchavati where, by tradition, Sita stayed during the exile and worshipped Lord Shiva.",
+    "body": [
+      "A narrow cave in Panchavati where, by tradition, Sita stayed during the exile and worshipped Lord Shiva.",
+      "Pilgrims enter through a very low passage to reach the shrine. Not advised for people with breathing or mobility issues on crowded days.",
+      "Timings and access can change during the Kumbh. Check local notices before you travel."
+    ],
+    "image": "/images/attractions/sita-gufa.jpg",
+    "mapsQuery": "Sita Gufa, Panchavati, Nashik",
+    "ctaText": "Book a tour",
+    "ctaHref": "/services/tour-and-travels",
+    "metrics": [
+      {
+        "label": "Distance",
+        "value": "~2 km",
+        "subtext": "In Panchavati",
+        "icon": "mapPin"
+      },
+      {
+        "label": "Entry",
+        "value": "Narrow",
+        "subtext": "Low cave passage",
+        "icon": "compass"
+      },
+      {
+        "label": "Kalaram Mandir",
+        "value": "~150 m",
+        "subtext": "Short walk",
+        "icon": "landmark"
+      },
+      {
+        "label": "Best Time",
+        "value": "Early AM",
+        "subtext": "Smaller queues",
+        "icon": "clock"
+      }
+    ],
+    "logisticsTitle": "Visitor Logistics",
+    "logistics": [
+      {
+        "label": "From Ramkund",
+        "value": "~300 m"
+      },
+      {
+        "label": "From Kalaram",
+        "value": "~150 m"
+      },
+      {
+        "label": "Advisory",
+        "value": "Tight passage"
+      }
+    ],
+    "promoCard": {
+      "eyebrow": "Safety Note",
+      "title": "Plan Around Peak Crowds",
+      "description": "Elders or visitors with claustrophobia may prefer offering prayers outside the main passage.",
+      "buttonText": "Explore Nearby",
+      "buttonHref": "/attractions"
+    },
+    "highlights": [
+      {
+        "variant": "light",
+        "icon": "landmark",
+        "title": "Ramayana Legend",
+        "description": "Associated with Goddess Sita's exile stay in Panchavati."
+      },
+      {
+        "variant": "peach",
+        "icon": "compass",
+        "title": "Five Banyan Trees",
+        "description": "Steps away from the sacred banyan grove."
+      },
+      {
+        "variant": "dark",
+        "icon": "users",
+        "title": "Go Early",
+        "description": "Avoid midday congestion in the narrow stairwell."
+      }
+    ]
+  },
+  {
+    "slug": "anjaneri",
+    "name": "Anjaneri Hill",
+    "category": "trek",
+    "distanceKm": 22,
+    "badge": "Hanuman Birthplace",
+    "overviewTitle": "Scenic Hill Trek on Trimbak Road",
+    "summary": "The birthplace of Lord Hanuman according to tradition, a scenic hill on the Trimbak road.",
+    "body": [
+      "The birthplace of Lord Hanuman according to tradition, a scenic hill on the Trimbak road.",
+      "A popular trek with an Anjani Mata temple, a lake and grand views of the Sahyadri. Allow 3–4 hours return.",
+      "Timings and access can change during the Kumbh. Check local notices before you travel."
+    ],
+    "image": "/images/attractions/anjaneri.jpg",
+    "mapsQuery": "Anjaneri, Nashik",
+    "ctaText": "Book a tour",
+    "ctaHref": "/services/tour-and-travels",
+    "metrics": [
+      {
+        "label": "Distance",
+        "value": "~22 km",
+        "subtext": "On Trimbak Rd",
+        "icon": "mapPin"
+      },
+      {
+        "label": "Duration",
+        "value": "3 - 4 hrs",
+        "subtext": "Return trek",
+        "icon": "clock"
+      },
+      {
+        "label": "Difficulty",
+        "value": "Moderate",
+        "subtext": "Well-marked steps",
+        "icon": "mountain"
+      },
+      {
+        "label": "Highlight",
+        "value": "Anjani Temple",
+        "subtext": "& hilltop lake",
+        "icon": "landmark"
+      }
+    ],
+    "logisticsTitle": "Trek Logistics",
+    "logistics": [
+      {
+        "label": "From Nashik",
+        "value": "~22 km"
+      },
+      {
+        "label": "From Trimbakeshwar",
+        "value": "~8 km"
+      },
+      {
+        "label": "Best Start",
+        "value": "06:30 - 08:00"
+      }
+    ],
+    "promoCard": {
+      "eyebrow": "Trimbak Route",
+      "title": "Combine with Trimbakeshwar",
+      "description": "Book a full-day cab from Nashik covering Anjaneri Hill and Trimbakeshwar Temple.",
+      "buttonText": "Book a Tour",
+      "buttonHref": "/services/tour-and-travels"
+    },
+    "highlights": [
+      {
+        "variant": "light",
+        "icon": "landmark",
+        "title": "Sacred Heritage",
+        "description": "Revered as the birthplace of Lord Hanuman."
+      },
+      {
+        "variant": "peach",
+        "icon": "droplets",
+        "title": "Plateau Lake",
+        "description": "Scenic footprint-shaped lake on the hilltop plateau."
+      },
+      {
+        "variant": "dark",
+        "icon": "mountain",
+        "title": "Sahyadri Views",
+        "description": "Expansive panoramas across the surrounding valleys."
+      }
+    ]
+  },
+  {
+    "slug": "sula-vineyards",
+    "name": "Sula Vineyards",
+    "category": "leisure",
+    "distanceKm": 15,
+    "badge": "Leisure & Tasting",
+    "overviewTitle": "India's Wine Capital Estate",
+    "summary": "Nashik’s best-known winery and vineyard estate on Gangapur–Savargaon road.",
+    "body": [
+      "Nashik’s best-known winery and vineyard estate on Gangapur–Savargaon road.",
+      "Tours and tastings explain why Nashik is called India’s wine capital. Best visited on non-snan days.",
+      "Timings and access can change during the Kumbh. Check local notices before you travel."
+    ],
+    "image": "/images/attractions/sula-vineyards.jpg",
+    "mapsQuery": "Sula Vineyards, Nashik",
+    "ctaText": "Book a cab",
+    "ctaHref": "/services/tour-and-travels",
+    "metrics": [
+      {
+        "label": "Distance",
+        "value": "~15 km",
+        "subtext": "Gangapur Rd",
+        "icon": "mapPin"
+      },
+      {
+        "label": "Best Day",
+        "value": "Non-Snan",
+        "subtext": "Relaxed afternoon",
+        "icon": "calendar"
+      },
+      {
+        "label": "Duration",
+        "value": "2 - 3 hrs",
+        "subtext": "Tour & tasting",
+        "icon": "clock"
+      },
+      {
+        "label": "Setting",
+        "value": "Vineyard",
+        "subtext": "Lakeside hills",
+        "icon": "compass"
+      }
+    ],
+    "logisticsTitle": "Visitor Logistics",
+    "logistics": [
+      {
+        "label": "From Nashik CBS",
+        "value": "~15 km"
+      },
+      {
+        "label": "Parking",
+        "value": "On-site available"
+      },
+      {
+        "label": "Best Time",
+        "value": "Late afternoon"
+      }
+    ],
+    "promoCard": {
+      "eyebrow": "Leisure Add-On",
+      "title": "Unwind After Your Pilgrimage",
+      "description": "Book a convenient round-trip cab from your hotel to Gangapur Road.",
+      "buttonText": "Book Transport",
+      "buttonHref": "/services/tour-and-travels"
+    },
+    "highlights": [
+      {
+        "variant": "light",
+        "icon": "compass",
+        "title": "Winery Tours",
+        "description": "Guided walks explaining winemaking in the Nashik valley."
+      },
+      {
+        "variant": "peach",
+        "icon": "sparkles",
+        "title": "Sunset Views",
+        "description": "Open-air amphitheatre overlooking rolling vineyards."
+      },
+      {
+        "variant": "dark",
+        "icon": "clock",
+        "title": "Best Timing",
+        "description": "Ideal to visit on calm weekdays away from peak snan days."
+      }
+    ]
+  },
+  {
+    "slug": "harihar-fort",
+    "name": "Harihar Fort",
+    "category": "trek",
+    "distanceKm": 40,
+    "badge": "Steep Rock Steps",
+    "overviewTitle": "Iconic Vertical Step Fort Trek",
+    "summary": "A dramatic hill fort near Trimbakeshwar, famous for its steep rock-cut steps.",
+    "body": [
+      "A dramatic hill fort near Trimbakeshwar, famous for its steep rock-cut steps.",
+      "One of the most photographed treks in Maharashtra. Avoid in heavy rain and go with an experienced guide.",
+      "Timings and access can change during the Kumbh. Check local notices before you travel."
+    ],
+    "image": "/images/attractions/harihar-fort.jpg",
+    "mapsQuery": "Harihar Fort, Nashik",
+    "ctaText": "Book a cab",
+    "ctaHref": "/services/tour-and-travels",
+    "metrics": [
+      {
+        "label": "Distance",
+        "value": "~40 km",
+        "subtext": "Near Trimbakeshwar",
+        "icon": "mapPin"
+      },
+      {
+        "label": "Difficulty",
+        "value": "Challenging",
+        "subtext": "80° rock-cut steps",
+        "icon": "fort"
+      },
+      {
+        "label": "Duration",
+        "value": "4 - 5 hrs",
+        "subtext": "Round trip",
+        "icon": "clock"
+      },
+      {
+        "label": "Advisory",
+        "value": "Dry Days",
+        "subtext": "Avoid heavy rain",
+        "icon": "mountain"
+      }
+    ],
+    "logisticsTitle": "Trek Logistics",
+    "logistics": [
+      {
+        "label": "Base Village",
+        "value": "Nirgudpada / Harshewadi"
+      },
+      {
+        "label": "From Nashik",
+        "value": "~40 km"
+      },
+      {
+        "label": "Guide",
+        "value": "Recommended"
+      }
+    ],
+    "promoCard": {
+      "eyebrow": "Adventure Safety",
+      "title": "Plan With a Local Guide",
+      "description": "Start early and avoid climbing the exposed rock staircase during heavy monsoon downpours.",
+      "buttonText": "Book Transport",
+      "buttonHref": "/services/tour-and-travels"
+    },
+    "highlights": [
+      {
+        "variant": "light",
+        "icon": "fort",
+        "title": "80° Staircase",
+        "description": "Iconic rock-cut steps carved directly into the cliff face."
+      },
+      {
+        "variant": "peach",
+        "icon": "mountain",
+        "title": "Triangular Peak",
+        "description": "Sharp ridge silhouette visible across the Trimbak range."
+      },
+      {
+        "variant": "dark",
+        "icon": "etiquette",
+        "title": "Safety First",
+        "description": "Wear high-grip shoes and travel in a small guided group."
+      }
+    ]
+  },
+  {
+    "slug": "someshwar-temple",
+    "name": "Someshwar Temple & Waterfall",
+    "category": "temple",
+    "distanceKm": 8,
+    "badge": "Riverside Temple",
+    "overviewTitle": "Godavari Temple & Seasonal Waterfall",
+    "summary": "A Shiva temple on the Godavari on Gangapur Road, with the seasonal Dudhsagar waterfall nearby.",
+    "body": [
+      "A Shiva temple on the Godavari on Gangapur Road, with the seasonal Dudhsagar waterfall nearby.",
+      "A pleasant riverside spot with boating and gardens, popular with families in the monsoon.",
+      "Timings and access can change during the Kumbh. Check local notices before you travel."
+    ],
+    "image": "/images/attractions/someshwar-temple.jpg",
+    "mapsQuery": "Someshwar Temple, Nashik",
+    "ctaText": "Book a tour",
+    "ctaHref": "/services/tour-and-travels",
+    "metrics": [
+      {
+        "label": "Distance",
+        "value": "~8 km",
+        "subtext": "Gangapur Road",
+        "icon": "mapPin"
+      },
+      {
+        "label": "Highlight",
+        "value": "Dudhsagar",
+        "subtext": "Seasonal waterfall",
+        "icon": "droplets"
+      },
+      {
+        "label": "Best For",
+        "value": "Families",
+        "subtext": "Gardens & boating",
+        "icon": "users"
+      },
+      {
+        "label": "Best Time",
+        "value": "Morning / Eve",
+        "subtext": "Pleasant breeze",
+        "icon": "clock"
+      }
+    ],
+    "logisticsTitle": "Visitor Logistics",
+    "logistics": [
+      {
+        "label": "From Nashik CBS",
+        "value": "~8 km"
+      },
+      {
+        "label": "Entry Fee",
+        "value": "Free"
+      },
+      {
+        "label": "Best Season",
+        "value": "Monsoon & Winter"
+      }
+    ],
+    "promoCard": {
+      "eyebrow": "Family Spot",
+      "title": "Pair with Gangapur Road",
+      "description": "Easy afternoon stop combining riverside darshan and scenic gardens.",
+      "buttonText": "Book a Tour",
+      "buttonHref": "/services/tour-and-travels"
+    },
+    "highlights": [
+      {
+        "variant": "light",
+        "icon": "landmark",
+        "title": "Shiva Temple",
+        "description": "Serene riverbank temple surrounded by mature trees."
+      },
+      {
+        "variant": "peach",
+        "icon": "droplets",
+        "title": "Dudhsagar Falls",
+        "description": "Wide seasonal cascade active during the rainy season."
+      },
+      {
+        "variant": "dark",
+        "icon": "users",
+        "title": "Family Friendly",
+        "description": "Relaxed open spaces suitable for children and elders."
+      }
+    ]
+  },
+  {
+    "slug": "muktidham",
+    "name": "Muktidham Temple",
+    "category": "temple",
+    "distanceKm": 9,
+    "badge": "Marble Temple",
+    "overviewTitle": "12 Jyotirlinga Replicas at Nashik Road",
+    "summary": "A white-marble temple at Nashik Road with replicas of the twelve Jyotirlingas.",
+    "body": [
+      "A white-marble temple at Nashik Road with replicas of the twelve Jyotirlingas.",
+      "The walls carry verses of the Bhagavad Gita. Convenient to visit on arrival at Nashik Road station.",
+      "Timings and access can change during the Kumbh. Check local notices before you travel."
+    ],
+    "image": "/images/attractions/muktidham.jpg",
+    "mapsQuery": "Muktidham Temple, Nashik Road",
+    "ctaText": "Book a tour",
+    "ctaHref": "/services/tour-and-travels",
+    "metrics": [
+      {
+        "label": "Distance",
+        "value": "~9 km",
+        "subtext": "Nashik Road",
+        "icon": "mapPin"
+      },
+      {
+        "label": "Architecture",
+        "value": "White Marble",
+        "subtext": "Makrana marble",
+        "icon": "landmark"
+      },
+      {
+        "label": "Highlight",
+        "value": "12 Replicas",
+        "subtext": "All Jyotirlingas",
+        "icon": "sparkles"
+      },
+      {
+        "label": "From Station",
+        "value": "~1 km",
+        "subtext": "Nashik Road Rly",
+        "icon": "train"
+      }
+    ],
+    "logisticsTitle": "Visitor Logistics",
+    "logistics": [
+      {
+        "label": "Nashik Road Rly",
+        "value": "~1 km"
+      },
+      {
+        "label": "Timings",
+        "value": "~07:00 - 20:00"
+      },
+      {
+        "label": "Entry Fee",
+        "value": "Free"
+      }
+    ],
+    "promoCard": {
+      "eyebrow": "Rail Arrival Stop",
+      "title": "First Stop from the Station",
+      "description": "Conveniently located just minutes from Nashik Road railway station.",
+      "buttonText": "Book a Tour",
+      "buttonHref": "/services/tour-and-travels"
+    },
+    "highlights": [
+      {
+        "variant": "light",
+        "icon": "landmark",
+        "title": "All 12 Jyotirlingas",
+        "description": "Built to exact scale replicas within a single marble complex."
+      },
+      {
+        "variant": "peach",
+        "icon": "sparkles",
+        "title": "Gita Verses",
+        "description": "All 18 chapters of the Bhagavad Gita are inscribed on the walls."
+      },
+      {
+        "variant": "dark",
+        "icon": "train",
+        "title": "Station Proximity",
+        "description": "Easy to visit before departing Nashik by train."
+      }
+    ]
+  },
+  {
+    "slug": "saptashrungi",
+    "name": "Saptashrungi Devi, Vani",
+    "category": "temple",
+    "distanceKm": 60,
+    "badge": "Shakti Peetha",
+    "overviewTitle": "Hilltop Shrine of Goddess Saptashrungi",
+    "summary": "One of the Shakti Peethas of Maharashtra, a hilltop shrine of the eighteen-armed Goddess Saptashrungi.",
+    "body": [
+      "One of the Shakti Peethas of Maharashtra, a hilltop shrine of the eighteen-armed Goddess Saptashrungi.",
+      "Reach by road to the foot of the hill, then by steps or the funicular trolley. A half-day trip from Nashik.",
+      "Timings and access can change during the Kumbh. Check local notices before you travel."
+    ],
+    "image": "/images/attractions/saptashrungi.jpg",
+    "mapsQuery": "Saptashrungi Devi Temple, Vani",
+    "ctaText": "Book a tour",
+    "ctaHref": "/services/tour-and-travels",
+    "metrics": [
+      {
+        "label": "Distance",
+        "value": "~60 km",
+        "subtext": "North of Nashik",
+        "icon": "mapPin"
+      },
+      {
+        "label": "Access",
+        "value": "Funicular",
+        "subtext": "Or ~510 stone steps",
+        "icon": "mountain"
+      },
+      {
+        "label": "Trip Length",
+        "value": "Half Day",
+        "subtext": "5 - 6 hrs return",
+        "icon": "clock"
+      },
+      {
+        "label": "Significance",
+        "value": "Shakti Peetha",
+        "subtext": "18-armed Goddess",
+        "icon": "sparkles"
+      }
+    ],
+    "logisticsTitle": "Visitor Logistics",
+    "logistics": [
+      {
+        "label": "From Nashik",
+        "value": "~60 km (~1.5 hr)"
+      },
+      {
+        "label": "Funicular",
+        "value": "Available for elders"
+      },
+      {
+        "label": "Darshan Hours",
+        "value": "~05:00 - 21:00"
+      }
+    ],
+    "promoCard": {
+      "eyebrow": "Shakti Peetha Trip",
+      "title": "Round-Trip Cab to Vani",
+      "description": "Travel comfortably with family to Saptashrungi Gad with flexible return timing.",
+      "buttonText": "Book a Tour",
+      "buttonHref": "/services/tour-and-travels"
+    },
+    "highlights": [
+      {
+        "variant": "light",
+        "icon": "sparkles",
+        "title": "Sacred Idol",
+        "description": "Eighteen-armed deity carved directly into the mountain cliff."
+      },
+      {
+        "variant": "peach",
+        "icon": "mountain",
+        "title": "Funicular Option",
+        "description": "Makes the hilltop shrine accessible for senior citizens."
+      },
+      {
+        "variant": "dark",
+        "icon": "clock",
+        "title": "Half-Day Trip",
+        "description": "Leave early morning from Nashik for a comfortable return."
+      }
+    ]
+  },
+  {
+    "slug": "kushavarta-kund",
+    "name": "Kushavarta Kund, Trimbakeshwar",
+    "category": "temple",
+    "distanceKm": 30,
+    "badge": "Shaiva Amrit Snan",
+    "overviewTitle": "Sacred Tank of Trimbakeshwar",
+    "summary": "The sacred tank in Trimbakeshwar where the Godavari is believed to re-emerge, and the Shaiva Amrit Snan site.",
+    "body": [
+      "The sacred tank in Trimbakeshwar where the Godavari is believed to re-emerge, and the Shaiva Amrit Snan site.",
+      "Pilgrims bathe here before darshan at the Jyotirlinga. On 12 September 2027 the akhadas bathe first.",
+      "Timings and access can change during the Kumbh. Check local notices before you travel."
+    ],
+    "image": "/images/attractions/kushavarta-kund.jpg",
+    "mapsQuery": "Kushavarta Kund, Trimbakeshwar",
+    "ctaText": "Book a tour",
+    "ctaHref": "/services/tour-and-travels",
+    "metrics": [
+      {
+        "label": "Distance",
+        "value": "~30 km",
+        "subtext": "Trimbakeshwar",
+        "icon": "mapPin"
+      },
+      {
+        "label": "Shaiva Snan",
+        "value": "12 Sep 2027",
+        "subtext": "Akhadas bathe first",
+        "icon": "calendar"
+      },
+      {
+        "label": "From Temple",
+        "value": "~350 m",
+        "subtext": "5 min walk",
+        "icon": "compass"
+      },
+      {
+        "label": "Purpose",
+        "value": "Holy Dip",
+        "subtext": "Before darshan",
+        "icon": "droplets"
+      }
+    ],
+    "logisticsTitle": "Visitor Logistics",
+    "logistics": [
+      {
+        "label": "Trimbak Temple",
+        "value": "~350 m"
+      },
+      {
+        "label": "Trimbak Bus Stand",
+        "value": "~700 m"
+      },
+      {
+        "label": "Entry Fee",
+        "value": "Free"
+      }
+    ],
+    "promoCard": {
+      "eyebrow": "Snan Advisory",
+      "title": "Plan Around Akhada Priority",
+      "description": "On Shaiva Amrit Snan mornings, general pilgrims enter Kushavarta after Akhada barricades open.",
+      "buttonText": "View Snan Dates",
+      "buttonHref": "/amrit-snan"
+    },
+    "highlights": [
+      {
+        "variant": "light",
+        "icon": "droplets",
+        "title": "Sacred Tank",
+        "description": "Stepped stone kund where the Godavari is believed to re-emerge."
+      },
+      {
+        "variant": "peach",
+        "icon": "landmark",
+        "title": "Jyotirlinga Link",
+        "description": "Traditional bathing spot right before Trimbakeshwar darshan."
+      },
+      {
+        "variant": "dark",
+        "icon": "users",
+        "title": "Akhada Site",
+        "description": "Hosts the historic Shaiva Akhada processions during Simhastha."
+      }
+    ]
+  }
+]

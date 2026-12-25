@@ -1,0 +1,1029 @@
+[
+  {
+    "id": "hotel-1",
+    "slug": "sample-hotel-1",
+    "category": "hotel",
+    "name": "Hotel Seven Heaven",
+    "area": "Nashik",
+    "summary": "Sample hotel listing. Replace this with a real business from your CMS.",
+    "description": "We at Golden Jubilee Hospitality Pvt Ltd take immennse pleasure in introducing to you Hotel Seven Heaven, (A Perfect blend of Comfort & Luxury) We are proud to call ourselves one of the best Boutique hotel in Nasik, Our main advantage is the location of our Property being close proximity to the City. We are located only 1/2km from Pandavleni, 1 km from Ambad Industrial Hub, 4 kms from Panchvati, 10 kms from Nasik Railway Station & 12 kms from Ozar Airport. Hospitality being our motto, we ensure the latest facilities & technology to our guest. We welcome each and every one, to our small world of Seven Heaven",
+    "address": "Mumbai Rd, Dnyaneshwar Nagar, Pathardi Phata, Nashik, Maharashtra 422009, India",
+    "phone": "0123456789",
+    "whatsapp": "0123456789",
+    "priceFrom": null,
+    "tags": [
+      "sample",
+      "hotel"
+    ],
+    "amenities": [
+      "WiFi",
+      "AC",
+      "Hot Water",
+      "Parking",
+      "Room Service"
+    ],
+    "image": [
+      "/images/categories/hotel.jpg",
+      "/images/categories/lodge.jpg",
+      "/images/categories/resort.jpg"
+    ],
+    "isSample": true
+  },
+  {
+    "id": "hotel-2",
+    "slug": "sample-hotel-2",
+    "category": "hotel",
+    "name": "Hotel Listing 2 (Sample)",
+    "area": "Nashik",
+    "summary": "Sample hotel listing. Replace this with a real business from your CMS.",
+    "description": "This is a sample listing so you can see the page layout. Add the real description, services, timings and photos of the hotel here.",
+    "address": "[Address]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "sample",
+      "hotel"
+    ],
+    "amenities": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/hotel.jpg",
+    "isSample": true
+  },
+  {
+    "id": "hotel-3",
+    "slug": "sample-hotel-3",
+    "category": "hotel",
+    "name": "Hotel Listing 3 (Sample)",
+    "area": "Nashik",
+    "summary": "Sample hotel listing. Replace this with a real business from your CMS.",
+    "description": "This is a sample listing so you can see the page layout. Add the real description, services, timings and photos of the hotel here.",
+    "address": "[Address]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "sample",
+      "hotel"
+    ],
+    "amenities": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/hotel.jpg",
+    "isSample": true
+  },
+  {
+    "id": "lodge-1",
+    "slug": "sample-lodge-1",
+    "category": "lodge",
+    "name": "Hotel Sai Yatri",
+    "area": "Nashik",
+    "summary": "Sample lodge listing. Replace this with a real business from your CMS.",
+    "description": [
+      "Hotel Sai Yatri – Best Lodging Service in Trimbakeshwar",
+      "Planning your visit to Nashik Kumbh Mela 2027 and Trimbakeshwar Jyotirlinga? Hotel Sai Yatri offers comfortable lodging in Trimbakeshwar, making it a convenient stay option for pilgrims, devotees, families and travellers.",
+      "Located in the Trimbakeshwar area, Hotel Sai Yatri is suitable for visitors coming for Kumbh Mela, temple darshan, pilgrimage and sightseeing. Enjoy a comfortable stay while exploring Trimbakeshwar and nearby attractions during your Nashik Kumbh Mela 2027 journey."
+    ],
+    "descriptionList": [
+      "Ideal for Kumbh Mela pilgrims & devotees",
+      "Comfortable lodging in Trimbakeshwar",
+      "Convenient for Trimbakeshwar Temple Darshan",
+      "Great stay option for your Nashik–Trimbakeshwar visit"
+    ],
+    "address": "[Address]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "sample",
+      "lodge"
+    ],
+    "amenities": [
+      "WiFi",
+      "AC",
+      "Hot Water",
+      "Parking",
+      "Generator",
+      "Room Service"
+    ],
+    "image": "/images/categories/lodge.jpg",
+    "isSample": true
+  },
+  {
+    "id": "lodge-2",
+    "slug": "sample-lodge-2",
+    "category": "lodge",
+    "name": "Lodge Listing 2 (Sample)",
+    "area": "Nashik",
+    "summary": "Sample lodge listing. Replace this with a real business from your CMS.",
+    "description": "This is a sample listing so you can see the page layout. Add the real description, services, timings and photos of the lodge here.",
+    "address": "[Address]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "sample",
+      "lodge"
+    ],
+    "amenities": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/lodge.jpg",
+    "isSample": true
+  },
+  {
+    "id": "lodge-3",
+    "slug": "sample-lodge-3",
+    "category": "lodge",
+    "name": "Lodge Listing 3 (Sample)",
+    "area": "Nashik",
+    "summary": "Sample lodge listing. Replace this with a real business from your CMS.",
+    "description": "This is a sample listing so you can see the page layout. Add the real description, services, timings and photos of the lodge here.",
+    "address": "[Address]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "sample",
+      "lodge"
+    ],
+    "amenities": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/lodge.jpg",
+    "isSample": true
+  },
+  {
+    "id": "resort-and-villas-1",
+    "slug": "sample-resort-and-villas-1",
+    "category": "resort-and-villas",
+    "name": "Resort & Villas Listing 1 (Sample)",
+    "area": "Nashik",
+    "summary": "Sample resort & villas listing. Replace this with a real business from your CMS.",
+    "description": "This is a sample listing so you can see the page layout. Add the real description, services, timings and photos of the resort & villas here.",
+    "address": "[Address]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "sample",
+      "resort & villas"
+    ],
+    "amenities": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/resort.jpg",
+    "isSample": true
+  },
+  {
+    "id": "resort-and-villas-2",
+    "slug": "sample-resort-and-villas-2",
+    "category": "resort-and-villas",
+    "name": "Resort & Villas Listing 2 (Sample)",
+    "area": "Nashik",
+    "summary": "Sample resort & villas listing. Replace this with a real business from your CMS.",
+    "description": "This is a sample listing so you can see the page layout. Add the real description, services, timings and photos of the resort & villas here.",
+    "address": "[Address]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "sample",
+      "resort & villas"
+    ],
+    "amenities": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/resort.jpg",
+    "isSample": true
+  },
+  {
+    "id": "resort-and-villas-3",
+    "slug": "sample-resort-and-villas-3",
+    "category": "resort-and-villas",
+    "name": "Resort & Villas Listing 3 (Sample)",
+    "area": "Nashik",
+    "summary": "Sample resort & villas listing. Replace this with a real business from your CMS.",
+    "description": "This is a sample listing so you can see the page layout. Add the real description, services, timings and photos of the resort & villas here.",
+    "address": "[Address]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "sample",
+      "resort & villas"
+    ],
+    "amenities": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/resort.jpg",
+    "isSample": true
+  },
+  {
+    "id": "tent-booking-1",
+    "slug": "sample-tent-booking-1",
+    "category": "tent-booking",
+    "name": "Tent Booking Listing 1 (Sample)",
+    "area": "Nashik",
+    "summary": "Sample tent booking listing. Replace this with a real business from your CMS.",
+    "description": "This is a sample listing so you can see the page layout. Add the real description, services, timings and photos of the tent booking here.",
+    "address": "[Address]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "sample",
+      "tent booking"
+    ],
+    "amenities": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/tent.jpg",
+    "isSample": true
+  },
+  {
+    "id": "tent-booking-2",
+    "slug": "sample-tent-booking-2",
+    "category": "tent-booking",
+    "name": "Tent Booking Listing 2 (Sample)",
+    "area": "Nashik",
+    "summary": "Sample tent booking listing. Replace this with a real business from your CMS.",
+    "description": "This is a sample listing so you can see the page layout. Add the real description, services, timings and photos of the tent booking here.",
+    "address": "[Address]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "sample",
+      "tent booking"
+    ],
+    "amenities": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/tent.jpg",
+    "isSample": true
+  },
+  {
+    "id": "tent-booking-3",
+    "slug": "sample-tent-booking-3",
+    "category": "tent-booking",
+    "name": "Tent Booking Listing 3 (Sample)",
+    "area": "Nashik",
+    "summary": "Sample tent booking listing. Replace this with a real business from your CMS.",
+    "description": "This is a sample listing so you can see the page layout. Add the real description, services, timings and photos of the tent booking here.",
+    "address": "[Address]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "sample",
+      "tent booking"
+    ],
+    "amenities": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/tent.jpg",
+    "isSample": true
+  },
+  {
+    "id": "restaurant-1",
+    "slug": "sample-restaurant-1",
+    "category": "restaurant",
+    "name": "Restaurant Listing 1 (Sample)",
+    "area": "Nashik",
+    "summary": "Sample restaurant listing. Replace this with a real business from your CMS.",
+    "description": "This is a sample listing so you can see the page layout. Add the real description, services, timings and photos of the restaurant here.",
+    "address": "[Address]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "sample",
+      "restaurant"
+    ],
+    "amenities": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/restaurant.jpg",
+    "isSample": true
+  },
+  {
+    "id": "restaurant-2",
+    "slug": "sample-restaurant-2",
+    "category": "restaurant",
+    "name": "Restaurant Listing 2 (Sample)",
+    "area": "Nashik",
+    "summary": "Sample restaurant listing. Replace this with a real business from your CMS.",
+    "description": "This is a sample listing so you can see the page layout. Add the real description, services, timings and photos of the restaurant here.",
+    "address": "[Address]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "sample",
+      "restaurant"
+    ],
+    "amenities": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/restaurant.jpg",
+    "isSample": true
+  },
+  {
+    "id": "restaurant-3",
+    "slug": "sample-restaurant-3",
+    "category": "restaurant",
+    "name": "Restaurant Listing 3 (Sample)",
+    "area": "Nashik",
+    "summary": "Sample restaurant listing. Replace this with a real business from your CMS.",
+    "description": "This is a sample listing so you can see the page layout. Add the real description, services, timings and photos of the restaurant here.",
+    "address": "[Address]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "sample",
+      "restaurant"
+    ],
+    "amenities": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/restaurant.jpg",
+    "isSample": true
+  },
+  {
+    "id": "entertainment-in-nashik-1",
+    "slug": "sample-entertainment-in-nashik-1",
+    "category": "entertainment-in-nashik",
+    "name": "Entertainment in Nashik Listing 1 (Sample)",
+    "area": "Nashik",
+    "summary": "Sample entertainment in nashik listing. Replace this with a real business from your CMS.",
+    "description": "This is a sample listing so you can see the page layout. Add the real description, services, timings and photos of the entertainment in nashik here.",
+    "address": "[Address]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "sample",
+      "entertainment in nashik"
+    ],
+    "amenities": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/entertainment.jpg",
+    "isSample": true
+  },
+  {
+    "id": "entertainment-in-nashik-2",
+    "slug": "sample-entertainment-in-nashik-2",
+    "category": "entertainment-in-nashik",
+    "name": "Entertainment in Nashik Listing 2 (Sample)",
+    "area": "Nashik",
+    "summary": "Sample entertainment in nashik listing. Replace this with a real business from your CMS.",
+    "description": "This is a sample listing so you can see the page layout. Add the real description, services, timings and photos of the entertainment in nashik here.",
+    "address": "[Address]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "sample",
+      "entertainment in nashik"
+    ],
+    "amenities": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/entertainment.jpg",
+    "isSample": true
+  },
+  {
+    "id": "entertainment-in-nashik-3",
+    "slug": "sample-entertainment-in-nashik-3",
+    "category": "entertainment-in-nashik",
+    "name": "Entertainment in Nashik Listing 3 (Sample)",
+    "area": "Nashik",
+    "summary": "Sample entertainment in nashik listing. Replace this with a real business from your CMS.",
+    "description": "This is a sample listing so you can see the page layout. Add the real description, services, timings and photos of the entertainment in nashik here.",
+    "address": "[Address]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "sample",
+      "entertainment in nashik"
+    ],
+    "amenities": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/entertainment.jpg",
+    "isSample": true
+  },
+  {
+    "id": "pandit-in-nashik-1",
+    "slug": "sample-pandit-in-nashik-1",
+    "category": "pandit-in-nashik",
+    "name": "Pandit in Nashik Listing 1 (Sample)",
+    "area": "Nashik",
+    "summary": "Sample pandit in nashik listing. Replace this with a real business from your CMS.",
+    "description": "This is a sample listing so you can see the page layout. Add the real description, services, timings and photos of the pandit in nashik here.",
+    "address": "[Address]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "sample",
+      "pandit in nashik"
+    ],
+    "amenities": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/pandit.jpg",
+    "isSample": true
+  },
+  {
+    "id": "pandit-in-nashik-2",
+    "slug": "sample-pandit-in-nashik-2",
+    "category": "pandit-in-nashik",
+    "name": "Pandit in Nashik Listing 2 (Sample)",
+    "area": "Nashik",
+    "summary": "Sample pandit in nashik listing. Replace this with a real business from your CMS.",
+    "description": "This is a sample listing so you can see the page layout. Add the real description, services, timings and photos of the pandit in nashik here.",
+    "address": "[Address]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "sample",
+      "pandit in nashik"
+    ],
+    "amenities": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/pandit.jpg",
+    "isSample": true
+  },
+  {
+    "id": "pandit-in-nashik-3",
+    "slug": "sample-pandit-in-nashik-3",
+    "category": "pandit-in-nashik",
+    "name": "Pandit in Nashik Listing 3 (Sample)",
+    "area": "Nashik",
+    "summary": "Sample pandit in nashik listing. Replace this with a real business from your CMS.",
+    "description": "This is a sample listing so you can see the page layout. Add the real description, services, timings and photos of the pandit in nashik here.",
+    "address": "[Address]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "sample",
+      "pandit in nashik"
+    ],
+    "amenities": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/pandit.jpg",
+    "isSample": true
+  },
+  {
+    "id": "pandit-in-trimbakeshwar-1",
+    "slug": "sample-pandit-in-trimbakeshwar-1",
+    "category": "pandit-in-trimbakeshwar",
+    "name": "Pandit in Trimbakeshwar Listing 1 (Sample)",
+    "area": "Trimbakeshwar",
+    "summary": "Sample pandit in trimbakeshwar listing. Replace this with a real business from your CMS.",
+    "description": "This is a sample listing so you can see the page layout. Add the real description, services, timings and photos of the pandit in trimbakeshwar here.",
+    "address": "[Address]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "sample",
+      "pandit in trimbakeshwar"
+    ],
+    "amenities": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/trimbak-pandit.jpg",
+    "isSample": true
+  },
+  {
+    "id": "pandit-in-trimbakeshwar-2",
+    "slug": "sample-pandit-in-trimbakeshwar-2",
+    "category": "pandit-in-trimbakeshwar",
+    "name": "Pandit in Trimbakeshwar Listing 2 (Sample)",
+    "area": "Trimbakeshwar",
+    "summary": "Sample pandit in trimbakeshwar listing. Replace this with a real business from your CMS.",
+    "description": "This is a sample listing so you can see the page layout. Add the real description, services, timings and photos of the pandit in trimbakeshwar here.",
+    "address": "[Address]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "sample",
+      "pandit in trimbakeshwar"
+    ],
+    "amenities": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/trimbak-pandit.jpg",
+    "isSample": true
+  },
+  {
+    "id": "pandit-in-trimbakeshwar-3",
+    "slug": "sample-pandit-in-trimbakeshwar-3",
+    "category": "pandit-in-trimbakeshwar",
+    "name": "Pandit in Trimbakeshwar Listing 3 (Sample)",
+    "area": "Trimbakeshwar",
+    "summary": "Sample pandit in trimbakeshwar listing. Replace this with a real business from your CMS.",
+    "description": "This is a sample listing so you can see the page layout. Add the real description, services, timings and photos of the pandit in trimbakeshwar here.",
+    "address": "[Address]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "sample",
+      "pandit in trimbakeshwar"
+    ],
+    "amenities": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/trimbak-pandit.jpg",
+    "isSample": true
+  },
+  {
+    "id": "astrologer-1",
+    "slug": "sample-astrologer-1",
+    "category": "astrologer",
+    "name": "Astrologer Listing 1 (Sample)",
+    "area": "Nashik",
+    "summary": "Sample astrologer listing. Replace this with a real business from your CMS.",
+    "description": "This is a sample listing so you can see the page layout. Add the real description, services, timings and photos of the astrologer here.",
+    "address": "[Address]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "sample",
+      "astrologer"
+    ],
+    "amenities": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/astrologer.jpg",
+    "isSample": true
+  },
+  {
+    "id": "astrologer-2",
+    "slug": "sample-astrologer-2",
+    "category": "astrologer",
+    "name": "Astrologer Listing 2 (Sample)",
+    "area": "Nashik",
+    "summary": "Sample astrologer listing. Replace this with a real business from your CMS.",
+    "description": "This is a sample listing so you can see the page layout. Add the real description, services, timings and photos of the astrologer here.",
+    "address": "[Address]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "sample",
+      "astrologer"
+    ],
+    "amenities": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/astrologer.jpg",
+    "isSample": true
+  },
+  {
+    "id": "astrologer-3",
+    "slug": "sample-astrologer-3",
+    "category": "astrologer",
+    "name": "Astrologer Listing 3 (Sample)",
+    "area": "Nashik",
+    "summary": "Sample astrologer listing. Replace this with a real business from your CMS.",
+    "description": "This is a sample listing so you can see the page layout. Add the real description, services, timings and photos of the astrologer here.",
+    "address": "[Address]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "sample",
+      "astrologer"
+    ],
+    "amenities": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/astrologer.jpg",
+    "isSample": true
+  },
+  {
+    "id": "nashik-famous-places-1",
+    "slug": "sample-nashik-famous-places-1",
+    "category": "nashik-famous-places",
+    "name": "Nashik Famous Places Listing 1 (Sample)",
+    "area": "Nashik",
+    "summary": "Sample nashik famous places listing. Replace this with a real business from your CMS.",
+    "description": "This is a sample listing so you can see the page layout. Add the real description, services, timings and photos of the nashik famous places here.",
+    "address": "[Address]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "sample",
+      "nashik famous places"
+    ],
+    "amenities": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/places.jpg",
+    "isSample": true
+  },
+  {
+    "id": "nashik-famous-places-2",
+    "slug": "sample-nashik-famous-places-2",
+    "category": "nashik-famous-places",
+    "name": "Nashik Famous Places Listing 2 (Sample)",
+    "area": "Nashik",
+    "summary": "Sample nashik famous places listing. Replace this with a real business from your CMS.",
+    "description": "This is a sample listing so you can see the page layout. Add the real description, services, timings and photos of the nashik famous places here.",
+    "address": "[Address]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "sample",
+      "nashik famous places"
+    ],
+    "amenities": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/places.jpg",
+    "isSample": true
+  },
+  {
+    "id": "nashik-famous-places-3",
+    "slug": "sample-nashik-famous-places-3",
+    "category": "nashik-famous-places",
+    "name": "Nashik Famous Places Listing 3 (Sample)",
+    "area": "Nashik",
+    "summary": "Sample nashik famous places listing. Replace this with a real business from your CMS.",
+    "description": "This is a sample listing so you can see the page layout. Add the real description, services, timings and photos of the nashik famous places here.",
+    "address": "[Address]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "sample",
+      "nashik famous places"
+    ],
+    "amenities": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/places.jpg",
+    "isSample": true
+  },
+  {
+    "id": "tour-and-travels-1",
+    "slug": "sample-tour-and-travels-1",
+    "category": "tour-and-travels",
+    "name": "Tour & Travels Listing 1 (Sample)",
+    "area": "Nashik",
+    "summary": "Sample tour & travels listing. Replace this with a real business from your CMS.",
+    "description": "This is a sample listing so you can see the page layout. Add the real description, services, timings and photos of the tour & travels here.",
+    "address": "[Address]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "sample",
+      "tour & travels"
+    ],
+    "amenities": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/tour.jpg",
+    "isSample": true
+  },
+  {
+    "id": "tour-and-travels-2",
+    "slug": "sample-tour-and-travels-2",
+    "category": "tour-and-travels",
+    "name": "Tour & Travels Listing 2 (Sample)",
+    "area": "Nashik",
+    "summary": "Sample tour & travels listing. Replace this with a real business from your CMS.",
+    "description": "This is a sample listing so you can see the page layout. Add the real description, services, timings and photos of the tour & travels here.",
+    "address": "[Address]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "sample",
+      "tour & travels"
+    ],
+    "amenities": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/tour.jpg",
+    "isSample": true
+  },
+  {
+    "id": "tour-and-travels-3",
+    "slug": "sample-tour-and-travels-3",
+    "category": "tour-and-travels",
+    "name": "Tour & Travels Listing 3 (Sample)",
+    "area": "Nashik",
+    "summary": "Sample tour & travels listing. Replace this with a real business from your CMS.",
+    "description": "This is a sample listing so you can see the page layout. Add the real description, services, timings and photos of the tour & travels here.",
+    "address": "[Address]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "sample",
+      "tour & travels"
+    ],
+    "amenities": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/tour.jpg",
+    "isSample": true
+  },
+  {
+    "id": "car-rental-1",
+    "slug": "sample-car-rental-1",
+    "category": "car-rental",
+    "name": "Car Rental Listing 1 (Sample)",
+    "area": "Nashik",
+    "summary": "Sample car rental listing. Replace this with a real business from your CMS.",
+    "description": "This is a sample listing so you can see the page layout. Add the real description, services, timings and photos of the car rental here.",
+    "address": "[Address]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "sample",
+      "car rental"
+    ],
+    "amenities": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/car.jpg",
+    "isSample": true
+  },
+  {
+    "id": "car-rental-2",
+    "slug": "sample-car-rental-2",
+    "category": "car-rental",
+    "name": "Car Rental Listing 2 (Sample)",
+    "area": "Nashik",
+    "summary": "Sample car rental listing. Replace this with a real business from your CMS.",
+    "description": "This is a sample listing so you can see the page layout. Add the real description, services, timings and photos of the car rental here.",
+    "address": "[Address]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "sample",
+      "car rental"
+    ],
+    "amenities": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/car.jpg",
+    "isSample": true
+  },
+  {
+    "id": "car-rental-3",
+    "slug": "sample-car-rental-3",
+    "category": "car-rental",
+    "name": "Car Rental Listing 3 (Sample)",
+    "area": "Nashik",
+    "summary": "Sample car rental listing. Replace this with a real business from your CMS.",
+    "description": "This is a sample listing so you can see the page layout. Add the real description, services, timings and photos of the car rental here.",
+    "address": "[Address]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "sample",
+      "car rental"
+    ],
+    "amenities": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/car.jpg",
+    "isSample": true
+  },
+  {
+    "id": "bike-rental-1",
+    "slug": "sample-bike-rental-1",
+    "category": "bike-rental",
+    "name": "Bike Rental Listing 1 (Sample)",
+    "area": "Nashik",
+    "summary": "Sample bike rental listing. Replace this with a real business from your CMS.",
+    "description": "This is a sample listing so you can see the page layout. Add the real description, services, timings and photos of the bike rental here.",
+    "address": "[Address]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "sample",
+      "bike rental"
+    ],
+    "amenities": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/bike.jpg",
+    "isSample": true
+  },
+  {
+    "id": "bike-rental-2",
+    "slug": "sample-bike-rental-2",
+    "category": "bike-rental",
+    "name": "Bike Rental Listing 2 (Sample)",
+    "area": "Nashik",
+    "summary": "Sample bike rental listing. Replace this with a real business from your CMS.",
+    "description": "This is a sample listing so you can see the page layout. Add the real description, services, timings and photos of the bike rental here.",
+    "address": "[Address]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "sample",
+      "bike rental"
+    ],
+    "amenities": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/bike.jpg",
+    "isSample": true
+  },
+  {
+    "id": "bike-rental-3",
+    "slug": "sample-bike-rental-3",
+    "category": "bike-rental",
+    "name": "Bike Rental Listing 3 (Sample)",
+    "area": "Nashik",
+    "summary": "Sample bike rental listing. Replace this with a real business from your CMS.",
+    "description": "This is a sample listing so you can see the page layout. Add the real description, services, timings and photos of the bike rental here.",
+    "address": "[Address]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "sample",
+      "bike rental"
+    ],
+    "amenities": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/bike.jpg",
+    "isSample": true
+  },
+  {
+    "id": "hospital-1",
+    "slug": "sample-hospital-1",
+    "category": "hospital",
+    "name": "Hospital Listing 1 (Sample)",
+    "area": "Nashik",
+    "summary": "Sample hospital listing. Replace this with a real business from your CMS.",
+    "description": "This is a sample listing so you can see the page layout. Add the real description, services, timings and photos of the hospital here.",
+    "address": "[Address]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "sample",
+      "hospital"
+    ],
+    "amenities": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/hospital.jpg",
+    "isSample": true
+  },
+  {
+    "id": "hospital-2",
+    "slug": "sample-hospital-2",
+    "category": "hospital",
+    "name": "Hospital Listing 2 (Sample)",
+    "area": "Nashik",
+    "summary": "Sample hospital listing. Replace this with a real business from your CMS.",
+    "description": "This is a sample listing so you can see the page layout. Add the real description, services, timings and photos of the hospital here.",
+    "address": "[Address]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "sample",
+      "hospital"
+    ],
+    "amenities": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/hospital.jpg",
+    "isSample": true
+  },
+  {
+    "id": "hospital-3",
+    "slug": "sample-hospital-3",
+    "category": "hospital",
+    "name": "Hospital Listing 3 (Sample)",
+    "area": "Nashik",
+    "summary": "Sample hospital listing. Replace this with a real business from your CMS.",
+    "description": "This is a sample listing so you can see the page layout. Add the real description, services, timings and photos of the hospital here.",
+    "address": "[Address]",
+    "phone": "[Phone]",
+    "whatsapp": "",
+    "priceFrom": null,
+    "tags": [
+      "sample",
+      "hospital"
+    ],
+    "amenities": [
+      "Add amenity 1",
+      "Add amenity 2",
+      "Add amenity 3"
+    ],
+    "image": "/images/categories/hospital.jpg",
+    "isSample": true
+  }
+]

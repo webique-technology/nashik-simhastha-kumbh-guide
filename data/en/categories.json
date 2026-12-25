@@ -1,0 +1,212 @@
+{
+  "groups": [
+    {
+      "id": "stay",
+      "num": "1",
+      "title": "Where to Stay",
+      "desc": "Rooms for every budget, close to the ghats and the Mela grounds.",
+      "theme": {
+        "bg": "#FFF1E0",
+        "border": "#F5C99A",
+        "ink": "#8A3A06",
+        "solid": "#B84A08",
+        "tile": "#FFD9B0"
+      }
+    },
+    {
+      "id": "food",
+      "num": "2",
+      "title": "Food & Entertainment",
+      "desc": "Where to eat well and unwind between darshans.",
+      "theme": {
+        "bg": "#EAF6EE",
+        "border": "#A9D8BC",
+        "ink": "#14573A",
+        "solid": "#1F7A4F",
+        "tile": "#C5E8D3"
+      }
+    },
+    {
+      "id": "spiritual",
+      "num": "3",
+      "title": "Spiritual Services",
+      "desc": "Pandits, pujas and the holy places to visit.",
+      "theme": {
+        "bg": "#FBE9EC",
+        "border": "#F0B7C0",
+        "ink": "#6B1522",
+        "solid": "#7A1F2B",
+        "tile": "#F6CBD2"
+      }
+    },
+    {
+      "id": "travel",
+      "num": "4",
+      "title": "Travel & Help",
+      "desc": "Getting around safely, plus medical help when you need it.",
+      "theme": {
+        "bg": "#E8F1FA",
+        "border": "#A9CBEA",
+        "ink": "#12466E",
+        "solid": "#1F6AA3",
+        "tile": "#C6DDF3"
+      }
+    }
+  ],
+  "categories": [
+    {
+      "slug": "hotel",
+      "name": "Hotel",
+      "group": "stay",
+      "icon": "hotel",
+      "description": "Comfortable hotels near the ghats.",
+      "intro": "Browse verified hotel options for Nashik Kumbh Mela 2027. Compare, call or send an enquiry directly from each listing.",
+      "seoTitle": "Hotel for Nashik Kumbh Mela 2027",
+      "seoDescription": "Find hotel listings for Nashik Kumbh Mela 2027. Comfortable hotels near the ghats. Call or send an enquiry directly.",
+      "image": "/images/categories/hotel.jpg"
+    },
+    {
+      "slug": "lodge",
+      "name": "Lodge",
+      "group": "stay",
+      "icon": "lodge",
+      "description": "Simple, affordable rooms for families.",
+      "intro": "Browse verified lodge options for Nashik Kumbh Mela 2027. Compare, call or send an enquiry directly from each listing.",
+      "seoTitle": "Lodge for Nashik Kumbh Mela 2027",
+      "seoDescription": "Find lodge listings for Nashik Kumbh Mela 2027. Simple, affordable rooms for families. Call or send an enquiry directly.",
+      "image": "/images/categories/lodge.jpg"
+    },
+    {
+      "slug": "resort-and-villas",
+      "name": "Resort & Villas",
+      "group": "stay",
+      "icon": "resort",
+      "description": "Quiet stays for groups and long visits.",
+      "intro": "Browse verified resort & villas options for Nashik Kumbh Mela 2027. Compare, call or send an enquiry directly from each listing.",
+      "seoTitle": "Resort & Villas for Nashik Kumbh Mela 2027",
+      "seoDescription": "Find resort & villas listings for Nashik Kumbh Mela 2027. Quiet stays for groups and long visits. Call or send an enquiry directly.",
+      "image": "/images/categories/resort.jpg"
+    },
+    {
+      "slug": "tent-booking",
+      "name": "Tent Booking",
+      "group": "stay",
+      "icon": "tent",
+      "description": "Mela-ground tents and camp stays.",
+      "intro": "Browse verified tent booking options for Nashik Kumbh Mela 2027. Compare, call or send an enquiry directly from each listing.",
+      "seoTitle": "Tent Booking for Nashik Kumbh Mela 2027",
+      "seoDescription": "Find tent booking listings for Nashik Kumbh Mela 2027. Mela-ground tents and camp stays. Call or send an enquiry directly.",
+      "image": "/images/categories/tent.jpg"
+    },
+    {
+      "slug": "restaurant",
+      "name": "Restaurant",
+      "group": "food",
+      "icon": "restaurant",
+      "description": "Pure veg and local Maharashtrian food.",
+      "intro": "Browse verified restaurant options for Nashik Kumbh Mela 2027. Compare, call or send an enquiry directly from each listing.",
+      "seoTitle": "Restaurant for Nashik Kumbh Mela 2027",
+      "seoDescription": "Find restaurant listings for Nashik Kumbh Mela 2027. Pure veg and local Maharashtrian food. Call or send an enquiry directly.",
+      "image": "/images/categories/restaurant.jpg"
+    },
+    {
+      "slug": "entertainment-in-nashik",
+      "name": "Entertainment in Nashik",
+      "group": "food",
+      "icon": "entertainment",
+      "description": "Misal points, game zones and fun for kids.",
+      "intro": "Browse verified entertainment in nashik options for Nashik Kumbh Mela 2027. Compare, call or send an enquiry directly from each listing.",
+      "seoTitle": "Entertainment in Nashik for Nashik Kumbh Mela 2027",
+      "seoDescription": "Find entertainment in nashik listings for Nashik Kumbh Mela 2027. Misal points, game zones and fun for kids. Call or send an enquiry directly.",
+      "image": "/images/categories/entertainment.jpg"
+    },
+    {
+      "slug": "pandit-in-nashik",
+      "name": "Pandit in Nashik",
+      "group": "spiritual",
+      "icon": "pandit",
+      "description": "Book a pandit for pujas and rituals.",
+      "intro": "Browse verified pandit in nashik options for Nashik Kumbh Mela 2027. Compare, call or send an enquiry directly from each listing.",
+      "seoTitle": "Pandit in Nashik for Nashik Kumbh Mela 2027",
+      "seoDescription": "Find pandit in nashik listings for Nashik Kumbh Mela 2027. Book a pandit for pujas and rituals. Call or send an enquiry directly.",
+      "image": "/images/categories/pandit.jpg"
+    },
+    {
+      "slug": "pandit-in-trimbakeshwar",
+      "name": "Pandit in Trimbakeshwar",
+      "group": "spiritual",
+      "icon": "trimbak",
+      "description": "Pujas and rituals at Trimbakeshwar.",
+      "intro": "Browse verified pandit in trimbakeshwar options for Nashik Kumbh Mela 2027. Compare, call or send an enquiry directly from each listing.",
+      "seoTitle": "Pandit in Trimbakeshwar for Nashik Kumbh Mela 2027",
+      "seoDescription": "Find pandit in trimbakeshwar listings for Nashik Kumbh Mela 2027. Pujas and rituals at Trimbakeshwar. Call or send an enquiry directly.",
+      "image": "/images/categories/trimbak-pandit.jpg"
+    },
+    {
+      "slug": "astrologer",
+      "name": "Astrologer",
+      "group": "spiritual",
+      "icon": "astrologer",
+      "description": "Consult trusted astrologers.",
+      "intro": "Browse verified astrologer options for Nashik Kumbh Mela 2027. Compare, call or send an enquiry directly from each listing.",
+      "seoTitle": "Astrologer for Nashik Kumbh Mela 2027",
+      "seoDescription": "Find astrologer listings for Nashik Kumbh Mela 2027. Consult trusted astrologers. Call or send an enquiry directly.",
+      "image": "/images/categories/astrologer.jpg"
+    },
+    {
+      "slug": "nashik-famous-places",
+      "name": "Nashik Famous Places",
+      "group": "spiritual",
+      "icon": "places",
+      "description": "Temples, ghats and sights to see.",
+      "intro": "Browse verified nashik famous places options for Nashik Kumbh Mela 2027. Compare, call or send an enquiry directly from each listing.",
+      "seoTitle": "Nashik Famous Places for Nashik Kumbh Mela 2027",
+      "seoDescription": "Find nashik famous places listings for Nashik Kumbh Mela 2027. Temples, ghats and sights to see. Call or send an enquiry directly.",
+      "image": "/images/categories/places.jpg"
+    },
+    {
+      "slug": "tour-and-travels",
+      "name": "Tour & Travels",
+      "group": "travel",
+      "icon": "tour",
+      "description": "Guided trips and packaged tours.",
+      "intro": "Browse verified tour & travels options for Nashik Kumbh Mela 2027. Compare, call or send an enquiry directly from each listing.",
+      "seoTitle": "Tour & Travels for Nashik Kumbh Mela 2027",
+      "seoDescription": "Find tour & travels listings for Nashik Kumbh Mela 2027. Guided trips and packaged tours. Call or send an enquiry directly.",
+      "image": "/images/categories/tour.jpg"
+    },
+    {
+      "slug": "car-rental",
+      "name": "Car Rental",
+      "group": "travel",
+      "icon": "car",
+      "description": "Cars with or without a driver.",
+      "intro": "Browse verified car rental options for Nashik Kumbh Mela 2027. Compare, call or send an enquiry directly from each listing.",
+      "seoTitle": "Car Rental for Nashik Kumbh Mela 2027",
+      "seoDescription": "Find car rental listings for Nashik Kumbh Mela 2027. Cars with or without a driver. Call or send an enquiry directly.",
+      "image": "/images/categories/car.jpg"
+    },
+    {
+      "slug": "bike-rental",
+      "name": "Bike Rental",
+      "group": "travel",
+      "icon": "bike",
+      "description": "Easy two-wheelers for local trips.",
+      "intro": "Browse verified bike rental options for Nashik Kumbh Mela 2027. Compare, call or send an enquiry directly from each listing.",
+      "seoTitle": "Bike Rental for Nashik Kumbh Mela 2027",
+      "seoDescription": "Find bike rental listings for Nashik Kumbh Mela 2027. Easy two-wheelers for local trips. Call or send an enquiry directly.",
+      "image": "/images/categories/bike.jpg"
+    },
+    {
+      "slug": "hospital",
+      "name": "Hospital",
+      "group": "travel",
+      "icon": "hospital",
+      "description": "Nearby hospitals and emergency care.",
+      "intro": "Browse verified hospital options for Nashik Kumbh Mela 2027. Compare, call or send an enquiry directly from each listing.",
+      "seoTitle": "Hospital for Nashik Kumbh Mela 2027",
+      "seoDescription": "Find hospital listings for Nashik Kumbh Mela 2027. Nearby hospitals and emergency care. Call or send an enquiry directly.",
+      "image": "/images/categories/hospital.jpg"
+    }
+  ]
+}

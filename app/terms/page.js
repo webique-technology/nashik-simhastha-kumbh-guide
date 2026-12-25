@@ -1,28 +1,39 @@
 import LegalPage from '@/components/LegalPage';
 import { buildMetadata } from '@/lib/seo';
-import { SITE } from '@/lib/site';
+import { getSite } from '@/lib/site';
+import { getServerLocale } from '@/lib/i18n-server';
+import { createTranslator, getDictionary } from '@/lib/dictionary';
 
-export const metadata = buildMetadata({
-  title: 'Terms of Use',
-  description: `Terms of use for ${SITE.name}.`,
-  path: '/terms',
-});
+export async function generateMetadata() {
+  const locale = getServerLocale();
+  const t = createTranslator(getDictionary(locale));
+  const site = getSite(locale);
+  return buildMetadata({
+    title: t('pages.terms.metaTitle'),
+    description: t('pages.terms.metaDescription', { siteName: site.name }),
+    path: '/terms',
+    locale,
+  });
+}
 
 export default function TermsPage() {
+  const locale = getServerLocale();
+  const dict = getDictionary(locale);
+  const p = dict.pages.terms;
+  const site = getSite(locale);
+
+  const sections = p.sections.map((s) => ({
+    heading: s.heading,
+    body: s.body.map((line) => line.replace('{siteName}', site.name)),
+  }));
+
   return (
     <LegalPage
-      title="Terms of Use"
+      title={p.title}
       path="/terms"
-      updated="November 2026"
-      intro="Please read these terms before using the site."
-      sections={[
-        { heading: 'Independent information portal', body: [`${SITE.name} is an independent, privately run website. It is not an official website of, nor affiliated with, any government authority or the Kumbh Mela administration.`] },
-        { heading: 'Accuracy of information', body: ['We work hard to keep dates, routes, rules and listings accurate, but details can change at short notice. Always confirm important information with official sources before you travel. We are not liable for losses arising from reliance on the content of this site.'] },
-        { heading: 'Business listings', body: ['Listings are provided by businesses or compiled from public information. A listing is not an endorsement. Any booking or payment is a contract between you and the business. Please verify the provider before paying.'] },
-        { heading: 'Acceptable use', body: ['Do not misuse the site, submit false information, attempt to disrupt the service, or copy content in bulk without permission.'] },
-        { heading: 'Content and photos', body: ['Text on this site is ours unless stated. Some photographs are used under Creative Commons licences; see the Photo Credits page for authors and licences.'] },
-        { heading: 'Changes', body: ['We may update these terms from time to time. Continued use of the site means you accept the current terms.'] },
-      ]}
+      updated={p.updated}
+      intro={p.intro}
+      sections={sections}
     />
   );
 }
